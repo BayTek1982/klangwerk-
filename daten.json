@@ -606,7 +606,7 @@
    "titel": "Uplifting Violin Mix Energetic Electronic Violin Music for Focus & Motivation (12 Min)",
    "typ": "Video",
    "laenge": "12:22",
-   "aufrufe": 252,
+   "aufrufe": 254,
    "stunden": 12.4,
    "abos": 1,
    "wiedergabe_pct": 26.3,
@@ -661,7 +661,7 @@
    "titel": "In the Hall of the Mountain King Epic Violin Remix – Powerful Music for Motivation & Focus",
    "typ": "Video",
    "laenge": "9:55",
-   "aufrufe": 150,
+   "aufrufe": 152,
    "stunden": 7.5,
    "abos": 1,
    "wiedergabe_pct": 42.7,
@@ -705,7 +705,7 @@
    "titel": "Csárdás – Fiery Gypsy Violin Remix Hall of Legends | 10 Minutes [4K]",
    "typ": "Video",
    "laenge": "9:54",
-   "aufrufe": 100,
+   "aufrufe": 103,
    "stunden": 3.6,
    "abos": 0,
    "wiedergabe_pct": 26.4,
@@ -947,7 +947,7 @@
    "titel": "Warum ist GTA ab 18? USK erklärt",
    "typ": "Short",
    "laenge": "0:41",
-   "aufrufe": 301,
+   "aufrufe": 302,
    "stunden": 1.0,
    "abos": 0,
    "wiedergabe_pct": 52.1,
@@ -969,10 +969,21 @@
    "titel": "Ausbruch & Retest einfach erklärt",
    "typ": "Short",
    "laenge": "0:23",
-   "aufrufe": 189,
+   "aufrufe": 191,
    "stunden": 0.3,
    "abos": 0,
    "wiedergabe_pct": 82.1,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
+   "titel": "Fehlausbruch: So erkennst du die Bullenfalle",
+   "typ": "Short",
+   "laenge": "0:21",
+   "aufrufe": 140,
+   "stunden": 0.0,
+   "abos": 0,
+   "wiedergabe_pct": 0,
    "kategorie": "Chart-Schule"
   },
   {
@@ -988,17 +999,6 @@
   },
   {
    "kanal": "schule",
-   "titel": "Fehlausbruch: So erkennst du die Bullenfalle",
-   "typ": "Short",
-   "laenge": "0:21",
-   "aufrufe": 90,
-   "stunden": 0.0,
-   "abos": 0,
-   "wiedergabe_pct": 0,
-   "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
    "titel": "So funktionieren GTA-Missionen",
    "typ": "Short",
    "laenge": "0:41",
@@ -1010,6 +1010,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "Abwärtstrend erkennen: tiefere Hochs & Tiefs",
+   "typ": "Short",
+   "laenge": "0:21",
+   "aufrufe": 86,
+   "stunden": 0.1,
+   "abos": 1,
+   "wiedergabe_pct": 100.8,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
    "titel": "Warum GTA-Autos erfunden sind",
    "typ": "Short",
    "laenge": "0:41",
@@ -1018,17 +1029,6 @@
    "abos": 0,
    "wiedergabe_pct": 55.3,
    "kategorie": "GTA-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Abwärtstrend erkennen: tiefere Hochs & Tiefs",
-   "typ": "Short",
-   "laenge": "0:21",
-   "aufrufe": 84,
-   "stunden": 0.1,
-   "abos": 1,
-   "wiedergabe_pct": 100.8,
-   "kategorie": "Chart-Schule"
   },
   {
    "kanal": "schule",
@@ -1057,7 +1057,7 @@
    "titel": "Trendlinie einzeichnen einfach erklärt",
    "typ": "Short",
    "laenge": "0:21",
-   "aufrufe": 65,
+   "aufrufe": 66,
    "stunden": 0.1,
    "abos": 0,
    "wiedergabe_pct": 85.7,
@@ -1101,7 +1101,7 @@
    "titel": "Stop-Hunt & Liquidität einfach erklärt",
    "typ": "Short",
    "laenge": "0:41",
-   "aufrufe": 36,
+   "aufrufe": 38,
    "stunden": 0.0,
    "abos": 0,
    "wiedergabe_pct": 0,
@@ -1178,7 +1178,7 @@
    "titel": "Wer steckt hinter GTA?",
    "typ": "Short",
    "laenge": "0:41",
-   "aufrufe": 8,
+   "aufrufe": 9,
    "stunden": 0.0,
    "abos": 0,
    "wiedergabe_pct": 20.8,
@@ -1475,7 +1475,7 @@
   {
    "kanal": "schule",
    "quelle": "Shorts-Feed",
-   "aufrufe": 1905
+   "aufrufe": 1904
   },
   {
    "kanal": "schule",
@@ -1500,7 +1500,7 @@
   {
    "kanal": "schule",
    "quelle": "Benachrichtigungen",
-   "aufrufe": 2
+   "aufrufe": 3
   },
   {
    "kanal": "schule",
@@ -1510,7 +1510,7 @@
   {
    "kanal": "schule",
    "quelle": "Sonstiges",
-   "aufrufe": 146
+   "aufrufe": 145
   }
  ],
  "ueberblick": [
@@ -1526,7 +1526,7 @@
    "aufrufe_jetzt": 2254,
    "abos_jetzt": 17,
    "videos_jetzt": 13,
-   "jetzt_um": "29.11. um 00:43 Uhr"
+   "jetzt_um": "29.11. um 08:32 Uhr"
   },
   {
    "kanal": "kids",
@@ -1540,7 +1540,7 @@
    "aufrufe_jetzt": 81407310,
    "abos_jetzt": 201000,
    "videos_jetzt": 71,
-   "jetzt_um": "29.11. um 00:43 Uhr"
+   "jetzt_um": "29.11. um 08:32 Uhr"
   },
   {
    "kanal": "schule",
@@ -1548,13 +1548,13 @@
    "abos_28t": 8,
    "aufrufe_28t": 2879,
    "stunden_28t": 9.3,
-   "aufrufe_gesamt": 2960,
+   "aufrufe_gesamt": 3158,
    "stunden_gesamt": 9.3,
    "gesehen_pct_28t": 92.8,
-   "aufrufe_jetzt": 3147,
+   "aufrufe_jetzt": 3206,
    "abos_jetzt": 9,
    "videos_jetzt": 25,
-   "jetzt_um": "29.11. um 00:43 Uhr"
+   "jetzt_um": "29.11. um 08:32 Uhr"
   }
  ],
  "stand": "29.11.2026",
@@ -1572,5 +1572,5 @@
    "bis": "2026-11-26"
   }
  },
- "aktualisiert": "29.11.2026 um 00:43 Uhr"
+ "aktualisiert": "29.11.2026 um 08:32 Uhr"
 }
