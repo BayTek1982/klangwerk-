@@ -735,10 +735,10 @@
   },
   {
    "kanal": "music",
-   "titel": "Csárdás – Fiery Gypsy Violin | Klangwerk Music",
-   "typ": "Short",
-   "laenge": "0:51",
-   "aufrufe": 0,
+   "titel": "Rise Above the Storm – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
+   "typ": "Video",
+   "laenge": "9:55",
+   "aufrufe": 1,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -947,7 +947,7 @@
    "titel": "Warum ist GTA ab 18? USK erklärt",
    "typ": "Short",
    "laenge": "0:41",
-   "aufrufe": 302,
+   "aufrufe": 305,
    "stunden": 1.0,
    "abos": 0,
    "wiedergabe_pct": 52.1,
@@ -958,7 +958,7 @@
    "titel": "Aufwärtstrend erkennen: höhere Hochs & Tiefs",
    "typ": "Short",
    "laenge": "0:21",
-   "aufrufe": 288,
+   "aufrufe": 289,
    "stunden": 0.5,
    "abos": 1,
    "wiedergabe_pct": 88.9,
@@ -969,7 +969,7 @@
    "titel": "Ausbruch & Retest einfach erklärt",
    "typ": "Short",
    "laenge": "0:23",
-   "aufrufe": 191,
+   "aufrufe": 193,
    "stunden": 0.3,
    "abos": 0,
    "wiedergabe_pct": 82.1,
@@ -980,7 +980,7 @@
    "titel": "Fehlausbruch: So erkennst du die Bullenfalle",
    "typ": "Short",
    "laenge": "0:21",
-   "aufrufe": 140,
+   "aufrufe": 153,
    "stunden": 0.0,
    "abos": 0,
    "wiedergabe_pct": 0,
@@ -1002,7 +1002,7 @@
    "titel": "So funktionieren GTA-Missionen",
    "typ": "Short",
    "laenge": "0:41",
-   "aufrufe": 88,
+   "aufrufe": 90,
    "stunden": 0.1,
    "abos": 0,
    "wiedergabe_pct": 31.5,
@@ -1057,7 +1057,7 @@
    "titel": "Trendlinie einzeichnen einfach erklärt",
    "typ": "Short",
    "laenge": "0:21",
-   "aufrufe": 66,
+   "aufrufe": 70,
    "stunden": 0.1,
    "abos": 0,
    "wiedergabe_pct": 85.7,
@@ -1076,10 +1076,21 @@
   },
   {
    "kanal": "schule",
+   "titel": "Doji-Kerze einfach erklärt",
+   "typ": "Short",
+   "laenge": "0:21",
+   "aufrufe": 59,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
    "titel": "Trendkanal einzeichnen einfach erklärt",
    "typ": "Short",
    "laenge": "0:23",
-   "aufrufe": 56,
+   "aufrufe": 57,
    "stunden": 0.1,
    "abos": 0,
    "wiedergabe_pct": 84.3,
@@ -1123,7 +1134,7 @@
    "titel": "Los Santos: Die Karte von GTA V",
    "typ": "Short",
    "laenge": "0:41",
-   "aufrufe": 17,
+   "aufrufe": 18,
    "stunden": 0.0,
    "abos": 0,
    "wiedergabe_pct": 34.3,
@@ -1142,6 +1153,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "San Andreas: 3 Städte erklärt",
+   "typ": "Short",
+   "laenge": "0:41",
+   "aufrufe": 15,
+   "stunden": 0.1,
+   "abos": 0,
+   "wiedergabe_pct": 94.8,
+   "kategorie": "GTA-Schule"
+  },
+  {
+   "kanal": "schule",
    "titel": "Leonida: Die Karte von GTA VI",
    "typ": "Short",
    "laenge": "0:41",
@@ -1149,17 +1171,6 @@
    "stunden": 0.0,
    "abos": 0,
    "wiedergabe_pct": 23.2,
-   "kategorie": "GTA-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "San Andreas: 3 Städte erklärt",
-   "typ": "Short",
-   "laenge": "0:41",
-   "aufrufe": 13,
-   "stunden": 0.1,
-   "abos": 0,
-   "wiedergabe_pct": 94.8,
    "kategorie": "GTA-Schule"
   },
   {
@@ -1348,17 +1359,6 @@
    "abos": 0,
    "wiedergabe_pct": null,
    "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Doji-Kerze einfach erklärt",
-   "typ": "Short",
-   "laenge": "0:21",
-   "aufrufe": 0,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
   }
  ],
  "quellen": [
@@ -1525,8 +1525,8 @@
    "gesehen_pct_28t": 38.7,
    "aufrufe_jetzt": 2254,
    "abos_jetzt": 17,
-   "videos_jetzt": 13,
-   "jetzt_um": "29.11. um 08:32 Uhr"
+   "videos_jetzt": 14,
+   "jetzt_um": "29.11. um 18:54 Uhr"
   },
   {
    "kanal": "kids",
@@ -1540,7 +1540,7 @@
    "aufrufe_jetzt": 81407310,
    "abos_jetzt": 201000,
    "videos_jetzt": 71,
-   "jetzt_um": "29.11. um 08:32 Uhr"
+   "jetzt_um": "29.11. um 18:54 Uhr"
   },
   {
    "kanal": "schule",
@@ -1551,10 +1551,10 @@
    "aufrufe_gesamt": 3158,
    "stunden_gesamt": 9.3,
    "gesehen_pct_28t": 92.8,
-   "aufrufe_jetzt": 3206,
-   "abos_jetzt": 9,
-   "videos_jetzt": 25,
-   "jetzt_um": "29.11. um 08:32 Uhr"
+   "aufrufe_jetzt": 3294,
+   "abos_jetzt": 10,
+   "videos_jetzt": 26,
+   "jetzt_um": "29.11. um 18:54 Uhr"
   }
  ],
  "stand": "29.11.2026",
@@ -1572,5 +1572,5 @@
    "bis": "2026-11-26"
   }
  },
- "aktualisiert": "29.11.2026 um 08:32 Uhr"
+ "aktualisiert": "29.11.2026 um 18:54 Uhr"
 }
