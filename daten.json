@@ -617,7 +617,7 @@
    "titel": "Für Elise Violin Remix Legends Rising Part 1 & 2 – Epic Classical Violin Music Focus & Motivation",
    "typ": "Video",
    "laenge": "9:56",
-   "aufrufe": 196,
+   "aufrufe": 197,
    "stunden": 11.5,
    "abos": 1,
    "wiedergabe_pct": 42.1,
@@ -661,7 +661,7 @@
    "titel": "In the Hall of the Mountain King Epic Violin Remix – Powerful Music for Motivation & Focus",
    "typ": "Video",
    "laenge": "9:55",
-   "aufrufe": 152,
+   "aufrufe": 153,
    "stunden": 7.8,
    "abos": 1,
    "wiedergabe_pct": 43.1,
@@ -694,7 +694,7 @@
    "titel": "Für Elise Violin Remix Legends Rising Part 3 & 4 – Epic Classical Violin Music Focus & Motivation",
    "typ": "Video",
    "laenge": "9:56",
-   "aufrufe": 125,
+   "aufrufe": 126,
    "stunden": 7.3,
    "abos": 0,
    "wiedergabe_pct": 44.8,
@@ -705,7 +705,7 @@
    "titel": "Csárdás – Fiery Gypsy Violin Remix Hall of Legends | 10 Minutes [4K]",
    "typ": "Video",
    "laenge": "9:54",
-   "aufrufe": 103,
+   "aufrufe": 106,
    "stunden": 4.0,
    "abos": 0,
    "wiedergabe_pct": 27.3,
@@ -738,7 +738,7 @@
    "titel": "Rise Above the Storm – Epic Violin #shorts",
    "typ": "Short",
    "laenge": "0:51",
-   "aufrufe": 18,
+   "aufrufe": 48,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -749,7 +749,7 @@
    "titel": "Rise Above the Storm – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
    "typ": "Video",
    "laenge": "9:55",
-   "aufrufe": 17,
+   "aufrufe": 25,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -936,7 +936,7 @@
    "titel": "Kerzenchart lesen: Die Kerze einfach erklärt",
    "typ": "Short",
    "laenge": "0:23",
-   "aufrufe": 336,
+   "aufrufe": 337,
    "stunden": 2.8,
    "abos": 0,
    "wiedergabe_pct": 314.1,
@@ -958,7 +958,7 @@
    "titel": "Warum ist GTA ab 18? USK erklärt",
    "typ": "Short",
    "laenge": "0:41",
-   "aufrufe": 306,
+   "aufrufe": 308,
    "stunden": 1.0,
    "abos": 0,
    "wiedergabe_pct": 51.7,
@@ -991,7 +991,7 @@
    "titel": "Fehlausbruch: So erkennst du die Bullenfalle",
    "typ": "Short",
    "laenge": "0:21",
-   "aufrufe": 168,
+   "aufrufe": 172,
    "stunden": 0.0,
    "abos": 0,
    "wiedergabe_pct": 0,
@@ -1002,7 +1002,7 @@
    "titel": "Doji-Kerze einfach erklärt",
    "typ": "Short",
    "laenge": "0:21",
-   "aufrufe": 126,
+   "aufrufe": 145,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1035,7 +1035,7 @@
    "titel": "Abwärtstrend erkennen: tiefere Hochs & Tiefs",
    "typ": "Short",
    "laenge": "0:21",
-   "aufrufe": 86,
+   "aufrufe": 87,
    "stunden": 0.1,
    "abos": 1,
    "wiedergabe_pct": 101.4,
@@ -1109,6 +1109,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "Stop-Hunt & Liquidität einfach erklärt",
+   "typ": "Short",
+   "laenge": "0:41",
+   "aufrufe": 41,
+   "stunden": 0.1,
+   "abos": 0,
+   "wiedergabe_pct": 72.6,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
    "titel": "BOS & CHoCH: Marktstruktur einfach erklärt",
    "typ": "Short",
    "laenge": "0:41",
@@ -1120,24 +1131,13 @@
   },
   {
    "kanal": "schule",
-   "titel": "Stop-Hunt & Liquidität einfach erklärt",
-   "typ": "Short",
-   "laenge": "0:41",
-   "aufrufe": 38,
-   "stunden": 0.1,
-   "abos": 0,
-   "wiedergabe_pct": 72.6,
-   "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
    "titel": "RAGE-Engine einfach erklärt",
    "typ": "Short",
    "laenge": "0:41",
    "aufrufe": 21,
    "stunden": 0.1,
    "abos": 0,
-   "wiedergabe_pct": 56.9,
+   "wiedergabe_pct": 57.1,
    "kategorie": "GTA-Schule"
   },
   {
@@ -1531,13 +1531,13 @@
    "abos_28t": 11,
    "aufrufe_28t": 1933,
    "stunden_28t": 42.9,
-   "aufrufe_gesamt": 2274,
+   "aufrufe_gesamt": 2299,
    "stunden_gesamt": 60.6,
    "gesehen_pct_28t": 39.9,
-   "aufrufe_jetzt": 2292,
+   "aufrufe_jetzt": 2336,
    "abos_jetzt": 17,
    "videos_jetzt": 15,
-   "jetzt_um": "30.11. um 01:21 Uhr"
+   "jetzt_um": "30.11. um 14:47 Uhr"
   },
   {
    "kanal": "kids",
@@ -1550,8 +1550,8 @@
    "gesehen_pct_28t": 32.9,
    "aufrufe_jetzt": 81407325,
    "abos_jetzt": 201000,
-   "videos_jetzt": 71,
-   "jetzt_um": "30.11. um 01:21 Uhr"
+   "videos_jetzt": 72,
+   "jetzt_um": "30.11. um 14:47 Uhr"
   },
   {
    "kanal": "schule",
@@ -1559,13 +1559,13 @@
    "abos_28t": 9,
    "aufrufe_28t": 2956,
    "stunden_28t": 9.5,
-   "aufrufe_gesamt": 3220,
+   "aufrufe_gesamt": 3382,
    "stunden_gesamt": 9.5,
    "gesehen_pct_28t": 91.7,
-   "aufrufe_jetzt": 3379,
-   "abos_jetzt": 10,
+   "aufrufe_jetzt": 3409,
+   "abos_jetzt": 12,
    "videos_jetzt": 26,
-   "jetzt_um": "30.11. um 01:21 Uhr"
+   "jetzt_um": "30.11. um 14:47 Uhr"
   }
  ],
  "stand": "30.11.2026",
@@ -1583,5 +1583,5 @@
    "bis": "2026-11-27"
   }
  },
- "aktualisiert": "30.11.2026 um 01:21 Uhr"
+ "aktualisiert": "30.11.2026 um 14:47 Uhr"
 }
