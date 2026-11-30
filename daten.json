@@ -2,13 +2,6 @@
  "taeglich": [
   {
    "kanal": "music",
-   "datum": "2026-10-30",
-   "aufrufe": 21,
-   "stunden": 0.4,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
    "datum": "2026-10-31",
    "aufrufe": 33,
    "stunden": 2.3,
@@ -197,11 +190,11 @@
    "abos": 0
   },
   {
-   "kanal": "kids",
-   "datum": "2026-10-30",
-   "aufrufe": 5,
-   "stunden": 0.1,
-   "abos": -3
+   "kanal": "music",
+   "datum": "2026-11-27",
+   "aufrufe": 20,
+   "stunden": 1.3,
+   "abos": 0
   },
   {
    "kanal": "kids",
@@ -393,11 +386,11 @@
    "abos": -4
   },
   {
-   "kanal": "schule",
-   "datum": "2026-10-30",
-   "aufrufe": 0,
-   "stunden": 0.0,
-   "abos": 0
+   "kanal": "kids",
+   "datum": "2026-11-27",
+   "aufrufe": 15,
+   "stunden": 0.5,
+   "abos": -2
   },
   {
    "kanal": "schule",
@@ -577,7 +570,7 @@
   {
    "kanal": "schule",
    "datum": "2026-11-25",
-   "aufrufe": 197,
+   "aufrufe": 196,
    "stunden": 0.4,
    "abos": 2
   },
@@ -587,6 +580,13 @@
    "aufrufe": 60,
    "stunden": 0.1,
    "abos": 1
+  },
+  {
+   "kanal": "schule",
+   "datum": "2026-11-27",
+   "aufrufe": 78,
+   "stunden": 0.2,
+   "abos": 1
   }
  ],
  "videos": [
@@ -595,7 +595,7 @@
    "titel": "In the Hall of the Mountain King – Epic Violin Remix #shorts",
    "typ": "Short",
    "laenge": "0:56",
-   "aufrufe": 416,
+   "aufrufe": 417,
    "stunden": 1.2,
    "abos": 1,
    "wiedergabe_pct": 37.0,
@@ -606,10 +606,10 @@
    "titel": "Uplifting Violin Mix Energetic Electronic Violin Music for Focus & Motivation (12 Min)",
    "typ": "Video",
    "laenge": "12:22",
-   "aufrufe": 254,
-   "stunden": 12.4,
+   "aufrufe": 255,
+   "stunden": 12.8,
    "abos": 1,
-   "wiedergabe_pct": 26.3,
+   "wiedergabe_pct": 27.0,
    "kategorie": "Violine"
   },
   {
@@ -617,7 +617,7 @@
    "titel": "Für Elise Violin Remix Legends Rising Part 1 & 2 – Epic Classical Violin Music Focus & Motivation",
    "typ": "Video",
    "laenge": "9:56",
-   "aufrufe": 193,
+   "aufrufe": 196,
    "stunden": 11.5,
    "abos": 1,
    "wiedergabe_pct": 42.1,
@@ -631,7 +631,7 @@
    "aufrufe": 182,
    "stunden": 0.7,
    "abos": 3,
-   "wiedergabe_pct": 51.4,
+   "wiedergabe_pct": 51.2,
    "kategorie": "Violine"
   },
   {
@@ -662,9 +662,9 @@
    "typ": "Video",
    "laenge": "9:55",
    "aufrufe": 152,
-   "stunden": 7.5,
+   "stunden": 7.8,
    "abos": 1,
-   "wiedergabe_pct": 42.7,
+   "wiedergabe_pct": 43.1,
    "kategorie": "Violine"
   },
   {
@@ -673,9 +673,9 @@
    "typ": "Video",
    "laenge": "13:33",
    "aufrufe": 146,
-   "stunden": 8.5,
+   "stunden": 8.7,
    "abos": 0,
-   "wiedergabe_pct": 28.2,
+   "wiedergabe_pct": 28.5,
    "kategorie": "Violine"
   },
   {
@@ -697,7 +697,7 @@
    "aufrufe": 125,
    "stunden": 7.3,
    "abos": 0,
-   "wiedergabe_pct": 45.6,
+   "wiedergabe_pct": 44.8,
    "kategorie": "Violine"
   },
   {
@@ -706,9 +706,9 @@
    "typ": "Video",
    "laenge": "9:54",
    "aufrufe": 103,
-   "stunden": 3.6,
+   "stunden": 4.0,
    "abos": 0,
-   "wiedergabe_pct": 26.4,
+   "wiedergabe_pct": 27.3,
    "kategorie": "Violine"
   },
   {
@@ -735,10 +735,21 @@
   },
   {
    "kanal": "music",
+   "titel": "Rise Above the Storm – Epic Violin #shorts",
+   "typ": "Short",
+   "laenge": "0:51",
+   "aufrufe": 18,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
    "titel": "Rise Above the Storm – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
    "typ": "Video",
    "laenge": "9:55",
-   "aufrufe": 1,
+   "aufrufe": 17,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -760,10 +771,10 @@
    "titel": "Minecraft PS4 - Lederrüstung selber einfärben - Tipps und Tricks",
    "typ": "Video",
    "laenge": "2:19",
-   "aufrufe": 74,
+   "aufrufe": 73,
    "stunden": 1.0,
    "abos": 0,
-   "wiedergabe_pct": 43.1,
+   "wiedergabe_pct": 43.2,
    "kategorie": "Alte Videos"
   },
   {
@@ -771,10 +782,10 @@
    "titel": "Alle Tiere haben ein Herz | Kinderlied zum Mitsingen",
    "typ": "Video",
    "laenge": "2:59",
-   "aufrufe": 69,
+   "aufrufe": 70,
    "stunden": 1.0,
    "abos": 0,
-   "wiedergabe_pct": 29.3,
+   "wiedergabe_pct": 29.0,
    "kategorie": "Kinderlied"
   },
   {
@@ -793,10 +804,10 @@
    "titel": "Minecraft PS4 - So baut man ein Enderportal - Tipps und Tricks",
    "typ": "Video",
    "laenge": "2:36",
-   "aufrufe": 41,
-   "stunden": 1.0,
+   "aufrufe": 44,
+   "stunden": 1.1,
    "abos": -1,
-   "wiedergabe_pct": 54.5,
+   "wiedergabe_pct": 56.2,
    "kategorie": "Alte Videos"
   },
   {
@@ -826,10 +837,10 @@
    "titel": "Vier Jahreszeiten | Kinderlied zum Mitsingen",
    "typ": "Video",
    "laenge": "3:00",
-   "aufrufe": 38,
+   "aufrufe": 39,
    "stunden": 0.9,
    "abos": 0,
-   "wiedergabe_pct": 52.7,
+   "wiedergabe_pct": 51.6,
    "kategorie": "Kinderlied"
   },
   {
@@ -837,10 +848,10 @@
    "titel": "Polizei jagt Frederik mit TUT TUT BABY FLITZER!!!!",
    "typ": "Video",
    "laenge": "1:02",
-   "aufrufe": 37,
+   "aufrufe": 36,
    "stunden": 0.1,
    "abos": 0,
-   "wiedergabe_pct": 23.2,
+   "wiedergabe_pct": 23.1,
    "kategorie": "Alte Videos"
   },
   {
@@ -848,10 +859,10 @@
    "titel": "Enderportal bauen Minecraft-Tipp für Kinder #shorts",
    "typ": "Short",
    "laenge": "2:36",
-   "aufrufe": 35,
-   "stunden": 0.3,
+   "aufrufe": 36,
+   "stunden": 0.4,
    "abos": 0,
-   "wiedergabe_pct": 37.2,
+   "wiedergabe_pct": 42.8,
    "kategorie": "Minecraft-Tipp"
   },
   {
@@ -859,7 +870,7 @@
    "titel": "Sieben Tage hat die Woche Wochentage lernen – Kinderlied #shorts",
    "typ": "Short",
    "laenge": "0:34",
-   "aufrufe": 32,
+   "aufrufe": 33,
    "stunden": 0.1,
    "abos": 0,
    "wiedergabe_pct": 61.6,
@@ -870,10 +881,10 @@
    "titel": "Schrubbi-Schrubb Zähne putzen mit Spaß! | Kinderlied zum Mitsingen",
    "typ": "Video",
    "laenge": "3:01",
-   "aufrufe": 21,
+   "aufrufe": 23,
    "stunden": 0.4,
    "abos": 0,
-   "wiedergabe_pct": 36.0,
+   "wiedergabe_pct": 34.6,
    "kategorie": "Kinderlied"
   },
   {
@@ -881,11 +892,22 @@
    "titel": "TUT TUT BABY Flitzer!!! Vorstellung von 16 TUT TUT BABY Flitzer! B. Brüder",
    "typ": "Video",
    "laenge": "3:20",
-   "aufrufe": 20,
-   "stunden": 0.4,
+   "aufrufe": 21,
+   "stunden": 0.5,
    "abos": 0,
-   "wiedergabe_pct": 40.3,
+   "wiedergabe_pct": 41.4,
    "kategorie": "Alte Videos"
+  },
+  {
+   "kanal": "kids",
+   "titel": "Alles hat seinen Platz Aufräumlied für Kinder zum Mitsingen",
+   "typ": "Video",
+   "laenge": "2:59",
+   "aufrufe": 17,
+   "stunden": 0.1,
+   "abos": -2,
+   "wiedergabe_pct": 16.9,
+   "kategorie": "Kinderlied"
   },
   {
    "kanal": "kids",
@@ -897,17 +919,6 @@
    "abos": 0,
    "wiedergabe_pct": 38.6,
    "kategorie": "Alte Videos"
-  },
-  {
-   "kanal": "kids",
-   "titel": "Alles hat seinen Platz Aufräumlied für Kinder zum Mitsingen",
-   "typ": "Video",
-   "laenge": "2:59",
-   "aufrufe": 15,
-   "stunden": 0.1,
-   "abos": -2,
-   "wiedergabe_pct": 17.3,
-   "kategorie": "Kinderlied"
   },
   {
    "kanal": "schule",
@@ -928,7 +939,7 @@
    "aufrufe": 336,
    "stunden": 2.8,
    "abos": 0,
-   "wiedergabe_pct": 324.0,
+   "wiedergabe_pct": 314.1,
    "kategorie": "Chart-Schule"
   },
   {
@@ -947,10 +958,10 @@
    "titel": "Warum ist GTA ab 18? USK erklärt",
    "typ": "Short",
    "laenge": "0:41",
-   "aufrufe": 305,
+   "aufrufe": 306,
    "stunden": 1.0,
    "abos": 0,
-   "wiedergabe_pct": 52.1,
+   "wiedergabe_pct": 51.7,
    "kategorie": "GTA-Schule"
   },
   {
@@ -961,7 +972,7 @@
    "aufrufe": 289,
    "stunden": 0.5,
    "abos": 1,
-   "wiedergabe_pct": 88.9,
+   "wiedergabe_pct": 88.0,
    "kategorie": "Chart-Schule"
   },
   {
@@ -969,10 +980,10 @@
    "titel": "Ausbruch & Retest einfach erklärt",
    "typ": "Short",
    "laenge": "0:23",
-   "aufrufe": 193,
+   "aufrufe": 194,
    "stunden": 0.3,
    "abos": 0,
-   "wiedergabe_pct": 82.1,
+   "wiedergabe_pct": 82.3,
    "kategorie": "Chart-Schule"
   },
   {
@@ -980,10 +991,21 @@
    "titel": "Fehlausbruch: So erkennst du die Bullenfalle",
    "typ": "Short",
    "laenge": "0:21",
-   "aufrufe": 153,
+   "aufrufe": 168,
    "stunden": 0.0,
    "abos": 0,
    "wiedergabe_pct": 0,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
+   "titel": "Doji-Kerze einfach erklärt",
+   "typ": "Short",
+   "laenge": "0:21",
+   "aufrufe": 126,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
    "kategorie": "Chart-Schule"
   },
   {
@@ -1005,7 +1027,7 @@
    "aufrufe": 90,
    "stunden": 0.1,
    "abos": 0,
-   "wiedergabe_pct": 31.5,
+   "wiedergabe_pct": 31.6,
    "kategorie": "GTA-Schule"
   },
   {
@@ -1016,7 +1038,7 @@
    "aufrufe": 86,
    "stunden": 0.1,
    "abos": 1,
-   "wiedergabe_pct": 100.8,
+   "wiedergabe_pct": 101.4,
    "kategorie": "Chart-Schule"
   },
   {
@@ -1060,7 +1082,7 @@
    "aufrufe": 70,
    "stunden": 0.1,
    "abos": 0,
-   "wiedergabe_pct": 85.7,
+   "wiedergabe_pct": 86.3,
    "kategorie": "Chart-Schule"
   },
   {
@@ -1076,24 +1098,13 @@
   },
   {
    "kanal": "schule",
-   "titel": "Doji-Kerze einfach erklärt",
-   "typ": "Short",
-   "laenge": "0:21",
-   "aufrufe": 59,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
    "titel": "Trendkanal einzeichnen einfach erklärt",
    "typ": "Short",
    "laenge": "0:23",
    "aufrufe": 57,
    "stunden": 0.1,
    "abos": 0,
-   "wiedergabe_pct": 84.3,
+   "wiedergabe_pct": 86.5,
    "kategorie": "Chart-Schule"
   },
   {
@@ -1101,10 +1112,10 @@
    "titel": "BOS & CHoCH: Marktstruktur einfach erklärt",
    "typ": "Short",
    "laenge": "0:41",
-   "aufrufe": 40,
+   "aufrufe": 41,
    "stunden": 0.1,
    "abos": 1,
-   "wiedergabe_pct": 68.9,
+   "wiedergabe_pct": 70.0,
    "kategorie": "Chart-Schule"
   },
   {
@@ -1113,9 +1124,9 @@
    "typ": "Short",
    "laenge": "0:41",
    "aufrufe": 38,
-   "stunden": 0.0,
+   "stunden": 0.1,
    "abos": 0,
-   "wiedergabe_pct": 0,
+   "wiedergabe_pct": 72.6,
    "kategorie": "Chart-Schule"
   },
   {
@@ -1159,7 +1170,7 @@
    "aufrufe": 15,
    "stunden": 0.1,
    "abos": 0,
-   "wiedergabe_pct": 94.8,
+   "wiedergabe_pct": 79.7,
    "kategorie": "GTA-Schule"
   },
   {
@@ -1170,7 +1181,7 @@
    "aufrufe": 13,
    "stunden": 0.0,
    "abos": 0,
-   "wiedergabe_pct": 23.2,
+   "wiedergabe_pct": 26.6,
    "kategorie": "GTA-Schule"
   },
   {
@@ -1192,7 +1203,7 @@
    "aufrufe": 9,
    "stunden": 0.0,
    "abos": 0,
-   "wiedergabe_pct": 20.8,
+   "wiedergabe_pct": 20,
    "kategorie": "GTA-Schule"
   },
   {
@@ -1370,22 +1381,22 @@
   {
    "kanal": "music",
    "quelle": "Videovorschläge",
-   "aufrufe": 384
+   "aufrufe": 385
   },
   {
    "kanal": "music",
    "quelle": "Startseite & Abos",
-   "aufrufe": 340
+   "aufrufe": 347
   },
   {
    "kanal": "music",
    "quelle": "YouTube-Suche",
-   "aufrufe": 312
+   "aufrufe": 315
   },
   {
    "kanal": "music",
    "quelle": "Kanalseite",
-   "aufrufe": 161
+   "aufrufe": 168
   },
   {
    "kanal": "music",
@@ -1395,12 +1406,12 @@
   {
    "kanal": "music",
    "quelle": "Extern",
-   "aufrufe": 51
+   "aufrufe": 52
   },
   {
    "kanal": "music",
    "quelle": "Direkt/unbekannt",
-   "aufrufe": 38
+   "aufrufe": 39
   },
   {
    "kanal": "music",
@@ -1425,17 +1436,17 @@
   {
    "kanal": "kids",
    "quelle": "Extern",
-   "aufrufe": 124
+   "aufrufe": 127
   },
   {
    "kanal": "kids",
    "quelle": "Kanalseite",
-   "aufrufe": 110
+   "aufrufe": 114
   },
   {
    "kanal": "kids",
    "quelle": "YouTube-Suche",
-   "aufrufe": 94
+   "aufrufe": 95
   },
   {
    "kanal": "kids",
@@ -1445,7 +1456,7 @@
   {
    "kanal": "kids",
    "quelle": "Benachrichtigungen",
-   "aufrufe": 42
+   "aufrufe": 43
   },
   {
    "kanal": "kids",
@@ -1470,27 +1481,27 @@
   {
    "kanal": "kids",
    "quelle": "Sonstiges",
-   "aufrufe": 12
+   "aufrufe": 13
   },
   {
    "kanal": "schule",
    "quelle": "Shorts-Feed",
-   "aufrufe": 1904
+   "aufrufe": 1924
   },
   {
    "kanal": "schule",
    "quelle": "YouTube-Suche",
-   "aufrufe": 599
+   "aufrufe": 627
   },
   {
    "kanal": "schule",
    "quelle": "Kanalseite",
-   "aufrufe": 197
+   "aufrufe": 224
   },
   {
    "kanal": "schule",
    "quelle": "Extern",
-   "aufrufe": 20
+   "aufrufe": 21
   },
   {
    "kanal": "schule",
@@ -1505,12 +1516,12 @@
   {
    "kanal": "schule",
    "quelle": "Direkt/unbekannt",
-   "aufrufe": 1
+   "aufrufe": 2
   },
   {
    "kanal": "schule",
    "quelle": "Sonstiges",
-   "aufrufe": 145
+   "aufrufe": 146
   }
  ],
  "ueberblick": [
@@ -1518,59 +1529,59 @@
    "kanal": "music",
    "abos_gesamt": 17,
    "abos_28t": 11,
-   "aufrufe_28t": 1934,
-   "stunden_28t": 42.0,
-   "aufrufe_gesamt": 2254,
-   "stunden_gesamt": 59.4,
-   "gesehen_pct_28t": 38.7,
-   "aufrufe_jetzt": 2254,
+   "aufrufe_28t": 1933,
+   "stunden_28t": 42.9,
+   "aufrufe_gesamt": 2274,
+   "stunden_gesamt": 60.6,
+   "gesehen_pct_28t": 39.9,
+   "aufrufe_jetzt": 2292,
    "abos_jetzt": 17,
-   "videos_jetzt": 14,
-   "jetzt_um": "29.11. um 18:54 Uhr"
+   "videos_jetzt": 15,
+   "jetzt_um": "30.11. um 01:21 Uhr"
   },
   {
    "kanal": "kids",
-   "abos_gesamt": 201617,
-   "abos_28t": -97,
-   "aufrufe_28t": 672,
-   "stunden_28t": 7.4,
-   "aufrufe_gesamt": 81407310,
-   "stunden_gesamt": 13390942.7,
-   "gesehen_pct_28t": 32.1,
-   "aufrufe_jetzt": 81407310,
+   "abos_gesamt": 201615,
+   "abos_28t": -96,
+   "aufrufe_28t": 682,
+   "stunden_28t": 7.8,
+   "aufrufe_gesamt": 81407325,
+   "stunden_gesamt": 13390943.2,
+   "gesehen_pct_28t": 32.9,
+   "aufrufe_jetzt": 81407325,
    "abos_jetzt": 201000,
    "videos_jetzt": 71,
-   "jetzt_um": "29.11. um 18:54 Uhr"
+   "jetzt_um": "30.11. um 01:21 Uhr"
   },
   {
    "kanal": "schule",
-   "abos_gesamt": 8,
-   "abos_28t": 8,
-   "aufrufe_28t": 2879,
-   "stunden_28t": 9.3,
-   "aufrufe_gesamt": 3158,
-   "stunden_gesamt": 9.3,
-   "gesehen_pct_28t": 92.8,
-   "aufrufe_jetzt": 3294,
+   "abos_gesamt": 9,
+   "abos_28t": 9,
+   "aufrufe_28t": 2956,
+   "stunden_28t": 9.5,
+   "aufrufe_gesamt": 3220,
+   "stunden_gesamt": 9.5,
+   "gesehen_pct_28t": 91.7,
+   "aufrufe_jetzt": 3379,
    "abos_jetzt": 10,
    "videos_jetzt": 26,
-   "jetzt_um": "29.11. um 18:54 Uhr"
+   "jetzt_um": "30.11. um 01:21 Uhr"
   }
  ],
- "stand": "29.11.2026",
+ "stand": "30.11.2026",
  "zeitraum": {
   "music": {
-   "von": "2026-10-30",
-   "bis": "2026-11-26"
+   "von": "2026-10-31",
+   "bis": "2026-11-27"
   },
   "kids": {
-   "von": "2026-10-30",
-   "bis": "2026-11-26"
+   "von": "2026-10-31",
+   "bis": "2026-11-27"
   },
   "schule": {
-   "von": "2026-10-30",
-   "bis": "2026-11-26"
+   "von": "2026-10-31",
+   "bis": "2026-11-27"
   }
  },
- "aktualisiert": "29.11.2026 um 18:54 Uhr"
+ "aktualisiert": "30.11.2026 um 01:21 Uhr"
 }
