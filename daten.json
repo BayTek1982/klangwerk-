@@ -661,7 +661,7 @@
    "titel": "In the Hall of the Mountain King Epic Violin Remix – Powerful Music for Motivation & Focus",
    "typ": "Video",
    "laenge": "9:55",
-   "aufrufe": 164,
+   "aufrufe": 165,
    "stunden": 8.0,
    "abos": 1,
    "wiedergabe_pct": 41.3,
@@ -705,7 +705,7 @@
    "titel": "Csárdás – Fiery Gypsy Violin Remix Hall of Legends | 10 Minutes [4K]",
    "typ": "Video",
    "laenge": "9:54",
-   "aufrufe": 125,
+   "aufrufe": 126,
    "stunden": 4.3,
    "abos": 0,
    "wiedergabe_pct": 24.7,
@@ -716,7 +716,7 @@
    "titel": "Rise Above the Storm – Epic Violin #shorts",
    "typ": "Short",
    "laenge": "0:51",
-   "aufrufe": 114,
+   "aufrufe": 116,
    "stunden": 0.4,
    "abos": 0,
    "wiedergabe_pct": 48.7,
@@ -1120,6 +1120,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "Evening Star: Wende nach unten erkennen",
+   "typ": "Short",
+   "laenge": "0:26",
+   "aufrufe": 38,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
    "titel": "RAGE-Engine einfach erklärt",
    "typ": "Short",
    "laenge": "0:41",
@@ -1458,17 +1469,6 @@
    "abos": 0,
    "wiedergabe_pct": null,
    "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Evening Star: Wende nach unten erkennen",
-   "typ": "Short",
-   "laenge": "0:26",
-   "aufrufe": 0,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
   }
  ],
  "quellen": [
@@ -1636,7 +1636,7 @@
    "aufrufe_jetzt": 2489,
    "abos_jetzt": 17,
    "videos_jetzt": 15,
-   "jetzt_um": "05.12. um 08:52 Uhr"
+   "jetzt_um": "05.12. um 19:03 Uhr"
   },
   {
    "kanal": "kids",
@@ -1649,8 +1649,8 @@
    "gesehen_pct_28t": 33.3,
    "aufrufe_jetzt": 81407483,
    "abos_jetzt": 201000,
-   "videos_jetzt": 74,
-   "jetzt_um": "05.12. um 08:52 Uhr"
+   "videos_jetzt": 75,
+   "jetzt_um": "05.12. um 19:03 Uhr"
   },
   {
    "kanal": "schule",
@@ -1658,13 +1658,13 @@
    "abos_28t": 13,
    "aufrufe_28t": 3749,
    "stunden_28t": 11.7,
-   "aufrufe_gesamt": 3868,
+   "aufrufe_gesamt": 3870,
    "stunden_gesamt": 11.7,
    "gesehen_pct_28t": 93.1,
-   "aufrufe_jetzt": 3868,
+   "aufrufe_jetzt": 3870,
    "abos_jetzt": 13,
-   "videos_jetzt": 31,
-   "jetzt_um": "05.12. um 08:52 Uhr"
+   "videos_jetzt": 32,
+   "jetzt_um": "05.12. um 19:03 Uhr"
   }
  ],
  "stand": "05.12.2026",
@@ -1682,5 +1682,5 @@
    "bis": "2026-12-02"
   }
  },
- "aktualisiert": "05.12.2026 um 08:52 Uhr"
+ "aktualisiert": "05.12.2026 um 19:03 Uhr"
 }
