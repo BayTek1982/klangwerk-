@@ -749,7 +749,7 @@
    "titel": "Rise Above the Storm – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
    "typ": "Video",
    "laenge": "9:55",
-   "aufrufe": 46,
+   "aufrufe": 47,
    "stunden": 1.6,
    "abos": 0,
    "wiedergabe_pct": 30.4,
@@ -947,7 +947,7 @@
    "titel": "Fehlausbruch: So erkennst du die Bullenfalle",
    "typ": "Short",
    "laenge": "0:21",
-   "aufrufe": 177,
+   "aufrufe": 179,
    "stunden": 0.5,
    "abos": 1,
    "wiedergabe_pct": 138.2,
@@ -1069,6 +1069,17 @@
    "typ": "Short",
    "laenge": "0:26",
    "aufrufe": 51,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
+   "titel": "Morning Star: Wende nach oben erkennen (Short)",
+   "typ": "Short",
+   "laenge": "0:25",
+   "aufrufe": 1,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1439,17 +1450,6 @@
   },
   {
    "kanal": "schule",
-   "titel": "Morning Star: Wende nach oben erkennen (Short)",
-   "typ": "Short",
-   "laenge": "0:25",
-   "aufrufe": 0,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
    "titel": "Inside Bar einfach erklärt",
    "typ": "Short",
    "laenge": "0:22",
@@ -1530,7 +1530,7 @@
   {
    "kanal": "kids",
    "quelle": "Shorts-Feed",
-   "aufrufe": 172
+   "aufrufe": 171
   },
   {
    "kanal": "kids",
@@ -1585,7 +1585,7 @@
   {
    "kanal": "schule",
    "quelle": "Shorts-Feed",
-   "aufrufe": 2524
+   "aufrufe": 2523
   },
   {
    "kanal": "schule",
@@ -1636,7 +1636,7 @@
    "aufrufe_jetzt": 2499,
    "abos_jetzt": 17,
    "videos_jetzt": 15,
-   "jetzt_um": "06.12. um 01:09 Uhr"
+   "jetzt_um": "06.12. um 08:39 Uhr"
   },
   {
    "kanal": "kids",
@@ -1650,7 +1650,7 @@
    "aufrufe_jetzt": 81407499,
    "abos_jetzt": 201000,
    "videos_jetzt": 75,
-   "jetzt_um": "06.12. um 01:09 Uhr"
+   "jetzt_um": "06.12. um 08:39 Uhr"
   },
   {
    "kanal": "schule",
@@ -1658,13 +1658,13 @@
    "abos_28t": 13,
    "aufrufe_28t": 3848,
    "stunden_28t": 11.8,
-   "aufrufe_gesamt": 3870,
+   "aufrufe_gesamt": 3929,
    "stunden_gesamt": 11.8,
    "gesehen_pct_28t": 92.9,
-   "aufrufe_jetzt": 3870,
+   "aufrufe_jetzt": 3929,
    "abos_jetzt": 13,
    "videos_jetzt": 33,
-   "jetzt_um": "06.12. um 01:09 Uhr"
+   "jetzt_um": "06.12. um 08:39 Uhr"
   }
  ],
  "stand": "06.12.2026",
@@ -1682,5 +1682,5 @@
    "bis": "2026-12-03"
   }
  },
- "aktualisiert": "06.12.2026 um 01:09 Uhr"
+ "aktualisiert": "06.12.2026 um 08:39 Uhr"
 }
