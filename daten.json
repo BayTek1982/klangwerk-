@@ -381,7 +381,7 @@
   {
    "kanal": "kids",
    "datum": "2026-12-02",
-   "aufrufe": 24,
+   "aufrufe": 23,
    "stunden": 0.2,
    "abos": -8
   },
@@ -577,7 +577,7 @@
   {
    "kanal": "schule",
    "datum": "2026-12-02",
-   "aufrufe": 136,
+   "aufrufe": 135,
    "stunden": 0.3,
    "abos": 0
   },
@@ -933,6 +933,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "Drei weiße Soldaten einfach erklärt",
+   "typ": "Short",
+   "laenge": "0:22",
+   "aufrufe": 252,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
    "titel": "Ausbruch & Retest einfach erklärt",
    "typ": "Short",
    "laenge": "0:23",
@@ -1046,7 +1057,7 @@
    "titel": "Stop-Hunt & Liquidität einfach erklärt",
    "typ": "Short",
    "laenge": "0:41",
-   "aufrufe": 53,
+   "aufrufe": 54,
    "stunden": 0.2,
    "abos": 1,
    "wiedergabe_pct": 118.6,
@@ -1057,7 +1068,7 @@
    "titel": "BOS & CHoCH: Marktstruktur einfach erklärt",
    "typ": "Short",
    "laenge": "0:41",
-   "aufrufe": 52,
+   "aufrufe": 54,
    "stunden": 0.2,
    "abos": 1,
    "wiedergabe_pct": 88.2,
@@ -1458,17 +1469,6 @@
    "abos": 0,
    "wiedergabe_pct": null,
    "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Drei weiße Soldaten einfach erklärt",
-   "typ": "Short",
-   "laenge": "0:22",
-   "aufrufe": 0,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
   }
  ],
  "quellen": [
@@ -1636,35 +1636,35 @@
    "aufrufe_jetzt": 2499,
    "abos_jetzt": 17,
    "videos_jetzt": 15,
-   "jetzt_um": "06.12. um 08:39 Uhr"
+   "jetzt_um": "06.12. um 18:55 Uhr"
   },
   {
    "kanal": "kids",
    "abos_gesamt": 201592,
    "abos_28t": -103,
-   "aufrufe_28t": 751,
+   "aufrufe_28t": 750,
    "stunden_28t": 8.1,
-   "aufrufe_gesamt": 81407499,
+   "aufrufe_gesamt": 81407498,
    "stunden_gesamt": 13390945.1,
    "gesehen_pct_28t": 33.4,
-   "aufrufe_jetzt": 81407499,
+   "aufrufe_jetzt": 81407498,
    "abos_jetzt": 201000,
    "videos_jetzt": 75,
-   "jetzt_um": "06.12. um 08:39 Uhr"
+   "jetzt_um": "06.12. um 18:55 Uhr"
   },
   {
    "kanal": "schule",
    "abos_gesamt": 13,
    "abos_28t": 13,
-   "aufrufe_28t": 3848,
+   "aufrufe_28t": 3847,
    "stunden_28t": 11.8,
-   "aufrufe_gesamt": 3929,
+   "aufrufe_gesamt": 3932,
    "stunden_gesamt": 11.8,
    "gesehen_pct_28t": 92.9,
-   "aufrufe_jetzt": 3929,
-   "abos_jetzt": 13,
-   "videos_jetzt": 33,
-   "jetzt_um": "06.12. um 08:39 Uhr"
+   "aufrufe_jetzt": 3932,
+   "abos_jetzt": 14,
+   "videos_jetzt": 34,
+   "jetzt_um": "06.12. um 18:56 Uhr"
   }
  ],
  "stand": "06.12.2026",
@@ -1682,5 +1682,5 @@
    "bis": "2026-12-03"
   }
  },
- "aktualisiert": "06.12.2026 um 08:39 Uhr"
+ "aktualisiert": "06.12.2026 um 18:56 Uhr"
 }
