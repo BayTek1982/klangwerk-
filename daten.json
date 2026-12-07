@@ -1,202 +1,6 @@
 {
  "taeglich": [
   {
-   "kanal": "music",
-   "datum": "2026-11-07",
-   "aufrufe": 147,
-   "stunden": 1.2,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-08",
-   "aufrufe": 277,
-   "stunden": 1.4,
-   "abos": 1
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-09",
-   "aufrufe": 217,
-   "stunden": 0.7,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-10",
-   "aufrufe": 207,
-   "stunden": 0.9,
-   "abos": 3
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-11",
-   "aufrufe": 177,
-   "stunden": 3.4,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-12",
-   "aufrufe": 74,
-   "stunden": 0.5,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-13",
-   "aufrufe": 44,
-   "stunden": 1.5,
-   "abos": 1
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-14",
-   "aufrufe": 18,
-   "stunden": 0.8,
-   "abos": 1
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-15",
-   "aufrufe": 31,
-   "stunden": 2.2,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-16",
-   "aufrufe": 27,
-   "stunden": 1.4,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-17",
-   "aufrufe": 29,
-   "stunden": 2.2,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-18",
-   "aufrufe": 64,
-   "stunden": 2.0,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-19",
-   "aufrufe": 93,
-   "stunden": 1.9,
-   "abos": 3
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-20",
-   "aufrufe": 34,
-   "stunden": 1.0,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-21",
-   "aufrufe": 159,
-   "stunden": 3.8,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-22",
-   "aufrufe": 37,
-   "stunden": 0.9,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-23",
-   "aufrufe": 42,
-   "stunden": 3.5,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-24",
-   "aufrufe": 13,
-   "stunden": 0.5,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-25",
-   "aufrufe": 24,
-   "stunden": 0.7,
-   "abos": 1
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-26",
-   "aufrufe": 24,
-   "stunden": 1.1,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-27",
-   "aufrufe": 20,
-   "stunden": 1.3,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-28",
-   "aufrufe": 17,
-   "stunden": 0.5,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-29",
-   "aufrufe": 79,
-   "stunden": 1.2,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-30",
-   "aufrufe": 65,
-   "stunden": 0.5,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-12-01",
-   "aufrufe": 25,
-   "stunden": 0.3,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-12-02",
-   "aufrufe": 29,
-   "stunden": 0.5,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-12-03",
-   "aufrufe": 13,
-   "stunden": 0.9,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-12-04",
-   "aufrufe": 18,
-   "stunden": 0.2,
-   "abos": 0
-  },
-  {
    "kanal": "kids",
    "datum": "2026-11-07",
    "aufrufe": 123,
@@ -391,6 +195,202 @@
    "aufrufe": 10,
    "stunden": 0.1,
    "abos": -5
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-07",
+   "aufrufe": 147,
+   "stunden": 1.2,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-08",
+   "aufrufe": 277,
+   "stunden": 1.4,
+   "abos": 1
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-09",
+   "aufrufe": 217,
+   "stunden": 0.7,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-10",
+   "aufrufe": 207,
+   "stunden": 0.9,
+   "abos": 3
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-11",
+   "aufrufe": 177,
+   "stunden": 3.4,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-12",
+   "aufrufe": 74,
+   "stunden": 0.5,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-13",
+   "aufrufe": 44,
+   "stunden": 1.5,
+   "abos": 1
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-14",
+   "aufrufe": 18,
+   "stunden": 0.8,
+   "abos": 1
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-15",
+   "aufrufe": 31,
+   "stunden": 2.2,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-16",
+   "aufrufe": 27,
+   "stunden": 1.4,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-17",
+   "aufrufe": 29,
+   "stunden": 2.2,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-18",
+   "aufrufe": 64,
+   "stunden": 2.0,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-19",
+   "aufrufe": 93,
+   "stunden": 1.9,
+   "abos": 3
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-20",
+   "aufrufe": 34,
+   "stunden": 1.0,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-21",
+   "aufrufe": 159,
+   "stunden": 3.8,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-22",
+   "aufrufe": 37,
+   "stunden": 0.9,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-23",
+   "aufrufe": 42,
+   "stunden": 3.5,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-24",
+   "aufrufe": 13,
+   "stunden": 0.5,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-25",
+   "aufrufe": 24,
+   "stunden": 0.7,
+   "abos": 1
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-26",
+   "aufrufe": 24,
+   "stunden": 1.1,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-27",
+   "aufrufe": 20,
+   "stunden": 1.3,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-28",
+   "aufrufe": 17,
+   "stunden": 0.5,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-29",
+   "aufrufe": 79,
+   "stunden": 1.2,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-30",
+   "aufrufe": 65,
+   "stunden": 0.5,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-12-01",
+   "aufrufe": 25,
+   "stunden": 0.3,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-12-02",
+   "aufrufe": 29,
+   "stunden": 0.5,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-12-03",
+   "aufrufe": 13,
+   "stunden": 0.9,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-12-04",
+   "aufrufe": 18,
+   "stunden": 0.2,
+   "abos": 0
   },
   {
    "kanal": "schule",
@@ -591,171 +591,6 @@
  ],
  "videos": [
   {
-   "kanal": "music",
-   "titel": "In the Hall of the Mountain King – Epic Violin Remix #shorts",
-   "typ": "Short",
-   "laenge": "0:56",
-   "aufrufe": 418,
-   "stunden": 1.2,
-   "abos": 1,
-   "wiedergabe_pct": 36.7,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Uplifting Violin Mix Energetic Electronic Violin Music for Focus & Motivation (12 Min)",
-   "typ": "Video",
-   "laenge": "12:22",
-   "aufrufe": 265,
-   "stunden": 13.6,
-   "abos": 1,
-   "wiedergabe_pct": 27.1,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Für Elise Violin Remix Legends Rising Part 1 & 2 – Epic Classical Violin Music Focus & Motivation",
-   "typ": "Video",
-   "laenge": "9:56",
-   "aufrufe": 203,
-   "stunden": 11.7,
-   "abos": 1,
-   "wiedergabe_pct": 40.9,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Für Elise – Epic Violin Remix #shorts",
-   "typ": "Short",
-   "laenge": "0:56",
-   "aufrufe": 182,
-   "stunden": 0.7,
-   "abos": 3,
-   "wiedergabe_pct": 51.2,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Epic Violin Mix – Powerful Boom Bap Violin #shorts",
-   "typ": "Short",
-   "laenge": "0:56",
-   "aufrufe": 180,
-   "stunden": 0.7,
-   "abos": 0,
-   "wiedergabe_pct": 45.8,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Uplifting Violin Mix – Euphoric Dance Violin #shorts",
-   "typ": "Short",
-   "laenge": "0:56",
-   "aufrufe": 172,
-   "stunden": 0.6,
-   "abos": 0,
-   "wiedergabe_pct": 49.5,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "In the Hall of the Mountain King Epic Violin Remix – Powerful Music for Motivation & Focus",
-   "typ": "Video",
-   "laenge": "9:55",
-   "aufrufe": 166,
-   "stunden": 8.1,
-   "abos": 1,
-   "wiedergabe_pct": 40.5,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Epic Violin Mix Powerful Cinematic Violin Music for Motivation & Focus (13 Min)",
-   "typ": "Video",
-   "laenge": "13:33",
-   "aufrufe": 154,
-   "stunden": 8.9,
-   "abos": 0,
-   "wiedergabe_pct": 27.4,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Csárdás – Fiery Gypsy Violin #shorts",
-   "typ": "Short",
-   "laenge": "0:56",
-   "aufrufe": 146,
-   "stunden": 1.5,
-   "abos": 2,
-   "wiedergabe_pct": 142.6,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Für Elise Violin Remix Legends Rising Part 3 & 4 – Epic Classical Violin Music Focus & Motivation",
-   "typ": "Video",
-   "laenge": "9:56",
-   "aufrufe": 128,
-   "stunden": 7.3,
-   "abos": 0,
-   "wiedergabe_pct": 43.5,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Csárdás – Fiery Gypsy Violin Remix Hall of Legends | 10 Minutes [4K]",
-   "typ": "Video",
-   "laenge": "9:54",
-   "aufrufe": 126,
-   "stunden": 4.5,
-   "abos": 0,
-   "wiedergabe_pct": 24.6,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Rise Above the Storm – Epic Violin #shorts",
-   "typ": "Short",
-   "laenge": "0:51",
-   "aufrufe": 116,
-   "stunden": 0.4,
-   "abos": 0,
-   "wiedergabe_pct": 47.8,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Csárdás – Fiery Gypsy Violin Remix #shorts",
-   "typ": "Short",
-   "laenge": "0:51",
-   "aufrufe": 98,
-   "stunden": 1.1,
-   "abos": 0,
-   "wiedergabe_pct": 229.7,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Für Elise Violin Remix Legends Rising Part 3 & 4 #shorts",
-   "typ": "Short",
-   "laenge": "0:47",
-   "aufrufe": 88,
-   "stunden": 0.2,
-   "abos": 0,
-   "wiedergabe_pct": 37.8,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Rise Above the Storm – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
-   "typ": "Video",
-   "laenge": "9:55",
-   "aufrufe": 47,
-   "stunden": 1.8,
-   "abos": 0,
-   "wiedergabe_pct": 30.0,
-   "kategorie": "Violine"
-  },
-  {
    "kanal": "kids",
    "titel": "Alles hat seinen Platz Aufräumlied für Kinder #Shorts",
    "typ": "Short",
@@ -921,6 +756,204 @@
    "kategorie": "Kinderlied"
   },
   {
+   "kanal": "music",
+   "titel": "In the Hall of the Mountain King – Epic Violin Remix #shorts",
+   "typ": "Short",
+   "laenge": "0:56",
+   "aufrufe": 418,
+   "stunden": 1.2,
+   "abos": 1,
+   "wiedergabe_pct": 36.7,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Uplifting Violin Mix Energetic Electronic Violin Music for Focus & Motivation (12 Min)",
+   "typ": "Video",
+   "laenge": "12:22",
+   "aufrufe": 265,
+   "stunden": 13.6,
+   "abos": 1,
+   "wiedergabe_pct": 27.1,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Für Elise Violin Remix Legends Rising Part 1 & 2 – Epic Classical Violin Music Focus & Motivation",
+   "typ": "Video",
+   "laenge": "9:56",
+   "aufrufe": 203,
+   "stunden": 11.7,
+   "abos": 1,
+   "wiedergabe_pct": 40.9,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Für Elise – Epic Violin Remix #shorts",
+   "typ": "Short",
+   "laenge": "0:56",
+   "aufrufe": 182,
+   "stunden": 0.7,
+   "abos": 3,
+   "wiedergabe_pct": 51.2,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Epic Violin Mix – Powerful Boom Bap Violin #shorts",
+   "typ": "Short",
+   "laenge": "0:56",
+   "aufrufe": 180,
+   "stunden": 0.7,
+   "abos": 0,
+   "wiedergabe_pct": 45.8,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Uplifting Violin Mix – Euphoric Dance Violin #shorts",
+   "typ": "Short",
+   "laenge": "0:56",
+   "aufrufe": 172,
+   "stunden": 0.6,
+   "abos": 0,
+   "wiedergabe_pct": 49.5,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "In the Hall of the Mountain King Epic Violin Remix – Powerful Music for Motivation & Focus",
+   "typ": "Video",
+   "laenge": "9:55",
+   "aufrufe": 166,
+   "stunden": 8.1,
+   "abos": 1,
+   "wiedergabe_pct": 40.5,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Epic Violin Mix Powerful Cinematic Violin Music for Motivation & Focus (13 Min)",
+   "typ": "Video",
+   "laenge": "13:33",
+   "aufrufe": 154,
+   "stunden": 8.9,
+   "abos": 0,
+   "wiedergabe_pct": 27.4,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Csárdás – Fiery Gypsy Violin #shorts",
+   "typ": "Short",
+   "laenge": "0:56",
+   "aufrufe": 146,
+   "stunden": 1.5,
+   "abos": 2,
+   "wiedergabe_pct": 142.6,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Csárdás – Fiery Gypsy Violin Remix Hall of Legends | 10 Minutes [4K]",
+   "typ": "Video",
+   "laenge": "9:54",
+   "aufrufe": 128,
+   "stunden": 4.5,
+   "abos": 0,
+   "wiedergabe_pct": 24.6,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Für Elise Violin Remix Legends Rising Part 3 & 4 – Epic Classical Violin Music Focus & Motivation",
+   "typ": "Video",
+   "laenge": "9:56",
+   "aufrufe": 128,
+   "stunden": 7.3,
+   "abos": 0,
+   "wiedergabe_pct": 43.5,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Rise Above the Storm – Epic Violin #shorts",
+   "typ": "Short",
+   "laenge": "0:51",
+   "aufrufe": 116,
+   "stunden": 0.4,
+   "abos": 0,
+   "wiedergabe_pct": 47.8,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Csárdás – Fiery Gypsy Violin Remix #shorts",
+   "typ": "Short",
+   "laenge": "0:51",
+   "aufrufe": 98,
+   "stunden": 1.1,
+   "abos": 0,
+   "wiedergabe_pct": 229.7,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Für Elise Violin Remix Legends Rising Part 3 & 4 #shorts",
+   "typ": "Short",
+   "laenge": "0:47",
+   "aufrufe": 88,
+   "stunden": 0.2,
+   "abos": 0,
+   "wiedergabe_pct": 37.8,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Rise Above the Storm – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
+   "typ": "Video",
+   "laenge": "9:55",
+   "aufrufe": 50,
+   "stunden": 1.8,
+   "abos": 0,
+   "wiedergabe_pct": 30.0,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Every Night Ends With a Sunrise Epic Violin #shorts",
+   "typ": "Short",
+   "laenge": "0:51",
+   "aufrufe": 0,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Shadows to Sunrise – Epic Violin #shorts",
+   "typ": "Short",
+   "laenge": "0:51",
+   "aufrufe": 0,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Shadows to Sunrise – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
+   "typ": "Video",
+   "laenge": "9:55",
+   "aufrufe": 0,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Violine"
+  },
+  {
    "kanal": "schule",
    "titel": "Unterstützung & Widerstand einfach erklärt",
    "typ": "Short",
@@ -936,7 +969,7 @@
    "titel": "Drei weiße Soldaten einfach erklärt",
    "typ": "Short",
    "laenge": "0:22",
-   "aufrufe": 333,
+   "aufrufe": 337,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1473,61 +1506,6 @@
  ],
  "quellen": [
   {
-   "kanal": "music",
-   "quelle": "Shorts-Feed",
-   "aufrufe": 888
-  },
-  {
-   "kanal": "music",
-   "quelle": "Videovorschläge",
-   "aufrufe": 439
-  },
-  {
-   "kanal": "music",
-   "quelle": "YouTube-Suche",
-   "aufrufe": 402
-  },
-  {
-   "kanal": "music",
-   "quelle": "Startseite & Abos",
-   "aufrufe": 376
-  },
-  {
-   "kanal": "music",
-   "quelle": "Kanalseite",
-   "aufrufe": 171
-  },
-  {
-   "kanal": "music",
-   "quelle": "Playlists",
-   "aufrufe": 84
-  },
-  {
-   "kanal": "music",
-   "quelle": "Extern",
-   "aufrufe": 61
-  },
-  {
-   "kanal": "music",
-   "quelle": "Direkt/unbekannt",
-   "aufrufe": 51
-  },
-  {
-   "kanal": "music",
-   "quelle": "Abspanne",
-   "aufrufe": 3
-  },
-  {
-   "kanal": "music",
-   "quelle": "Benachrichtigungen",
-   "aufrufe": 2
-  },
-  {
-   "kanal": "music",
-   "quelle": "Sonstiges",
-   "aufrufe": 40
-  },
-  {
    "kanal": "kids",
    "quelle": "Shorts-Feed",
    "aufrufe": 171
@@ -1583,9 +1561,64 @@
    "aufrufe": 11
   },
   {
+   "kanal": "music",
+   "quelle": "Shorts-Feed",
+   "aufrufe": 888
+  },
+  {
+   "kanal": "music",
+   "quelle": "Videovorschläge",
+   "aufrufe": 439
+  },
+  {
+   "kanal": "music",
+   "quelle": "YouTube-Suche",
+   "aufrufe": 402
+  },
+  {
+   "kanal": "music",
+   "quelle": "Startseite & Abos",
+   "aufrufe": 376
+  },
+  {
+   "kanal": "music",
+   "quelle": "Kanalseite",
+   "aufrufe": 171
+  },
+  {
+   "kanal": "music",
+   "quelle": "Playlists",
+   "aufrufe": 84
+  },
+  {
+   "kanal": "music",
+   "quelle": "Extern",
+   "aufrufe": 61
+  },
+  {
+   "kanal": "music",
+   "quelle": "Direkt/unbekannt",
+   "aufrufe": 51
+  },
+  {
+   "kanal": "music",
+   "quelle": "Abspanne",
+   "aufrufe": 3
+  },
+  {
+   "kanal": "music",
+   "quelle": "Benachrichtigungen",
+   "aufrufe": 2
+  },
+  {
+   "kanal": "music",
+   "quelle": "Sonstiges",
+   "aufrufe": 40
+  },
+  {
    "kanal": "schule",
    "quelle": "Shorts-Feed",
-   "aufrufe": 2526
+   "aufrufe": 2525
   },
   {
    "kanal": "schule",
@@ -1625,20 +1658,6 @@
  ],
  "ueberblick": [
   {
-   "kanal": "music",
-   "abos_gesamt": 17,
-   "abos_28t": 10,
-   "aufrufe_28t": 2004,
-   "stunden_28t": 37.2,
-   "aufrufe_gesamt": 2517,
-   "stunden_gesamt": 64.9,
-   "gesehen_pct_28t": 37.4,
-   "aufrufe_jetzt": 2517,
-   "abos_jetzt": 17,
-   "videos_jetzt": 15,
-   "jetzt_um": "07.12. um 01:18 Uhr"
-  },
-  {
    "kanal": "kids",
    "abos_gesamt": 201587,
    "abos_28t": -103,
@@ -1653,18 +1672,32 @@
    "jetzt_um": "07.12. um 01:18 Uhr"
   },
   {
+   "kanal": "music",
+   "abos_gesamt": 17,
+   "abos_28t": 10,
+   "aufrufe_28t": 2004,
+   "stunden_28t": 37.2,
+   "aufrufe_gesamt": 2517,
+   "stunden_gesamt": 64.9,
+   "gesehen_pct_28t": 37.4,
+   "aufrufe_jetzt": 2517,
+   "abos_jetzt": 17,
+   "videos_jetzt": 15,
+   "jetzt_um": "07.12. um 14:34 Uhr"
+  },
+  {
    "kanal": "schule",
    "abos_gesamt": 13,
    "abos_28t": 13,
    "aufrufe_28t": 3870,
    "stunden_28t": 11.9,
-   "aufrufe_gesamt": 3932,
+   "aufrufe_gesamt": 4272,
    "stunden_gesamt": 11.9,
    "gesehen_pct_28t": 92.6,
-   "aufrufe_jetzt": 3932,
+   "aufrufe_jetzt": 4272,
    "abos_jetzt": 14,
    "videos_jetzt": 34,
-   "jetzt_um": "07.12. um 01:18 Uhr"
+   "jetzt_um": "07.12. um 14:34 Uhr"
   }
  ],
  "stand": "07.12.2026",
@@ -1682,5 +1715,5 @@
    "bis": "2026-12-04"
   }
  },
- "aktualisiert": "07.12.2026 um 01:18 Uhr"
+ "aktualisiert": "07.12.2026 um 14:34 Uhr"
 }
