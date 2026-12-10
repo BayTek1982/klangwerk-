@@ -727,7 +727,7 @@
    "titel": "Csárdás – Fiery Gypsy Violin Remix #shorts",
    "typ": "Short",
    "laenge": "0:51",
-   "aufrufe": 99,
+   "aufrufe": 102,
    "stunden": 1.1,
    "abos": 0,
    "wiedergabe_pct": 229.7,
@@ -757,6 +757,17 @@
   },
   {
    "kanal": "music",
+   "titel": "Every Night Ends With a Sunrise Epic Violin #shorts",
+   "typ": "Short",
+   "laenge": "0:51",
+   "aufrufe": 29,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
    "titel": "Shadows to Sunrise – Epic Violin #shorts",
    "typ": "Short",
    "laenge": "0:51",
@@ -764,17 +775,6 @@
    "stunden": 0.0,
    "abos": 0,
    "wiedergabe_pct": 64.3,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Every Night Ends With a Sunrise Epic Violin #shorts",
-   "typ": "Short",
-   "laenge": "0:51",
-   "aufrufe": 25,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
    "kategorie": "Violine"
   },
   {
@@ -1068,7 +1068,7 @@
    "titel": "Kann ein Quantencomputer Bitcoin knacken?",
    "typ": "Short",
    "laenge": "0:23",
-   "aufrufe": 62,
+   "aufrufe": 65,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1101,7 +1101,7 @@
    "titel": "BOS & CHoCH: Marktstruktur einfach erklärt",
    "typ": "Short",
    "laenge": "0:41",
-   "aufrufe": 54,
+   "aufrufe": 55,
    "stunden": 0.2,
    "abos": 1,
    "wiedergabe_pct": 89.0,
@@ -1123,7 +1123,7 @@
    "titel": "Tweezer Bottom einfach erklärt",
    "typ": "Short",
    "laenge": "0:21",
-   "aufrufe": 37,
+   "aufrufe": 49,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1142,6 +1142,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "Stop-Hunt & Liquidität einfach erklärt",
+   "typ": "Short",
+   "laenge": "0:41",
+   "aufrufe": 1,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
    "titel": "Morning Star: Wende nach oben erkennen (Short)",
    "typ": "Short",
    "laenge": "0:25",
@@ -1149,17 +1160,6 @@
    "stunden": 0.0,
    "abos": 0,
    "wiedergabe_pct": 0,
-   "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Stop-Hunt & Liquidität einfach erklärt",
-   "typ": "Short",
-   "laenge": "0:41",
-   "aufrufe": 0,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
    "kategorie": "Chart-Schule"
   },
   {
@@ -1613,7 +1613,7 @@
   {
    "kanal": "schule",
    "quelle": "Shorts-Feed",
-   "aufrufe": 3128
+   "aufrufe": 3127
   },
   {
    "kanal": "schule",
@@ -1648,7 +1648,7 @@
   {
    "kanal": "schule",
    "quelle": "Sonstiges",
-   "aufrufe": 194
+   "aufrufe": 193
   }
  ],
  "ueberblick": [
@@ -1658,13 +1658,13 @@
    "abos_28t": 9,
    "aufrufe_28t": 1408,
    "stunden_28t": 35.6,
-   "aufrufe_gesamt": 2562,
+   "aufrufe_gesamt": 2584,
    "stunden_gesamt": 66.7,
    "gesehen_pct_28t": 37.8,
-   "aufrufe_jetzt": 2583,
+   "aufrufe_jetzt": 2590,
    "abos_jetzt": 18,
    "videos_jetzt": 18,
-   "jetzt_um": "09.12. um 22:08 Uhr"
+   "jetzt_um": "10.12. um 10:43 Uhr"
   },
   {
    "kanal": "kids",
@@ -1678,7 +1678,7 @@
    "aufrufe_jetzt": 81407579,
    "abos_jetzt": 201000,
    "videos_jetzt": 77,
-   "jetzt_um": "09.12. um 22:08 Uhr"
+   "jetzt_um": "10.12. um 10:43 Uhr"
   },
   {
    "kanal": "schule",
@@ -1686,16 +1686,16 @@
    "abos_28t": 14,
    "aufrufe_28t": 4528,
    "stunden_28t": 12.8,
-   "aufrufe_gesamt": 4756,
+   "aufrufe_gesamt": 4838,
    "stunden_gesamt": 12.8,
    "gesehen_pct_28t": 89.8,
-   "aufrufe_jetzt": 4756,
+   "aufrufe_jetzt": 4838,
    "abos_jetzt": 14,
    "videos_jetzt": 39,
-   "jetzt_um": "09.12. um 22:08 Uhr"
+   "jetzt_um": "10.12. um 10:43 Uhr"
   }
  ],
- "stand": "09.12.2026",
+ "stand": "10.12.2026",
  "zeitraum": {
   "music": {
    "von": "2026-11-10",
@@ -1710,5 +1710,5 @@
    "bis": "2026-12-07"
   }
  },
- "aktualisiert": "09.12.2026 um 22:08 Uhr"
+ "aktualisiert": "10.12.2026 um 10:43 Uhr"
 }
