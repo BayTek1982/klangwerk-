@@ -374,7 +374,7 @@
   {
    "kanal": "kids",
    "datum": "2026-12-07",
-   "aufrufe": 30,
+   "aufrufe": 29,
    "stunden": 1.0,
    "abos": -2
   },
@@ -570,7 +570,7 @@
   {
    "kanal": "schule",
    "datum": "2026-12-07",
-   "aufrufe": 255,
+   "aufrufe": 252,
    "stunden": 0.2,
    "abos": 0
   },
@@ -672,7 +672,7 @@
    "titel": "Epic Violin Mix Powerful Cinematic Violin Music for Motivation & Focus (13 Min)",
    "typ": "Video",
    "laenge": "13:33",
-   "aufrufe": 165,
+   "aufrufe": 167,
    "stunden": 9.8,
    "abos": 0,
    "wiedergabe_pct": 28.6,
@@ -716,7 +716,7 @@
    "titel": "Rise Above the Storm – Epic Violin #shorts",
    "typ": "Short",
    "laenge": "0:51",
-   "aufrufe": 117,
+   "aufrufe": 119,
    "stunden": 0.4,
    "abos": 0,
    "wiedergabe_pct": 47.0,
@@ -749,7 +749,7 @@
    "titel": "Rise Above the Storm – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
    "typ": "Video",
    "laenge": "9:55",
-   "aufrufe": 57,
+   "aufrufe": 62,
    "stunden": 2.4,
    "abos": 0,
    "wiedergabe_pct": 30.8,
@@ -782,7 +782,7 @@
    "titel": "Shadows to Sunrise – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
    "typ": "Video",
    "laenge": "9:55",
-   "aufrufe": 9,
+   "aufrufe": 12,
    "stunden": 0.1,
    "abos": 0,
    "wiedergabe_pct": 6.8,
@@ -966,10 +966,21 @@
   },
   {
    "kanal": "schule",
+   "titel": "Öl −6 %: Exxon fällt, Airlines heben ab",
+   "typ": "Short",
+   "laenge": "0:36",
+   "aufrufe": 278,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Märkte heute"
+  },
+  {
+   "kanal": "schule",
    "titel": "Inside Bar einfach erklärt",
    "typ": "Short",
    "laenge": "0:22",
-   "aufrufe": 242,
+   "aufrufe": 239,
    "stunden": 0.2,
    "abos": 0,
    "wiedergabe_pct": 50.4,
@@ -1013,7 +1024,18 @@
    "titel": "Bitcoin fällt unter 50.000 Dollar nach Fed-Zinserhöhung",
    "typ": "Short",
    "laenge": "0:44",
-   "aufrufe": 105,
+   "aufrufe": 147,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Märkte heute"
+  },
+  {
+   "kanal": "schule",
+   "titel": "DAX verliert 2,3 % in einer Woche, BMW steigt",
+   "typ": "Short",
+   "laenge": "0:37",
+   "aufrufe": 100,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1032,6 +1054,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "Marubozu: Kerze ohne Dochte erklärt",
+   "typ": "Short",
+   "laenge": "0:22",
+   "aufrufe": 85,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
    "titel": "Hammer-Kerze einfach erklärt",
    "typ": "Short",
    "laenge": "0:20",
@@ -1039,6 +1072,17 @@
    "stunden": 0.1,
    "abos": 0,
    "wiedergabe_pct": 72.2,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
+   "titel": "Tweezer Top einfach erklärt",
+   "typ": "Short",
+   "laenge": "0:22",
+   "aufrufe": 79,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
    "kategorie": "Chart-Schule"
   },
   {
@@ -1054,17 +1098,6 @@
   },
   {
    "kanal": "schule",
-   "titel": "Tweezer Top einfach erklärt",
-   "typ": "Short",
-   "laenge": "0:22",
-   "aufrufe": 70,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
    "titel": "Kann ein Quantencomputer Bitcoin knacken?",
    "typ": "Short",
    "laenge": "0:23",
@@ -1073,17 +1106,6 @@
    "abos": 0,
    "wiedergabe_pct": 73.8,
    "kategorie": "Quanten-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Marubozu: Kerze ohne Dochte erklärt",
-   "typ": "Short",
-   "laenge": "0:22",
-   "aufrufe": 62,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
   },
   {
    "kanal": "schule",
@@ -1134,7 +1156,7 @@
    "titel": "DAX verliert 370 Punkte: Zinsangst trifft SAP",
    "typ": "Short",
    "laenge": "0:36",
-   "aufrufe": 34,
+   "aufrufe": 39,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1145,7 +1167,7 @@
    "titel": "KI-Bau pausiert: Warum fallen Nvidia, AMD und Intel?",
    "typ": "Short",
    "laenge": "0:42",
-   "aufrufe": 14,
+   "aufrufe": 15,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1480,28 +1502,6 @@
    "abos": 0,
    "wiedergabe_pct": null,
    "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Umgekehrter Hammer einfach erklärt",
-   "typ": "Short",
-   "laenge": "0:20",
-   "aufrufe": 0,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Hanging Man einfach erklärt",
-   "typ": "Short",
-   "laenge": "0:21",
-   "aufrufe": 0,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
   }
  ],
  "quellen": [
@@ -1613,7 +1613,7 @@
   {
    "kanal": "schule",
    "quelle": "Shorts-Feed",
-   "aufrufe": 3382
+   "aufrufe": 3378
   },
   {
    "kanal": "schule",
@@ -1662,37 +1662,37 @@
    "stunden_gesamt": 68.2,
    "gesehen_pct_28t": 37.8,
    "aufrufe_jetzt": 2626,
-   "abos_jetzt": 18,
+   "abos_jetzt": 19,
    "videos_jetzt": 18,
-   "jetzt_um": "12.12. um 00:36 Uhr"
+   "jetzt_um": "12.12. um 15:51 Uhr"
   },
   {
    "kanal": "kids",
    "abos_gesamt": 201563,
    "abos_28t": -112,
-   "aufrufe_28t": 562,
+   "aufrufe_28t": 561,
    "stunden_28t": 7.6,
-   "aufrufe_gesamt": 81407608,
+   "aufrufe_gesamt": 81407607,
    "stunden_gesamt": 13390947.5,
    "gesehen_pct_28t": 38.7,
-   "aufrufe_jetzt": 81407608,
+   "aufrufe_jetzt": 81407607,
    "abos_jetzt": 201000,
    "videos_jetzt": 77,
-   "jetzt_um": "12.12. um 00:36 Uhr"
+   "jetzt_um": "12.12. um 15:51 Uhr"
   },
   {
    "kanal": "schule",
    "abos_gesamt": 14,
    "abos_28t": 14,
-   "aufrufe_28t": 4848,
+   "aufrufe_28t": 4845,
    "stunden_28t": 13.2,
-   "aufrufe_gesamt": 5025,
+   "aufrufe_gesamt": 5161,
    "stunden_gesamt": 13.2,
    "gesehen_pct_28t": 88.9,
-   "aufrufe_jetzt": 5025,
-   "abos_jetzt": 17,
-   "videos_jetzt": 45,
-   "jetzt_um": "12.12. um 00:36 Uhr"
+   "aufrufe_jetzt": 5161,
+   "abos_jetzt": 18,
+   "videos_jetzt": 47,
+   "jetzt_um": "12.12. um 15:51 Uhr"
   }
  ],
  "stand": "12.12.2026",
@@ -1710,5 +1710,5 @@
    "bis": "2026-12-09"
   }
  },
- "aktualisiert": "12.12.2026 um 00:36 Uhr"
+ "aktualisiert": "12.12.2026 um 15:51 Uhr"
 }
