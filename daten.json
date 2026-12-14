@@ -647,6 +647,17 @@
   },
   {
    "kanal": "music",
+   "titel": "Epic Violin Mix Powerful Cinematic Violin Music for Motivation & Focus (13 Min)",
+   "typ": "Video",
+   "laenge": "13:33",
+   "aufrufe": 174,
+   "stunden": 10.2,
+   "abos": 0,
+   "wiedergabe_pct": 29.2,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
    "titel": "Uplifting Violin Mix – Euphoric Dance Violin #shorts",
    "typ": "Short",
    "laenge": "0:56",
@@ -658,21 +669,10 @@
   },
   {
    "kanal": "music",
-   "titel": "Epic Violin Mix Powerful Cinematic Violin Music for Motivation & Focus (13 Min)",
-   "typ": "Video",
-   "laenge": "13:33",
-   "aufrufe": 171,
-   "stunden": 10.2,
-   "abos": 0,
-   "wiedergabe_pct": 29.2,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
    "titel": "In the Hall of the Mountain King Epic Violin Remix – Powerful Music for Motivation & Focus",
    "typ": "Video",
    "laenge": "9:55",
-   "aufrufe": 170,
+   "aufrufe": 172,
    "stunden": 8.5,
    "abos": 1,
    "wiedergabe_pct": 40.5,
@@ -694,7 +694,7 @@
    "titel": "Csárdás – Fiery Gypsy Violin Remix Hall of Legends | 10 Minutes [4K]",
    "typ": "Video",
    "laenge": "9:54",
-   "aufrufe": 132,
+   "aufrufe": 135,
    "stunden": 4.5,
    "abos": 0,
    "wiedergabe_pct": 24.2,
@@ -749,7 +749,7 @@
    "titel": "Rise Above the Storm – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
    "typ": "Video",
    "laenge": "9:55",
-   "aufrufe": 64,
+   "aufrufe": 69,
    "stunden": 2.5,
    "abos": 0,
    "wiedergabe_pct": 30.1,
@@ -768,6 +768,17 @@
   },
   {
    "kanal": "music",
+   "titel": "Shadows to Sunrise – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
+   "typ": "Video",
+   "laenge": "9:55",
+   "aufrufe": 26,
+   "stunden": 0.1,
+   "abos": 0,
+   "wiedergabe_pct": 5.2,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
    "titel": "Shadows to Sunrise – Epic Violin #shorts",
    "typ": "Short",
    "laenge": "0:51",
@@ -775,17 +786,6 @@
    "stunden": 0.1,
    "abos": 0,
    "wiedergabe_pct": 43.4,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Shadows to Sunrise – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
-   "typ": "Video",
-   "laenge": "9:55",
-   "aufrufe": 22,
-   "stunden": 0.1,
-   "abos": 0,
-   "wiedergabe_pct": 5.2,
    "kategorie": "Violine"
   },
   {
@@ -958,7 +958,7 @@
    "titel": "Öl −6 %: Exxon fällt, Airlines heben ab",
    "typ": "Short",
    "laenge": "0:36",
-   "aufrufe": 502,
+   "aufrufe": 525,
    "stunden": 1.6,
    "abos": 0,
    "wiedergabe_pct": 258.7,
@@ -969,7 +969,7 @@
    "titel": "Drei weiße Soldaten einfach erklärt",
    "typ": "Short",
    "laenge": "0:22",
-   "aufrufe": 340,
+   "aufrufe": 341,
    "stunden": 0.5,
    "abos": 1,
    "wiedergabe_pct": 67.6,
@@ -980,7 +980,7 @@
    "titel": "Bitcoin +5 % am Wochenende: Kommt das Geld zurück?",
    "typ": "Short",
    "laenge": "0:39",
-   "aufrufe": 241,
+   "aufrufe": 324,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -991,7 +991,7 @@
    "titel": "Inside Bar einfach erklärt",
    "typ": "Short",
    "laenge": "0:22",
-   "aufrufe": 239,
+   "aufrufe": 241,
    "stunden": 0.2,
    "abos": 0,
    "wiedergabe_pct": 50.4,
@@ -1002,7 +1002,7 @@
    "titel": "DAX verliert 2,3 % in einer Woche, BMW steigt",
    "typ": "Short",
    "laenge": "0:37",
-   "aufrufe": 191,
+   "aufrufe": 210,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1013,7 +1013,7 @@
    "titel": "Harami-Kerzenmuster einfach erklärt",
    "typ": "Short",
    "laenge": "0:20",
-   "aufrufe": 160,
+   "aufrufe": 163,
    "stunden": 0.2,
    "abos": 0,
    "wiedergabe_pct": 61.8,
@@ -1024,7 +1024,7 @@
    "titel": "Bitcoin fällt unter 50.000 Dollar nach Fed-Zinserhöhung",
    "typ": "Short",
    "laenge": "0:44",
-   "aufrufe": 155,
+   "aufrufe": 157,
    "stunden": 0.3,
    "abos": 1,
    "wiedergabe_pct": 51.1,
@@ -1035,7 +1035,7 @@
    "titel": "Umgekehrter Hammer einfach erklärt",
    "typ": "Short",
    "laenge": "0:20",
-   "aufrufe": 132,
+   "aufrufe": 133,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1046,7 +1046,7 @@
    "titel": "Marubozu: Kerze ohne Dochte erklärt",
    "typ": "Short",
    "laenge": "0:22",
-   "aufrufe": 88,
+   "aufrufe": 91,
    "stunden": 0.1,
    "abos": 1,
    "wiedergabe_pct": 76.5,
@@ -1079,7 +1079,7 @@
    "titel": "Tweezer Top einfach erklärt",
    "typ": "Short",
    "laenge": "0:22",
-   "aufrufe": 80,
+   "aufrufe": 82,
    "stunden": 0.1,
    "abos": 1,
    "wiedergabe_pct": 60.1,
@@ -1090,7 +1090,7 @@
    "titel": "Hanging Man einfach erklärt",
    "typ": "Short",
    "laenge": "0:21",
-   "aufrufe": 77,
+   "aufrufe": 78,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1112,7 +1112,7 @@
    "titel": "Kann ein Quantencomputer Bitcoin knacken?",
    "typ": "Short",
    "laenge": "0:23",
-   "aufrufe": 73,
+   "aufrufe": 75,
    "stunden": 0.1,
    "abos": 0,
    "wiedergabe_pct": 75.9,
@@ -1134,7 +1134,7 @@
    "titel": "Evening Star: Wende nach unten erkennen",
    "typ": "Short",
    "laenge": "0:26",
-   "aufrufe": 51,
+   "aufrufe": 52,
    "stunden": 0.1,
    "abos": 0,
    "wiedergabe_pct": 59.0,
@@ -1145,7 +1145,7 @@
    "titel": "Tweezer Bottom einfach erklärt",
    "typ": "Short",
    "laenge": "0:21",
-   "aufrufe": 50,
+   "aufrufe": 51,
    "stunden": 0.0,
    "abos": 0,
    "wiedergabe_pct": 30.0,
@@ -1156,7 +1156,7 @@
    "titel": "DAX verliert 370 Punkte: Zinsangst trifft SAP",
    "typ": "Short",
    "laenge": "0:36",
-   "aufrufe": 42,
+   "aufrufe": 44,
    "stunden": 0.1,
    "abos": 0,
    "wiedergabe_pct": 35.0,
@@ -1167,7 +1167,7 @@
    "titel": "3 Zinsentscheidungen in einer Woche: Das kommt",
    "typ": "Short",
    "laenge": "0:38",
-   "aufrufe": 18,
+   "aufrufe": 36,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1178,7 +1178,7 @@
    "titel": "KI-Bau pausiert: Warum fallen Nvidia, AMD und Intel?",
    "typ": "Short",
    "laenge": "0:42",
-   "aufrufe": 15,
+   "aufrufe": 16,
    "stunden": 0.1,
    "abos": 0,
    "wiedergabe_pct": 96.0,
@@ -1189,10 +1189,21 @@
    "titel": "Stop-Hunt & Liquidität einfach erklärt",
    "typ": "Short",
    "laenge": "0:41",
-   "aufrufe": 5,
+   "aufrufe": 6,
    "stunden": 0.0,
    "abos": 0,
    "wiedergabe_pct": 137.4,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
+   "titel": "Morning Star: Wende nach oben erkennen",
+   "typ": "Short",
+   "laenge": "0:25",
+   "aufrufe": 5,
+   "stunden": 0.0,
+   "abos": 0,
+   "wiedergabe_pct": 128.4,
    "kategorie": "Chart-Schule"
   },
   {
@@ -1205,17 +1216,6 @@
    "abos": 0,
    "wiedergabe_pct": 98.8,
    "kategorie": "Märkte heute"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Morning Star: Wende nach oben erkennen",
-   "typ": "Short",
-   "laenge": "0:25",
-   "aufrufe": 4,
-   "stunden": 0.0,
-   "abos": 0,
-   "wiedergabe_pct": 128.4,
-   "kategorie": "Chart-Schule"
   },
   {
    "kanal": "schule",
@@ -1563,7 +1563,7 @@
   {
    "kanal": "kids",
    "quelle": "YouTube-Suche",
-   "aufrufe": 155
+   "aufrufe": 156
   },
   {
    "kanal": "kids",
@@ -1588,7 +1588,7 @@
   {
    "kanal": "kids",
    "quelle": "Direkt/unbekannt",
-   "aufrufe": 32
+   "aufrufe": 31
   },
   {
    "kanal": "kids",
@@ -1613,7 +1613,7 @@
   {
    "kanal": "schule",
    "quelle": "Shorts-Feed",
-   "aufrufe": 3754
+   "aufrufe": 3755
   },
   {
    "kanal": "schule",
@@ -1648,7 +1648,7 @@
   {
    "kanal": "schule",
    "quelle": "Sonstiges",
-   "aufrufe": 223
+   "aufrufe": 222
   }
  ],
  "ueberblick": [
@@ -1661,10 +1661,10 @@
    "aufrufe_gesamt": 2656,
    "stunden_gesamt": 69.7,
    "gesehen_pct_28t": 38.8,
-   "aufrufe_jetzt": 2656,
+   "aufrufe_jetzt": 2663,
    "abos_jetzt": 20,
    "videos_jetzt": 18,
-   "jetzt_um": "13.12. um 22:43 Uhr"
+   "jetzt_um": "14.12. um 15:14 Uhr"
   },
   {
    "kanal": "kids",
@@ -1678,7 +1678,7 @@
    "aufrufe_jetzt": 81407652,
    "abos_jetzt": 201000,
    "videos_jetzt": 79,
-   "jetzt_um": "13.12. um 22:43 Uhr"
+   "jetzt_um": "14.12. um 15:14 Uhr"
   },
   {
    "kanal": "schule",
@@ -1686,16 +1686,16 @@
    "abos_28t": 16,
    "aufrufe_28t": 5375,
    "stunden_28t": 15.6,
-   "aufrufe_gesamt": 5983,
+   "aufrufe_gesamt": 6523,
    "stunden_gesamt": 15.6,
    "gesehen_pct_28t": 93.1,
-   "aufrufe_jetzt": 5983,
+   "aufrufe_jetzt": 6523,
    "abos_jetzt": 20,
    "videos_jetzt": 51,
-   "jetzt_um": "13.12. um 22:43 Uhr"
+   "jetzt_um": "14.12. um 15:14 Uhr"
   }
  ],
- "stand": "13.12.2026",
+ "stand": "14.12.2026",
  "zeitraum": {
   "music": {
    "von": "2026-11-14",
@@ -1710,5 +1710,5 @@
    "bis": "2026-12-11"
   }
  },
- "aktualisiert": "13.12.2026 um 22:43 Uhr"
+ "aktualisiert": "14.12.2026 um 15:14 Uhr"
 }
