@@ -606,7 +606,7 @@
    "titel": "Uplifting Violin Mix Energetic Electronic Violin Music for Focus & Motivation (12 Min)",
    "typ": "Video",
    "laenge": "12:22",
-   "aufrufe": 284,
+   "aufrufe": 285,
    "stunden": 15.0,
    "abos": 1,
    "wiedergabe_pct": 28.2,
@@ -694,7 +694,7 @@
    "titel": "Csárdás – Fiery Gypsy Violin Remix Hall of Legends | 10 Minutes [4K]",
    "typ": "Video",
    "laenge": "9:54",
-   "aufrufe": 137,
+   "aufrufe": 138,
    "stunden": 4.5,
    "abos": 0,
    "wiedergabe_pct": 23.6,
@@ -969,7 +969,7 @@
    "titel": "Schulter-Kopf-Schulter einfach erklärt",
    "typ": "Short",
    "laenge": "0:24",
-   "aufrufe": 404,
+   "aufrufe": 411,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1032,6 +1032,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "Dow Jones: Das ganze Jahresplus ist weg",
+   "typ": "Short",
+   "laenge": "0:39",
+   "aufrufe": 199,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Märkte heute"
+  },
+  {
+   "kanal": "schule",
    "titel": "Drei schwarze Krähen einfach erklärt",
    "typ": "Short",
    "laenge": "0:22",
@@ -1046,7 +1057,7 @@
    "titel": "Harami-Kerzenmuster einfach erklärt",
    "typ": "Short",
    "laenge": "0:20",
-   "aufrufe": 163,
+   "aufrufe": 164,
    "stunden": 0.2,
    "abos": 0,
    "wiedergabe_pct": 63.0,
@@ -1065,21 +1076,10 @@
   },
   {
    "kanal": "schule",
-   "titel": "Dow Jones: Das ganze Jahresplus ist weg",
-   "typ": "Short",
-   "laenge": "0:39",
-   "aufrufe": 150,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Märkte heute"
-  },
-  {
-   "kanal": "schule",
    "titel": "Oracle-Aktie +9 % nach den Zahlen",
    "typ": "Short",
    "laenge": "0:36",
-   "aufrufe": 130,
+   "aufrufe": 131,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1167,7 +1167,7 @@
    "titel": "Rheinmetall +4 %, aber −47 % im Jahr",
    "typ": "Short",
    "laenge": "0:42",
-   "aufrufe": 73,
+   "aufrufe": 74,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1219,21 +1219,10 @@
   },
   {
    "kanal": "schule",
-   "titel": "Oracle: +38 % Umsatz, aber 24 Mrd. $ fehlen",
-   "typ": "Short",
-   "laenge": "0:50",
-   "aufrufe": 38,
-   "stunden": 0.1,
-   "abos": 0,
-   "wiedergabe_pct": 82.9,
-   "kategorie": "Märkte heute"
-  },
-  {
-   "kanal": "schule",
    "titel": "Bayer +4,8 %: Der Konkurrent scheitert",
    "typ": "Short",
    "laenge": "0:40",
-   "aufrufe": 35,
+   "aufrufe": 39,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1241,10 +1230,21 @@
   },
   {
    "kanal": "schule",
+   "titel": "Oracle: +38 % Umsatz, aber 24 Mrd. $ fehlen",
+   "typ": "Short",
+   "laenge": "0:50",
+   "aufrufe": 39,
+   "stunden": 0.1,
+   "abos": 0,
+   "wiedergabe_pct": 82.9,
+   "kategorie": "Märkte heute"
+  },
+  {
+   "kanal": "schule",
    "titel": "Boeing Aktie: minus 5,4 % an einem Tag",
    "typ": "Short",
    "laenge": "0:35",
-   "aufrufe": 32,
+   "aufrufe": 33,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1664,7 +1664,7 @@
    "aufrufe_jetzt": 2711,
    "abos_jetzt": 20,
    "videos_jetzt": 18,
-   "jetzt_um": "17.12. um 01:08 Uhr"
+   "jetzt_um": "17.12. um 06:56 Uhr"
   },
   {
    "kanal": "kids",
@@ -1678,7 +1678,7 @@
    "aufrufe_jetzt": 81407749,
    "abos_jetzt": 201000,
    "videos_jetzt": 85,
-   "jetzt_um": "17.12. um 01:08 Uhr"
+   "jetzt_um": "17.12. um 06:56 Uhr"
   },
   {
    "kanal": "schule",
@@ -1692,7 +1692,7 @@
    "aufrufe_jetzt": 7888,
    "abos_jetzt": 20,
    "videos_jetzt": 66,
-   "jetzt_um": "17.12. um 01:08 Uhr"
+   "jetzt_um": "17.12. um 06:56 Uhr"
   }
  ],
  "stand": "17.12.2026",
@@ -1710,5 +1710,5 @@
    "bis": "2026-12-14"
   }
  },
- "aktualisiert": "17.12.2026 um 01:08 Uhr"
+ "aktualisiert": "17.12.2026 um 06:56 Uhr"
 }
