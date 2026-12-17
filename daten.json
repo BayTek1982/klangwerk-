@@ -595,7 +595,7 @@
    "titel": "In the Hall of the Mountain King – Epic Violin Remix #shorts",
    "typ": "Short",
    "laenge": "0:56",
-   "aufrufe": 419,
+   "aufrufe": 420,
    "stunden": 1.2,
    "abos": 1,
    "wiedergabe_pct": 36.7,
@@ -628,7 +628,7 @@
    "titel": "Für Elise – Epic Violin Remix #shorts",
    "typ": "Short",
    "laenge": "0:56",
-   "aufrufe": 184,
+   "aufrufe": 185,
    "stunden": 0.7,
    "abos": 3,
    "wiedergabe_pct": 50.7,
@@ -716,7 +716,7 @@
    "titel": "Rise Above the Storm – Epic Violin #shorts",
    "typ": "Short",
    "laenge": "0:51",
-   "aufrufe": 120,
+   "aufrufe": 121,
    "stunden": 0.4,
    "abos": 0,
    "wiedergabe_pct": 46.4,
@@ -727,7 +727,7 @@
    "titel": "Csárdás – Fiery Gypsy Violin Remix #shorts",
    "typ": "Short",
    "laenge": "0:51",
-   "aufrufe": 102,
+   "aufrufe": 104,
    "stunden": 1.1,
    "abos": 0,
    "wiedergabe_pct": 224.6,
@@ -738,7 +738,7 @@
    "titel": "Für Elise Violin Remix Legends Rising Part 3 & 4 #shorts",
    "typ": "Short",
    "laenge": "0:47",
-   "aufrufe": 89,
+   "aufrufe": 90,
    "stunden": 0.2,
    "abos": 0,
    "wiedergabe_pct": 37.8,
@@ -760,7 +760,7 @@
    "titel": "Every Night Ends With a Sunrise Epic Violin #shorts",
    "typ": "Short",
    "laenge": "0:51",
-   "aufrufe": 34,
+   "aufrufe": 35,
    "stunden": 0.2,
    "abos": 0,
    "wiedergabe_pct": 252.9,
@@ -771,7 +771,7 @@
    "titel": "Shadows to Sunrise – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
    "typ": "Video",
    "laenge": "9:55",
-   "aufrufe": 32,
+   "aufrufe": 33,
    "stunden": 0.4,
    "abos": 1,
    "wiedergabe_pct": 10.2,
@@ -958,7 +958,7 @@
    "titel": "Öl −6 %: Exxon fällt, Airlines heben ab",
    "typ": "Short",
    "laenge": "0:36",
-   "aufrufe": 529,
+   "aufrufe": 530,
    "stunden": 2.7,
    "abos": 1,
    "wiedergabe_pct": 105.3,
@@ -969,7 +969,7 @@
    "titel": "Schulter-Kopf-Schulter einfach erklärt",
    "typ": "Short",
    "laenge": "0:24",
-   "aufrufe": 411,
+   "aufrufe": 414,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1035,7 +1035,7 @@
    "titel": "Dow Jones: Das ganze Jahresplus ist weg",
    "typ": "Short",
    "laenge": "0:39",
-   "aufrufe": 199,
+   "aufrufe": 209,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1079,7 +1079,7 @@
    "titel": "Oracle-Aktie +9 % nach den Zahlen",
    "typ": "Short",
    "laenge": "0:36",
-   "aufrufe": 131,
+   "aufrufe": 136,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1153,6 +1153,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "Rheinmetall +4 %, aber −47 % im Jahr",
+   "typ": "Short",
+   "laenge": "0:42",
+   "aufrufe": 76,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Märkte heute"
+  },
+  {
+   "kanal": "schule",
    "titel": "Kann ein Quantencomputer Bitcoin knacken?",
    "typ": "Short",
    "laenge": "0:23",
@@ -1161,17 +1172,6 @@
    "abos": 0,
    "wiedergabe_pct": 75.0,
    "kategorie": "Quanten-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Rheinmetall +4 %, aber −47 % im Jahr",
-   "typ": "Short",
-   "laenge": "0:42",
-   "aufrufe": 74,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Märkte heute"
   },
   {
    "kanal": "schule",
@@ -1219,21 +1219,10 @@
   },
   {
    "kanal": "schule",
-   "titel": "Bayer +4,8 %: Der Konkurrent scheitert",
-   "typ": "Short",
-   "laenge": "0:40",
-   "aufrufe": 39,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Märkte heute"
-  },
-  {
-   "kanal": "schule",
    "titel": "Oracle: +38 % Umsatz, aber 24 Mrd. $ fehlen",
    "typ": "Short",
    "laenge": "0:50",
-   "aufrufe": 39,
+   "aufrufe": 41,
    "stunden": 0.1,
    "abos": 0,
    "wiedergabe_pct": 82.9,
@@ -1241,10 +1230,32 @@
   },
   {
    "kanal": "schule",
+   "titel": "Bayer +4,8 %: Der Konkurrent scheitert",
+   "typ": "Short",
+   "laenge": "0:40",
+   "aufrufe": 40,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Märkte heute"
+  },
+  {
+   "kanal": "schule",
    "titel": "Boeing Aktie: minus 5,4 % an einem Tag",
    "typ": "Short",
    "laenge": "0:35",
-   "aufrufe": 33,
+   "aufrufe": 35,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Märkte heute"
+  },
+  {
+   "kanal": "schule",
+   "titel": "S&P 500 unter 7.000 – und keiner nennt den Grund",
+   "typ": "Short",
+   "laenge": "0:33",
+   "aufrufe": 16,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1263,10 +1274,10 @@
   },
   {
    "kanal": "schule",
-   "titel": "S&P 500 unter 7.000 – und keiner nennt den Grund",
+   "titel": "Zwei Chipriesen ziehen Südkoreas Börse runter",
    "typ": "Short",
-   "laenge": "0:33",
-   "aufrufe": 15,
+   "laenge": "0:37",
+   "aufrufe": 9,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1274,9 +1285,9 @@
   },
   {
    "kanal": "schule",
-   "titel": "Zwei Chipriesen ziehen Südkoreas Börse runter",
+   "titel": "Heidelberg Materials −7 %: Was ist ein Pre-Close-Call?",
    "typ": "Short",
-   "laenge": "0:37",
+   "laenge": "0:45",
    "aufrufe": 8,
    "stunden": null,
    "abos": 0,
@@ -1293,17 +1304,6 @@
    "abos": 0,
    "wiedergabe_pct": null,
    "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Heidelberg Materials −7 %: Was ist ein Pre-Close-Call?",
-   "typ": "Short",
-   "laenge": "0:45",
-   "aufrufe": 7,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Märkte heute"
   },
   {
    "kanal": "schule",
@@ -1332,7 +1332,7 @@
    "titel": "Doppelter Boden: die W-Formation erklärt",
    "typ": "Short",
    "laenge": "0:22",
-   "aufrufe": 0,
+   "aufrufe": 1,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1513,7 +1513,7 @@
   {
    "kanal": "music",
    "quelle": "Videovorschläge",
-   "aufrufe": 488
+   "aufrufe": 490
   },
   {
    "kanal": "music",
@@ -1523,7 +1523,7 @@
   {
    "kanal": "music",
    "quelle": "Startseite & Abos",
-   "aufrufe": 404
+   "aufrufe": 405
   },
   {
    "kanal": "music",
@@ -1538,7 +1538,7 @@
   {
    "kanal": "music",
    "quelle": "Direkt/unbekannt",
-   "aufrufe": 69
+   "aufrufe": 67
   },
   {
    "kanal": "music",
@@ -1603,22 +1603,22 @@
   {
    "kanal": "kids",
    "quelle": "Kanalseite",
-   "aufrufe": 22
+   "aufrufe": 23
   },
   {
    "kanal": "kids",
    "quelle": "Sonstiges",
-   "aufrufe": 7
+   "aufrufe": 6
   },
   {
    "kanal": "schule",
    "quelle": "Shorts-Feed",
-   "aufrufe": 5231
+   "aufrufe": 5213
   },
   {
    "kanal": "schule",
    "quelle": "YouTube-Suche",
-   "aufrufe": 1276
+   "aufrufe": 1277
   },
   {
    "kanal": "schule",
@@ -1664,7 +1664,7 @@
    "aufrufe_jetzt": 2711,
    "abos_jetzt": 20,
    "videos_jetzt": 18,
-   "jetzt_um": "17.12. um 06:56 Uhr"
+   "jetzt_um": "17.12. um 14:11 Uhr"
   },
   {
    "kanal": "kids",
@@ -1678,7 +1678,7 @@
    "aufrufe_jetzt": 81407749,
    "abos_jetzt": 201000,
    "videos_jetzt": 85,
-   "jetzt_um": "17.12. um 06:56 Uhr"
+   "jetzt_um": "17.12. um 14:11 Uhr"
   },
   {
    "kanal": "schule",
@@ -1686,13 +1686,13 @@
    "abos_28t": 19,
    "aufrufe_28t": 7186,
    "stunden_28t": 19.1,
-   "aufrufe_gesamt": 7888,
+   "aufrufe_gesamt": 8134,
    "stunden_gesamt": 19.1,
    "gesehen_pct_28t": 83.0,
-   "aufrufe_jetzt": 7888,
+   "aufrufe_jetzt": 8134,
    "abos_jetzt": 20,
    "videos_jetzt": 66,
-   "jetzt_um": "17.12. um 06:56 Uhr"
+   "jetzt_um": "17.12. um 14:12 Uhr"
   }
  ],
  "stand": "17.12.2026",
@@ -1710,5 +1710,5 @@
    "bis": "2026-12-14"
   }
  },
- "aktualisiert": "17.12.2026 um 06:56 Uhr"
+ "aktualisiert": "17.12.2026 um 14:12 Uhr"
 }
