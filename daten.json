@@ -2,13 +2,6 @@
  "taeglich": [
   {
    "kanal": "music",
-   "datum": "2026-11-16",
-   "aufrufe": 27,
-   "stunden": 1.4,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
    "datum": "2026-11-17",
    "aufrufe": 29,
    "stunden": 2.2,
@@ -197,11 +190,11 @@
    "abos": 1
   },
   {
-   "kanal": "kids",
-   "datum": "2026-11-16",
-   "aufrufe": 21,
-   "stunden": 0.2,
-   "abos": -5
+   "kanal": "music",
+   "datum": "2026-12-14",
+   "aufrufe": 17,
+   "stunden": 0.6,
+   "abos": 0
   },
   {
    "kanal": "kids",
@@ -393,11 +386,11 @@
    "abos": -10
   },
   {
-   "kanal": "schule",
-   "datum": "2026-11-16",
-   "aufrufe": 0,
-   "stunden": 0.0,
-   "abos": 0
+   "kanal": "kids",
+   "datum": "2026-12-14",
+   "aufrufe": 33,
+   "stunden": 0.2,
+   "abos": -1
   },
   {
    "kanal": "schule",
@@ -577,7 +570,7 @@
   {
    "kanal": "schule",
    "datum": "2026-12-12",
-   "aufrufe": 589,
+   "aufrufe": 584,
    "stunden": 1.3,
    "abos": 1
   },
@@ -587,6 +580,13 @@
    "aufrufe": 642,
    "stunden": 1.3,
    "abos": 2
+  },
+  {
+   "kanal": "schule",
+   "datum": "2026-12-14",
+   "aufrufe": 589,
+   "stunden": 0.9,
+   "abos": 0
   }
  ],
  "videos": [
@@ -606,8 +606,8 @@
    "titel": "Uplifting Violin Mix Energetic Electronic Violin Music for Focus & Motivation (12 Min)",
    "typ": "Video",
    "laenge": "12:22",
-   "aufrufe": 282,
-   "stunden": 14.9,
+   "aufrufe": 284,
+   "stunden": 15.0,
    "abos": 1,
    "wiedergabe_pct": 28.2,
    "kategorie": "Violine"
@@ -618,9 +618,9 @@
    "typ": "Video",
    "laenge": "9:56",
    "aufrufe": 207,
-   "stunden": 12.1,
+   "stunden": 12.2,
    "abos": 1,
-   "wiedergabe_pct": 41.6,
+   "wiedergabe_pct": 41.5,
    "kategorie": "Violine"
   },
   {
@@ -631,7 +631,7 @@
    "aufrufe": 184,
    "stunden": 0.7,
    "abos": 3,
-   "wiedergabe_pct": 51.0,
+   "wiedergabe_pct": 50.7,
    "kategorie": "Violine"
   },
   {
@@ -650,10 +650,10 @@
    "titel": "Epic Violin Mix Powerful Cinematic Violin Music for Motivation & Focus (13 Min)",
    "typ": "Video",
    "laenge": "13:33",
-   "aufrufe": 178,
-   "stunden": 10.7,
+   "aufrufe": 179,
+   "stunden": 11.1,
    "abos": 0,
-   "wiedergabe_pct": 29.4,
+   "wiedergabe_pct": 29.8,
    "kategorie": "Violine"
   },
   {
@@ -664,7 +664,7 @@
    "aufrufe": 174,
    "stunden": 8.5,
    "abos": 1,
-   "wiedergabe_pct": 40.2,
+   "wiedergabe_pct": 39.7,
    "kategorie": "Violine"
   },
   {
@@ -694,10 +694,10 @@
    "titel": "Csárdás – Fiery Gypsy Violin Remix Hall of Legends | 10 Minutes [4K]",
    "typ": "Video",
    "laenge": "9:54",
-   "aufrufe": 136,
+   "aufrufe": 137,
    "stunden": 4.5,
    "abos": 0,
-   "wiedergabe_pct": 23.8,
+   "wiedergabe_pct": 23.6,
    "kategorie": "Violine"
   },
   {
@@ -750,9 +750,9 @@
    "typ": "Video",
    "laenge": "9:55",
    "aufrufe": 74,
-   "stunden": 2.9,
+   "stunden": 3.1,
    "abos": 1,
-   "wiedergabe_pct": 31.9,
+   "wiedergabe_pct": 32.8,
    "kategorie": "Violine"
   },
   {
@@ -774,7 +774,7 @@
    "aufrufe": 32,
    "stunden": 0.4,
    "abos": 1,
-   "wiedergabe_pct": 11.1,
+   "wiedergabe_pct": 10.2,
    "kategorie": "Violine"
   },
   {
@@ -790,35 +790,35 @@
   },
   {
    "kanal": "kids",
-   "titel": "Minecraft PS4 - Lederrüstung selber einfärben - Tipps und Tricks",
-   "typ": "Video",
-   "laenge": "2:19",
-   "aufrufe": 65,
-   "stunden": 0.8,
-   "abos": 0,
-   "wiedergabe_pct": 39.9,
-   "kategorie": "Alte Videos"
-  },
-  {
-   "kanal": "kids",
    "titel": "Türchen für Türchen – Adventskalender-Lied für Kinder",
    "typ": "Video",
    "laenge": "2:59",
-   "aufrufe": 59,
+   "aufrufe": 62,
    "stunden": 0.7,
    "abos": 0,
-   "wiedergabe_pct": 23.2,
+   "wiedergabe_pct": 22.8,
    "kategorie": "Kinderlied"
+  },
+  {
+   "kanal": "kids",
+   "titel": "Minecraft PS4 - Lederrüstung selber einfärben - Tipps und Tricks",
+   "typ": "Video",
+   "laenge": "2:19",
+   "aufrufe": 60,
+   "stunden": 0.8,
+   "abos": 0,
+   "wiedergabe_pct": 38.5,
+   "kategorie": "Alte Videos"
   },
   {
    "kanal": "kids",
    "titel": "Enderportal bauen Minecraft-Tipp für Kinder #shorts",
    "typ": "Short",
    "laenge": "2:36",
-   "aufrufe": 50,
+   "aufrufe": 42,
    "stunden": 1.4,
    "abos": 0,
-   "wiedergabe_pct": 104.2,
+   "wiedergabe_pct": 107.6,
    "kategorie": "Minecraft-Tipp"
   },
   {
@@ -845,17 +845,6 @@
   },
   {
    "kanal": "kids",
-   "titel": "Minecraft PS4 - So baut man ein Enderportal - Tipps und Tricks",
-   "typ": "Video",
-   "laenge": "2:36",
-   "aufrufe": 32,
-   "stunden": 1.0,
-   "abos": 0,
-   "wiedergabe_pct": 70.4,
-   "kategorie": "Alte Videos"
-  },
-  {
-   "kanal": "kids",
    "titel": "Sieben Tage hat die Woche Wochentage lernen – Kinderlied zum Mitsingen",
    "typ": "Video",
    "laenge": "2:59",
@@ -867,6 +856,17 @@
   },
   {
    "kanal": "kids",
+   "titel": "Minecraft PS4 - So baut man ein Enderportal - Tipps und Tricks",
+   "typ": "Video",
+   "laenge": "2:36",
+   "aufrufe": 31,
+   "stunden": 0.9,
+   "abos": 0,
+   "wiedergabe_pct": 70.8,
+   "kategorie": "Alte Videos"
+  },
+  {
+   "kanal": "kids",
    "titel": "Polizei jagt Frederik mit TUT TUT BABY FLITZER!!!!",
    "typ": "Video",
    "laenge": "1:02",
@@ -875,6 +875,17 @@
    "abos": 0,
    "wiedergabe_pct": 19.6,
    "kategorie": "Alte Videos"
+  },
+  {
+   "kanal": "kids",
+   "titel": "Kleiner Stern, leuchte hell – Weihnachtliches Schlaflied für Kinder",
+   "typ": "Video",
+   "laenge": "3:01",
+   "aufrufe": 28,
+   "stunden": 0.3,
+   "abos": 0,
+   "wiedergabe_pct": 25.1,
+   "kategorie": "Kinderlied"
   },
   {
    "kanal": "kids",
@@ -903,11 +914,33 @@
    "titel": "TUT TUT BABY Flitzer!!! Vorstellung von 16 TUT TUT BABY Flitzer! B. Brüder",
    "typ": "Video",
    "laenge": "3:20",
-   "aufrufe": 22,
+   "aufrufe": 23,
    "stunden": 0.4,
    "abos": 0,
-   "wiedergabe_pct": 34.6,
+   "wiedergabe_pct": 32.4,
    "kategorie": "Alte Videos"
+  },
+  {
+   "kanal": "kids",
+   "titel": "Der Weihnachtsmann hat Schnupfen – lustiges Weihnachtslied für Kinder",
+   "typ": "Video",
+   "laenge": "3:00",
+   "aufrufe": 23,
+   "stunden": 0.4,
+   "abos": 0,
+   "wiedergabe_pct": 26.8,
+   "kategorie": "Kinderlied"
+  },
+  {
+   "kanal": "kids",
+   "titel": "Der Weihnachtsmann hat Schnupfen",
+   "typ": "Short",
+   "laenge": "0:36",
+   "aufrufe": 23,
+   "stunden": 0.1,
+   "abos": 0,
+   "wiedergabe_pct": 55.4,
+   "kategorie": "Kinderlied"
   },
   {
    "kanal": "kids",
@@ -921,58 +954,14 @@
    "kategorie": "Kinderlied"
   },
   {
-   "kanal": "kids",
-   "titel": "Der Weihnachtsmann hat Schnupfen – lustiges Weihnachtslied für Kinder",
-   "typ": "Video",
-   "laenge": "3:00",
-   "aufrufe": 21,
-   "stunden": 0.3,
-   "abos": 0,
-   "wiedergabe_pct": 25.7,
-   "kategorie": "Kinderlied"
-  },
-  {
-   "kanal": "kids",
-   "titel": "Der Weihnachtsmann hat Schnupfen",
-   "typ": "Short",
-   "laenge": "0:36",
-   "aufrufe": 20,
-   "stunden": 0.1,
-   "abos": 0,
-   "wiedergabe_pct": 61.8,
-   "kategorie": "Kinderlied"
-  },
-  {
-   "kanal": "kids",
-   "titel": "Schrubbi-Schrubb Zähne putzen mit Spaß! | Kinderlied zum Mitsingen",
-   "typ": "Video",
-   "laenge": "3:01",
-   "aufrufe": 17,
-   "stunden": 0.3,
-   "abos": 0,
-   "wiedergabe_pct": 33.2,
-   "kategorie": "Kinderlied"
-  },
-  {
    "kanal": "schule",
    "titel": "Öl −6 %: Exxon fällt, Airlines heben ab",
    "typ": "Short",
    "laenge": "0:36",
    "aufrufe": 529,
-   "stunden": 2.6,
+   "stunden": 2.7,
    "abos": 1,
    "wiedergabe_pct": 105.3,
-   "kategorie": "Märkte heute"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Bitcoin +5 % am Wochenende: Kommt das Geld zurück?",
-   "typ": "Short",
-   "laenge": "0:39",
-   "aufrufe": 398,
-   "stunden": 0.5,
-   "abos": 0,
-   "wiedergabe_pct": 48.3,
    "kategorie": "Märkte heute"
   },
   {
@@ -980,11 +969,22 @@
    "titel": "Schulter-Kopf-Schulter einfach erklärt",
    "typ": "Short",
    "laenge": "0:24",
-   "aufrufe": 394,
+   "aufrufe": 404,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
    "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
+   "titel": "Bitcoin +5 % am Wochenende: Kommt das Geld zurück?",
+   "typ": "Short",
+   "laenge": "0:39",
+   "aufrufe": 398,
+   "stunden": 0.7,
+   "abos": 0,
+   "wiedergabe_pct": 47.9,
+   "kategorie": "Märkte heute"
   },
   {
    "kanal": "schule",
@@ -1010,35 +1010,35 @@
   },
   {
    "kanal": "schule",
-   "titel": "DAX verliert 2,3 % in einer Woche, BMW steigt",
-   "typ": "Short",
-   "laenge": "0:37",
-   "aufrufe": 210,
-   "stunden": 0.3,
-   "abos": 0,
-   "wiedergabe_pct": 50.1,
-   "kategorie": "Märkte heute"
-  },
-  {
-   "kanal": "schule",
    "titel": "Umgekehrter Hammer einfach erklärt",
    "typ": "Short",
    "laenge": "0:20",
-   "aufrufe": 208,
-   "stunden": 0.1,
+   "aufrufe": 212,
+   "stunden": 0.2,
    "abos": 0,
-   "wiedergabe_pct": 76.3,
+   "wiedergabe_pct": 69.0,
    "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
+   "titel": "DAX verliert 2,3 % in einer Woche, BMW steigt",
+   "typ": "Short",
+   "laenge": "0:37",
+   "aufrufe": 211,
+   "stunden": 0.4,
+   "abos": 0,
+   "wiedergabe_pct": 49.6,
+   "kategorie": "Märkte heute"
   },
   {
    "kanal": "schule",
    "titel": "Drei schwarze Krähen einfach erklärt",
    "typ": "Short",
    "laenge": "0:22",
-   "aufrufe": 192,
-   "stunden": null,
+   "aufrufe": 195,
+   "stunden": 0.3,
    "abos": 0,
-   "wiedergabe_pct": null,
+   "wiedergabe_pct": 82.6,
    "kategorie": "Chart-Schule"
   },
   {
@@ -1060,15 +1060,15 @@
    "aufrufe": 157,
    "stunden": 0.4,
    "abos": 1,
-   "wiedergabe_pct": 49.4,
+   "wiedergabe_pct": 48.6,
    "kategorie": "Märkte heute"
   },
   {
    "kanal": "schule",
-   "titel": "Japans Firmen gut gelaunt: Was der Tankan verrät",
+   "titel": "Dow Jones: Das ganze Jahresplus ist weg",
    "typ": "Short",
-   "laenge": "0:40",
-   "aufrufe": 126,
+   "laenge": "0:39",
+   "aufrufe": 150,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1079,10 +1079,21 @@
    "titel": "Oracle-Aktie +9 % nach den Zahlen",
    "typ": "Short",
    "laenge": "0:36",
-   "aufrufe": 122,
+   "aufrufe": 130,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
+   "kategorie": "Märkte heute"
+  },
+  {
+   "kanal": "schule",
+   "titel": "Japans Firmen gut gelaunt: Was der Tankan verrät",
+   "typ": "Short",
+   "laenge": "0:40",
+   "aufrufe": 126,
+   "stunden": 0.1,
+   "abos": 0,
+   "wiedergabe_pct": 19.7,
    "kategorie": "Märkte heute"
   },
   {
@@ -1090,21 +1101,10 @@
    "titel": "DAX: Autos geben Gas, MTU bremst",
    "typ": "Short",
    "laenge": "0:39",
-   "aufrufe": 117,
-   "stunden": null,
+   "aufrufe": 118,
+   "stunden": 0.1,
    "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Märkte heute"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Dow Jones: Das ganze Jahresplus ist weg",
-   "typ": "Short",
-   "laenge": "0:39",
-   "aufrufe": 92,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
+   "wiedergabe_pct": 40.2,
    "kategorie": "Märkte heute"
   },
   {
@@ -1126,18 +1126,7 @@
    "aufrufe": 83,
    "stunden": 0.1,
    "abos": 1,
-   "wiedergabe_pct": 60.1,
-   "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Hanging Man einfach erklärt",
-   "typ": "Short",
-   "laenge": "0:21",
-   "aufrufe": 81,
-   "stunden": 0.1,
-   "abos": 0,
-   "wiedergabe_pct": 78.6,
+   "wiedergabe_pct": 61.3,
    "kategorie": "Chart-Schule"
   },
   {
@@ -1148,7 +1137,18 @@
    "aufrufe": 80,
    "stunden": 0.1,
    "abos": 0,
-   "wiedergabe_pct": 76.2,
+   "wiedergabe_pct": 79.7,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
+   "titel": "Hanging Man einfach erklärt",
+   "typ": "Short",
+   "laenge": "0:21",
+   "aufrufe": 78,
+   "stunden": 0.1,
+   "abos": 0,
+   "wiedergabe_pct": 78.6,
    "kategorie": "Chart-Schule"
   },
   {
@@ -1167,7 +1167,7 @@
    "titel": "Rheinmetall +4 %, aber −47 % im Jahr",
    "typ": "Short",
    "laenge": "0:42",
-   "aufrufe": 63,
+   "aufrufe": 73,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1203,7 +1203,7 @@
    "aufrufe": 45,
    "stunden": 0.1,
    "abos": 0,
-   "wiedergabe_pct": 34.2,
+   "wiedergabe_pct": 34.6,
    "kategorie": "Märkte heute"
   },
   {
@@ -1211,10 +1211,10 @@
    "titel": "3 Zinsentscheidungen in einer Woche: Das kommt",
    "typ": "Short",
    "laenge": "0:38",
-   "aufrufe": 41,
-   "stunden": 0.1,
+   "aufrufe": 42,
+   "stunden": 0.2,
    "abos": 0,
-   "wiedergabe_pct": 83.2,
+   "wiedergabe_pct": 81.3,
    "kategorie": "Märkte heute"
   },
   {
@@ -1223,6 +1223,17 @@
    "typ": "Short",
    "laenge": "0:50",
    "aufrufe": 38,
+   "stunden": 0.1,
+   "abos": 0,
+   "wiedergabe_pct": 82.9,
+   "kategorie": "Märkte heute"
+  },
+  {
+   "kanal": "schule",
+   "titel": "Bayer +4,8 %: Der Konkurrent scheitert",
+   "typ": "Short",
+   "laenge": "0:40",
+   "aufrufe": 35,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1233,18 +1244,7 @@
    "titel": "Boeing Aktie: minus 5,4 % an einem Tag",
    "typ": "Short",
    "laenge": "0:35",
-   "aufrufe": 19,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Märkte heute"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Bayer +4,8 %: Der Konkurrent scheitert",
-   "typ": "Short",
-   "laenge": "0:40",
-   "aufrufe": 17,
+   "aufrufe": 32,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1266,7 +1266,18 @@
    "titel": "S&P 500 unter 7.000 – und keiner nennt den Grund",
    "typ": "Short",
    "laenge": "0:33",
-   "aufrufe": 13,
+   "aufrufe": 15,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Märkte heute"
+  },
+  {
+   "kanal": "schule",
+   "titel": "Zwei Chipriesen ziehen Südkoreas Börse runter",
+   "typ": "Short",
+   "laenge": "0:37",
+   "aufrufe": 8,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1278,17 +1289,17 @@
    "typ": "Short",
    "laenge": "0:25",
    "aufrufe": 8,
-   "stunden": 0.0,
+   "stunden": null,
    "abos": 0,
-   "wiedergabe_pct": 128.4,
+   "wiedergabe_pct": null,
    "kategorie": "Chart-Schule"
   },
   {
    "kanal": "schule",
-   "titel": "Zwei Chipriesen ziehen Südkoreas Börse runter",
+   "titel": "Heidelberg Materials −7 %: Was ist ein Pre-Close-Call?",
    "typ": "Short",
-   "laenge": "0:37",
-   "aufrufe": 6,
+   "laenge": "0:45",
+   "aufrufe": 7,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1300,21 +1311,10 @@
    "typ": "Short",
    "laenge": "0:41",
    "aufrufe": 6,
-   "stunden": 0.0,
-   "abos": 0,
-   "wiedergabe_pct": 137.4,
-   "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Heidelberg Materials −7 %: Was ist ein Pre-Close-Call?",
-   "typ": "Short",
-   "laenge": "0:45",
-   "aufrufe": 4,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
-   "kategorie": "Märkte heute"
+   "kategorie": "Chart-Schule"
   },
   {
    "kanal": "schule",
@@ -1322,9 +1322,9 @@
    "typ": "Short",
    "laenge": "0:43",
    "aufrufe": 4,
-   "stunden": 0.0,
+   "stunden": null,
    "abos": 0,
-   "wiedergabe_pct": 98.8,
+   "wiedergabe_pct": null,
    "kategorie": "Märkte heute"
   },
   {
@@ -1513,17 +1513,17 @@
   {
    "kanal": "music",
    "quelle": "Videovorschläge",
-   "aufrufe": 482
+   "aufrufe": 488
   },
   {
    "kanal": "music",
    "quelle": "YouTube-Suche",
-   "aufrufe": 455
+   "aufrufe": 457
   },
   {
    "kanal": "music",
    "quelle": "Startseite & Abos",
-   "aufrufe": 400
+   "aufrufe": 404
   },
   {
    "kanal": "music",
@@ -1533,17 +1533,17 @@
   {
    "kanal": "music",
    "quelle": "Playlists",
-   "aufrufe": 92
+   "aufrufe": 94
   },
   {
    "kanal": "music",
    "quelle": "Direkt/unbekannt",
-   "aufrufe": 67
+   "aufrufe": 69
   },
   {
    "kanal": "music",
    "quelle": "Extern",
-   "aufrufe": 61
+   "aufrufe": 62
   },
   {
    "kanal": "music",
@@ -1563,37 +1563,37 @@
   {
    "kanal": "kids",
    "quelle": "YouTube-Suche",
-   "aufrufe": 164
+   "aufrufe": 161
   },
   {
    "kanal": "kids",
    "quelle": "Extern",
-   "aufrufe": 122
+   "aufrufe": 132
   },
   {
    "kanal": "kids",
    "quelle": "Shorts-Feed",
-   "aufrufe": 111
+   "aufrufe": 113
   },
   {
    "kanal": "kids",
    "quelle": "Startseite & Abos",
-   "aufrufe": 44
+   "aufrufe": 43
   },
   {
    "kanal": "kids",
    "quelle": "Playlists",
-   "aufrufe": 31
+   "aufrufe": 35
   },
   {
    "kanal": "kids",
    "quelle": "Benachrichtigungen",
-   "aufrufe": 31
+   "aufrufe": 32
   },
   {
    "kanal": "kids",
    "quelle": "Direkt/unbekannt",
-   "aufrufe": 28
+   "aufrufe": 29
   },
   {
    "kanal": "kids",
@@ -1603,27 +1603,27 @@
   {
    "kanal": "kids",
    "quelle": "Kanalseite",
-   "aufrufe": 25
+   "aufrufe": 22
   },
   {
    "kanal": "kids",
    "quelle": "Sonstiges",
-   "aufrufe": 6
+   "aufrufe": 7
   },
   {
    "kanal": "schule",
    "quelle": "Shorts-Feed",
-   "aufrufe": 4768
+   "aufrufe": 5231
   },
   {
    "kanal": "schule",
    "quelle": "YouTube-Suche",
-   "aufrufe": 1170
+   "aufrufe": 1276
   },
   {
    "kanal": "schule",
    "quelle": "Kanalseite",
-   "aufrufe": 349
+   "aufrufe": 352
   },
   {
    "kanal": "schule",
@@ -1638,7 +1638,7 @@
   {
    "kanal": "schule",
    "quelle": "Startseite & Abos",
-   "aufrufe": 11
+   "aufrufe": 13
   },
   {
    "kanal": "schule",
@@ -1648,7 +1648,7 @@
   {
    "kanal": "schule",
    "quelle": "Sonstiges",
-   "aufrufe": 245
+   "aufrufe": 260
   }
  ],
  "ueberblick": [
@@ -1656,59 +1656,59 @@
    "kanal": "music",
    "abos_gesamt": 20,
    "abos_28t": 7,
-   "aufrufe_28t": 989,
-   "stunden_28t": 30.8,
-   "aufrufe_gesamt": 2694,
-   "stunden_gesamt": 71.3,
-   "gesehen_pct_28t": 37.4,
-   "aufrufe_jetzt": 2694,
+   "aufrufe_28t": 979,
+   "stunden_28t": 30.1,
+   "aufrufe_gesamt": 2711,
+   "stunden_gesamt": 71.9,
+   "gesehen_pct_28t": 36.4,
+   "aufrufe_jetzt": 2711,
    "abos_jetzt": 20,
    "videos_jetzt": 18,
-   "jetzt_um": "16.12. um 18:17 Uhr"
+   "jetzt_um": "17.12. um 01:08 Uhr"
   },
   {
    "kanal": "kids",
-   "abos_gesamt": 201547,
-   "abos_28t": -121,
-   "aufrufe_28t": 588,
+   "abos_gesamt": 201546,
+   "abos_28t": -117,
+   "aufrufe_28t": 600,
    "stunden_28t": 8.0,
-   "aufrufe_gesamt": 81407716,
-   "stunden_gesamt": 13390948.9,
-   "gesehen_pct_28t": 39.3,
-   "aufrufe_jetzt": 81407716,
+   "aufrufe_gesamt": 81407749,
+   "stunden_gesamt": 13390949.2,
+   "gesehen_pct_28t": 38.1,
+   "aufrufe_jetzt": 81407749,
    "abos_jetzt": 201000,
-   "videos_jetzt": 79,
-   "jetzt_um": "16.12. um 18:17 Uhr"
+   "videos_jetzt": 85,
+   "jetzt_um": "17.12. um 01:08 Uhr"
   },
   {
    "kanal": "schule",
    "abos_gesamt": 20,
    "abos_28t": 19,
-   "aufrufe_28t": 6602,
-   "stunden_28t": 18.1,
+   "aufrufe_28t": 7186,
+   "stunden_28t": 19.1,
    "aufrufe_gesamt": 7888,
-   "stunden_gesamt": 18.1,
-   "gesehen_pct_28t": 85.1,
+   "stunden_gesamt": 19.1,
+   "gesehen_pct_28t": 83.0,
    "aufrufe_jetzt": 7888,
    "abos_jetzt": 20,
    "videos_jetzt": 66,
-   "jetzt_um": "16.12. um 18:17 Uhr"
+   "jetzt_um": "17.12. um 01:08 Uhr"
   }
  ],
- "stand": "16.12.2026",
+ "stand": "17.12.2026",
  "zeitraum": {
   "music": {
-   "von": "2026-11-16",
-   "bis": "2026-12-13"
+   "von": "2026-11-17",
+   "bis": "2026-12-14"
   },
   "kids": {
-   "von": "2026-11-16",
-   "bis": "2026-12-13"
+   "von": "2026-11-17",
+   "bis": "2026-12-14"
   },
   "schule": {
-   "von": "2026-11-16",
-   "bis": "2026-12-13"
+   "von": "2026-11-17",
+   "bis": "2026-12-14"
   }
  },
- "aktualisiert": "16.12.2026 um 18:17 Uhr"
+ "aktualisiert": "17.12.2026 um 01:08 Uhr"
 }
