@@ -617,7 +617,7 @@
    "titel": "Für Elise Violin Remix Legends Rising Part 1 & 2 – Epic Classical Violin Music Focus & Motivation",
    "typ": "Video",
    "laenge": "9:56",
-   "aufrufe": 208,
+   "aufrufe": 209,
    "stunden": 12.2,
    "abos": 1,
    "wiedergabe_pct": 41.5,
@@ -750,7 +750,7 @@
    "typ": "Video",
    "laenge": "9:55",
    "aufrufe": 76,
-   "stunden": 3.2,
+   "stunden": 3.3,
    "abos": 1,
    "wiedergabe_pct": 34.0,
    "kategorie": "Violine"
@@ -959,7 +959,7 @@
    "typ": "Short",
    "laenge": "0:36",
    "aufrufe": 531,
-   "stunden": 2.7,
+   "stunden": 2.6,
    "abos": 1,
    "wiedergabe_pct": 104.9,
    "kategorie": "Märkte heute"
@@ -969,7 +969,7 @@
    "titel": "Schulter-Kopf-Schulter einfach erklärt",
    "typ": "Short",
    "laenge": "0:24",
-   "aufrufe": 417,
+   "aufrufe": 419,
    "stunden": 0.8,
    "abos": 0,
    "wiedergabe_pct": 67.2,
@@ -980,7 +980,7 @@
    "titel": "Bitcoin +5 % am Wochenende: Kommt das Geld zurück?",
    "typ": "Short",
    "laenge": "0:39",
-   "aufrufe": 403,
+   "aufrufe": 398,
    "stunden": 0.7,
    "abos": 0,
    "wiedergabe_pct": 46.9,
@@ -1010,21 +1010,21 @@
   },
   {
    "kanal": "schule",
-   "titel": "Umgekehrter Hammer einfach erklärt",
+   "titel": "Dow Jones: Das ganze Jahresplus ist weg",
    "typ": "Short",
-   "laenge": "0:20",
-   "aufrufe": 216,
-   "stunden": 0.2,
+   "laenge": "0:39",
+   "aufrufe": 213,
+   "stunden": null,
    "abos": 0,
-   "wiedergabe_pct": 69.7,
-   "kategorie": "Chart-Schule"
+   "wiedergabe_pct": null,
+   "kategorie": "Märkte heute"
   },
   {
    "kanal": "schule",
    "titel": "DAX verliert 2,3 % in einer Woche, BMW steigt",
    "typ": "Short",
    "laenge": "0:37",
-   "aufrufe": 211,
+   "aufrufe": 210,
    "stunden": 0.4,
    "abos": 0,
    "wiedergabe_pct": 49.6,
@@ -1032,14 +1032,14 @@
   },
   {
    "kanal": "schule",
-   "titel": "Dow Jones: Das ganze Jahresplus ist weg",
+   "titel": "Umgekehrter Hammer einfach erklärt",
    "typ": "Short",
-   "laenge": "0:39",
-   "aufrufe": 210,
-   "stunden": null,
+   "laenge": "0:20",
+   "aufrufe": 209,
+   "stunden": 0.2,
    "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Märkte heute"
+   "wiedergabe_pct": 69.7,
+   "kategorie": "Chart-Schule"
   },
   {
    "kanal": "schule",
@@ -1098,6 +1098,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "Doppeltes Top: die M-Formation erklärt",
+   "typ": "Short",
+   "laenge": "0:21",
+   "aufrufe": 127,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
    "titel": "DAX: Autos geben Gas, MTU bremst",
    "typ": "Short",
    "laenge": "0:39",
@@ -1106,17 +1117,6 @@
    "abos": 0,
    "wiedergabe_pct": 46.5,
    "kategorie": "Märkte heute"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Doppeltes Top: die M-Formation erklärt",
-   "typ": "Short",
-   "laenge": "0:21",
-   "aufrufe": 109,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
   },
   {
    "kanal": "schule",
@@ -1153,6 +1153,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "Rheinmetall +4 %, aber −47 % im Jahr",
+   "typ": "Short",
+   "laenge": "0:42",
+   "aufrufe": 75,
+   "stunden": 0.2,
+   "abos": 0,
+   "wiedergabe_pct": 66.1,
+   "kategorie": "Märkte heute"
+  },
+  {
+   "kanal": "schule",
    "titel": "Kann ein Quantencomputer Bitcoin knacken?",
    "typ": "Short",
    "laenge": "0:23",
@@ -1164,13 +1175,13 @@
   },
   {
    "kanal": "schule",
-   "titel": "Rheinmetall +4 %, aber −47 % im Jahr",
+   "titel": "Micron-Aktie +7,9 %: Apple-Speicherdeal?",
    "typ": "Short",
-   "laenge": "0:42",
-   "aufrufe": 74,
-   "stunden": 0.2,
+   "laenge": "0:40",
+   "aufrufe": 63,
+   "stunden": null,
    "abos": 0,
-   "wiedergabe_pct": 66.1,
+   "wiedergabe_pct": null,
    "kategorie": "Märkte heute"
   },
   {
@@ -1178,7 +1189,7 @@
    "titel": "Bayer +4,8 %: Der Konkurrent scheitert",
    "typ": "Short",
    "laenge": "0:40",
-   "aufrufe": 57,
+   "aufrufe": 60,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1189,7 +1200,7 @@
    "titel": "Tweezer Bottom einfach erklärt",
    "typ": "Short",
    "laenge": "0:21",
-   "aufrufe": 52,
+   "aufrufe": 54,
    "stunden": 0.0,
    "abos": 0,
    "wiedergabe_pct": 45.5,
@@ -1208,17 +1219,6 @@
   },
   {
    "kanal": "schule",
-   "titel": "Micron-Aktie +7,9 %: Apple-Speicherdeal?",
-   "typ": "Short",
-   "laenge": "0:40",
-   "aufrufe": 50,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Märkte heute"
-  },
-  {
-   "kanal": "schule",
    "titel": "DAX verliert 370 Punkte: Zinsangst trifft SAP",
    "typ": "Short",
    "laenge": "0:36",
@@ -1230,17 +1230,6 @@
   },
   {
    "kanal": "schule",
-   "titel": "3 Zinsentscheidungen in einer Woche: Das kommt",
-   "typ": "Short",
-   "laenge": "0:38",
-   "aufrufe": 42,
-   "stunden": 0.2,
-   "abos": 0,
-   "wiedergabe_pct": 81.3,
-   "kategorie": "Märkte heute"
-  },
-  {
-   "kanal": "schule",
    "titel": "Oracle: +38 % Umsatz, aber 24 Mrd. $ fehlen",
    "typ": "Short",
    "laenge": "0:50",
@@ -1248,6 +1237,17 @@
    "stunden": 0.2,
    "abos": 0,
    "wiedergabe_pct": 78.3,
+   "kategorie": "Märkte heute"
+  },
+  {
+   "kanal": "schule",
+   "titel": "3 Zinsentscheidungen in einer Woche: Das kommt",
+   "typ": "Short",
+   "laenge": "0:38",
+   "aufrufe": 41,
+   "stunden": 0.2,
+   "abos": 0,
+   "wiedergabe_pct": 81.3,
    "kategorie": "Märkte heute"
   },
   {
@@ -1307,6 +1307,28 @@
   },
   {
    "kanal": "schule",
+   "titel": "Ölpreis springt: Brent +3,6 % auf 86 Dollar",
+   "typ": "Short",
+   "laenge": "0:35",
+   "aufrufe": 9,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Märkte heute"
+  },
+  {
+   "kanal": "schule",
+   "titel": "Chip-Rally: SMH springt 5,5 % an einem Tag",
+   "typ": "Short",
+   "laenge": "0:42",
+   "aufrufe": 8,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Märkte heute"
+  },
+  {
+   "kanal": "schule",
    "titel": "Morning Star: Wende nach oben erkennen",
    "typ": "Short",
    "laenge": "0:25",
@@ -1318,20 +1340,9 @@
   },
   {
    "kanal": "schule",
-   "titel": "Chip-Rally: SMH springt 5,5 % an einem Tag",
+   "titel": "Doppelter Boden: die W-Formation erklärt",
    "typ": "Short",
-   "laenge": "0:42",
-   "aufrufe": 6,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Märkte heute"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Stop-Hunt & Liquidität einfach erklärt",
-   "typ": "Short",
-   "laenge": "0:41",
+   "laenge": "0:22",
    "aufrufe": 6,
    "stunden": null,
    "abos": 0,
@@ -1340,21 +1351,10 @@
   },
   {
    "kanal": "schule",
-   "titel": "Ölpreis springt: Brent +3,6 % auf 86 Dollar",
+   "titel": "Stop-Hunt & Liquidität einfach erklärt",
    "typ": "Short",
-   "laenge": "0:35",
-   "aufrufe": 5,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Märkte heute"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Doppelter Boden: die W-Formation erklärt",
-   "typ": "Short",
-   "laenge": "0:22",
-   "aufrufe": 4,
+   "laenge": "0:41",
+   "aufrufe": 6,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1613,12 +1613,12 @@
   {
    "kanal": "schule",
    "quelle": "Shorts-Feed",
-   "aufrufe": 5802
+   "aufrufe": 5778
   },
   {
    "kanal": "schule",
    "quelle": "YouTube-Suche",
-   "aufrufe": 1342
+   "aufrufe": 1346
   },
   {
    "kanal": "schule",
@@ -1648,7 +1648,7 @@
   {
    "kanal": "schule",
    "quelle": "Sonstiges",
-   "aufrufe": 281
+   "aufrufe": 280
   }
  ],
  "ueberblick": [
@@ -1664,7 +1664,7 @@
    "aufrufe_jetzt": 2722,
    "abos_jetzt": 20,
    "videos_jetzt": 18,
-   "jetzt_um": "18.12. um 01:39 Uhr"
+   "jetzt_um": "18.12. um 10:40 Uhr"
   },
   {
    "kanal": "kids",
@@ -1678,7 +1678,7 @@
    "aufrufe_jetzt": 81407764,
    "abos_jetzt": 201000,
    "videos_jetzt": 91,
-   "jetzt_um": "18.12. um 01:39 Uhr"
+   "jetzt_um": "18.12. um 10:40 Uhr"
   },
   {
    "kanal": "schule",
@@ -1686,13 +1686,13 @@
    "abos_28t": 19,
    "aufrufe_28t": 7850,
    "stunden_28t": 20.5,
-   "aufrufe_gesamt": 8230,
+   "aufrufe_gesamt": 8426,
    "stunden_gesamt": 20.5,
    "gesehen_pct_28t": 81.6,
-   "aufrufe_jetzt": 8230,
+   "aufrufe_jetzt": 8426,
    "abos_jetzt": 23,
    "videos_jetzt": 70,
-   "jetzt_um": "18.12. um 01:39 Uhr"
+   "jetzt_um": "18.12. um 10:41 Uhr"
   }
  ],
  "stand": "18.12.2026",
@@ -1710,5 +1710,5 @@
    "bis": "2026-12-15"
   }
  },
- "aktualisiert": "18.12.2026 um 01:39 Uhr"
+ "aktualisiert": "18.12.2026 um 10:41 Uhr"
 }
