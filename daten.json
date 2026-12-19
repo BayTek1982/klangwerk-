@@ -1024,7 +1024,7 @@
    "titel": "DAX verliert 2,3 % in einer Woche, BMW steigt",
    "typ": "Short",
    "laenge": "0:37",
-   "aufrufe": 210,
+   "aufrufe": 211,
    "stunden": 0.4,
    "abos": 0,
    "wiedergabe_pct": 49.6,
@@ -1065,6 +1065,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "Doppeltes Top: die M-Formation erklärt",
+   "typ": "Short",
+   "laenge": "0:21",
+   "aufrufe": 158,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
    "titel": "Bitcoin fällt unter 50.000 Dollar nach Fed-Zinserhöhung",
    "typ": "Short",
    "laenge": "0:44",
@@ -1073,17 +1084,6 @@
    "abos": 1,
    "wiedergabe_pct": 48.6,
    "kategorie": "Märkte heute"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Doppeltes Top: die M-Formation erklärt",
-   "typ": "Short",
-   "laenge": "0:21",
-   "aufrufe": 154,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
   },
   {
    "kanal": "schule",
@@ -1153,6 +1153,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "Micron-Aktie +7,9 %: Apple-Speicherdeal?",
+   "typ": "Short",
+   "laenge": "0:40",
+   "aufrufe": 77,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Märkte heute"
+  },
+  {
+   "kanal": "schule",
    "titel": "Kann ein Quantencomputer Bitcoin knacken?",
    "typ": "Short",
    "laenge": "0:23",
@@ -1161,17 +1172,6 @@
    "abos": 0,
    "wiedergabe_pct": 75.0,
    "kategorie": "Quanten-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Micron-Aktie +7,9 %: Apple-Speicherdeal?",
-   "typ": "Short",
-   "laenge": "0:40",
-   "aufrufe": 75,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Märkte heute"
   },
   {
    "kanal": "schule",
@@ -1222,7 +1222,7 @@
    "titel": "3 Zinsentscheidungen in einer Woche: Das kommt",
    "typ": "Short",
    "laenge": "0:38",
-   "aufrufe": 42,
+   "aufrufe": 44,
    "stunden": 0.2,
    "abos": 0,
    "wiedergabe_pct": 77.5,
@@ -1233,7 +1233,7 @@
    "titel": "Oracle: +38 % Umsatz, aber 24 Mrd. $ fehlen",
    "typ": "Short",
    "laenge": "0:50",
-   "aufrufe": 41,
+   "aufrufe": 42,
    "stunden": 0.2,
    "abos": 0,
    "wiedergabe_pct": 72.4,
@@ -1255,7 +1255,7 @@
    "titel": "NVIDIA +12 % trotz Meldung?",
    "typ": "Short",
    "laenge": "0:37",
-   "aufrufe": 27,
+   "aufrufe": 31,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1274,6 +1274,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "DAX trotz ZINSERHÖHUNG im Plus",
+   "typ": "Short",
+   "laenge": "0:37",
+   "aufrufe": 17,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Lern-Short"
+  },
+  {
+   "kanal": "schule",
    "titel": "KI-Bau pausiert: Warum fallen Nvidia, AMD und Intel?",
    "typ": "Short",
    "laenge": "0:42",
@@ -1288,7 +1299,7 @@
    "titel": "Ölpreis springt: Brent +3,6 % auf 86 Dollar",
    "typ": "Short",
    "laenge": "0:35",
-   "aufrufe": 15,
+   "aufrufe": 16,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1329,21 +1340,10 @@
   },
   {
    "kanal": "schule",
-   "titel": "DAX trotz ZINSERHÖHUNG im Plus",
-   "typ": "Short",
-   "laenge": "0:37",
-   "aufrufe": 10,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Lern-Short"
-  },
-  {
-   "kanal": "schule",
    "titel": "S&P 500 +3,2 % an EINEM Tag",
    "typ": "Short",
    "laenge": "0:38",
-   "aufrufe": 8,
+   "aufrufe": 9,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1373,6 +1373,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "Aufsteigendes Dreieck einfach erklärt",
+   "typ": "Short",
+   "laenge": "0:22",
+   "aufrufe": 4,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
    "titel": "S&P 500 minus 2,91 %: Was steckt dahinter?",
    "typ": "Short",
    "laenge": "0:43",
@@ -1384,20 +1395,42 @@
   },
   {
    "kanal": "schule",
-   "titel": "Aufsteigendes Dreieck einfach erklärt",
+   "titel": "TESLA +4,6 %: Robotaxi-ANTRAG",
    "typ": "Short",
-   "laenge": "0:22",
-   "aufrufe": 3,
+   "laenge": "0:29",
+   "aufrufe": 2,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
+   "kategorie": "Lern-Short"
   },
   {
    "kanal": "schule",
    "titel": "HEXENSABBAT: Was ist das?",
    "typ": "Short",
    "laenge": "0:39",
+   "aufrufe": 1,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Lern-Short"
+  },
+  {
+   "kanal": "schule",
+   "titel": "ETHEREUM +10 %: Wende?",
+   "typ": "Short",
+   "laenge": "0:36",
+   "aufrufe": 0,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Lern-Short"
+  },
+  {
+   "kanal": "schule",
+   "titel": "ANTHROPIC knackt 2 BILLIONEN",
+   "typ": "Short",
+   "laenge": "0:45",
    "aufrufe": 0,
    "stunden": null,
    "abos": 0,
@@ -1464,39 +1497,6 @@
    "titel": "Divergenz zwischen Kurs und RSI erklärt",
    "typ": "Short",
    "laenge": "0:20",
-   "aufrufe": 0,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Stochastik-Indikator einfach erklärt",
-   "typ": "Short",
-   "laenge": "0:25",
-   "aufrufe": 0,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Bollinger-Bänder einfach erklärt",
-   "typ": "Short",
-   "laenge": "0:19",
-   "aufrufe": 0,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "MACD einfach erklärt",
-   "typ": "Short",
-   "laenge": "0:22",
    "aufrufe": 0,
    "stunden": null,
    "abos": 0,
@@ -1613,12 +1613,12 @@
   {
    "kanal": "schule",
    "quelle": "Shorts-Feed",
-   "aufrufe": 6099
+   "aufrufe": 6092
   },
   {
    "kanal": "schule",
    "quelle": "YouTube-Suche",
-   "aufrufe": 1422
+   "aufrufe": 1417
   },
   {
    "kanal": "schule",
@@ -1664,7 +1664,7 @@
    "aufrufe_jetzt": 2733,
    "abos_jetzt": 20,
    "videos_jetzt": 18,
-   "jetzt_um": "19.12. um 06:17 Uhr"
+   "jetzt_um": "19.12. um 13:16 Uhr"
   },
   {
    "kanal": "kids",
@@ -1678,7 +1678,7 @@
    "aufrufe_jetzt": 81408043,
    "abos_jetzt": 201000,
    "videos_jetzt": 91,
-   "jetzt_um": "19.12. um 06:17 Uhr"
+   "jetzt_um": "19.12. um 13:16 Uhr"
   },
   {
    "kanal": "schule",
@@ -1686,13 +1686,13 @@
    "abos_28t": 19,
    "aufrufe_28t": 8230,
    "stunden_28t": 21.5,
-   "aufrufe_gesamt": 8510,
+   "aufrufe_gesamt": 8567,
    "stunden_gesamt": 21.5,
    "gesehen_pct_28t": 79.6,
-   "aufrufe_jetzt": 8510,
+   "aufrufe_jetzt": 8567,
    "abos_jetzt": 24,
-   "videos_jetzt": 75,
-   "jetzt_um": "19.12. um 06:17 Uhr"
+   "videos_jetzt": 78,
+   "jetzt_um": "19.12. um 13:16 Uhr"
   }
  ],
  "stand": "19.12.2026",
@@ -1710,5 +1710,5 @@
    "bis": "2026-12-16"
   }
  },
- "aktualisiert": "19.12.2026 um 06:17 Uhr"
+ "aktualisiert": "19.12.2026 um 13:16 Uhr"
 }
