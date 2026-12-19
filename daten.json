@@ -628,7 +628,7 @@
    "titel": "Epic Violin Mix Powerful Cinematic Violin Music for Motivation & Focus (13 Min)",
    "typ": "Video",
    "laenge": "13:33",
-   "aufrufe": 186,
+   "aufrufe": 187,
    "stunden": 11.2,
    "abos": 0,
    "wiedergabe_pct": 29.6,
@@ -749,7 +749,7 @@
    "titel": "Rise Above the Storm – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
    "typ": "Video",
    "laenge": "9:55",
-   "aufrufe": 78,
+   "aufrufe": 80,
    "stunden": 3.3,
    "abos": 1,
    "wiedergabe_pct": 32.8,
@@ -1112,7 +1112,7 @@
    "titel": "DAX: Autos geben Gas, MTU bremst",
    "typ": "Short",
    "laenge": "0:39",
-   "aufrufe": 123,
+   "aufrufe": 125,
    "stunden": 0.2,
    "abos": 0,
    "wiedergabe_pct": 47.9,
@@ -1263,6 +1263,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "DAX trotz ZINSERHÖHUNG im Plus",
+   "typ": "Short",
+   "laenge": "0:37",
+   "aufrufe": 20,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Lern-Short"
+  },
+  {
+   "kanal": "schule",
    "titel": "S&P 500 unter 7.000 – und keiner nennt den Grund",
    "typ": "Short",
    "laenge": "0:33",
@@ -1274,20 +1285,9 @@
   },
   {
    "kanal": "schule",
-   "titel": "DAX trotz ZINSERHÖHUNG im Plus",
+   "titel": "Ölpreis springt: Brent +3,6 % auf 86 Dollar",
    "typ": "Short",
-   "laenge": "0:37",
-   "aufrufe": 17,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Lern-Short"
-  },
-  {
-   "kanal": "schule",
-   "titel": "KI-Bau pausiert: Warum fallen Nvidia, AMD und Intel?",
-   "typ": "Short",
-   "laenge": "0:42",
+   "laenge": "0:35",
    "aufrufe": 17,
    "stunden": null,
    "abos": 0,
@@ -1296,10 +1296,10 @@
   },
   {
    "kanal": "schule",
-   "titel": "Ölpreis springt: Brent +3,6 % auf 86 Dollar",
+   "titel": "KI-Bau pausiert: Warum fallen Nvidia, AMD und Intel?",
    "typ": "Short",
-   "laenge": "0:35",
-   "aufrufe": 16,
+   "laenge": "0:42",
+   "aufrufe": 17,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1318,6 +1318,28 @@
   },
   {
    "kanal": "schule",
+   "titel": "Heidelberg Materials −7 %: Was ist ein Pre-Close-Call?",
+   "typ": "Short",
+   "laenge": "0:45",
+   "aufrufe": 15,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Märkte heute"
+  },
+  {
+   "kanal": "schule",
+   "titel": "ETHEREUM +10 %: Wende?",
+   "typ": "Short",
+   "laenge": "0:36",
+   "aufrufe": 12,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Lern-Short"
+  },
+  {
+   "kanal": "schule",
    "titel": "Zwei Chipriesen ziehen Südkoreas Börse runter",
    "typ": "Short",
    "laenge": "0:37",
@@ -1329,25 +1351,36 @@
   },
   {
    "kanal": "schule",
-   "titel": "Heidelberg Materials −7 %: Was ist ein Pre-Close-Call?",
+   "titel": "S&P 500 +3,2 % an EINEM Tag",
    "typ": "Short",
-   "laenge": "0:45",
+   "laenge": "0:38",
    "aufrufe": 11,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
-   "kategorie": "Märkte heute"
+   "kategorie": "Lern-Short"
   },
   {
    "kanal": "schule",
-   "titel": "S&P 500 +3,2 % an EINEM Tag",
+   "titel": "TESLA +4,6 %: Robotaxi-ANTRAG",
    "typ": "Short",
-   "laenge": "0:38",
+   "laenge": "0:29",
    "aufrufe": 9,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
    "kategorie": "Lern-Short"
+  },
+  {
+   "kanal": "schule",
+   "titel": "Aufsteigendes Dreieck einfach erklärt",
+   "typ": "Short",
+   "laenge": "0:22",
+   "aufrufe": 8,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Chart-Schule"
   },
   {
    "kanal": "schule",
@@ -1373,14 +1406,14 @@
   },
   {
    "kanal": "schule",
-   "titel": "Aufsteigendes Dreieck einfach erklärt",
+   "titel": "ANTHROPIC knackt 2 BILLIONEN",
    "typ": "Short",
-   "laenge": "0:22",
+   "laenge": "0:45",
    "aufrufe": 4,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
+   "kategorie": "Lern-Short"
   },
   {
    "kanal": "schule",
@@ -1395,17 +1428,6 @@
   },
   {
    "kanal": "schule",
-   "titel": "TESLA +4,6 %: Robotaxi-ANTRAG",
-   "typ": "Short",
-   "laenge": "0:29",
-   "aufrufe": 2,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Lern-Short"
-  },
-  {
-   "kanal": "schule",
    "titel": "HEXENSABBAT: Was ist das?",
    "typ": "Short",
    "laenge": "0:39",
@@ -1417,25 +1439,14 @@
   },
   {
    "kanal": "schule",
-   "titel": "ETHEREUM +10 %: Wende?",
+   "titel": "Bullische Flagge einfach erklärt",
    "typ": "Short",
-   "laenge": "0:36",
+   "laenge": "0:24",
    "aufrufe": 0,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
-   "kategorie": "Lern-Short"
-  },
-  {
-   "kanal": "schule",
-   "titel": "ANTHROPIC knackt 2 BILLIONEN",
-   "typ": "Short",
-   "laenge": "0:45",
-   "aufrufe": 0,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Lern-Short"
+   "kategorie": "Chart-Schule"
   },
   {
    "kanal": "schule",
@@ -1486,17 +1497,6 @@
    "titel": "ATR einfach erklärt: wie stark schwankt der Kurs?",
    "typ": "Short",
    "laenge": "0:22",
-   "aufrufe": 0,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Divergenz zwischen Kurs und RSI erklärt",
-   "typ": "Short",
-   "laenge": "0:20",
    "aufrufe": 0,
    "stunden": null,
    "abos": 0,
@@ -1664,7 +1664,7 @@
    "aufrufe_jetzt": 2733,
    "abos_jetzt": 20,
    "videos_jetzt": 18,
-   "jetzt_um": "19.12. um 13:16 Uhr"
+   "jetzt_um": "19.12. um 18:12 Uhr"
   },
   {
    "kanal": "kids",
@@ -1677,8 +1677,8 @@
    "gesehen_pct_28t": 40.1,
    "aufrufe_jetzt": 81408043,
    "abos_jetzt": 201000,
-   "videos_jetzt": 91,
-   "jetzt_um": "19.12. um 13:16 Uhr"
+   "videos_jetzt": 96,
+   "jetzt_um": "19.12. um 18:12 Uhr"
   },
   {
    "kanal": "schule",
@@ -1686,13 +1686,13 @@
    "abos_28t": 19,
    "aufrufe_28t": 8230,
    "stunden_28t": 21.5,
-   "aufrufe_gesamt": 8567,
+   "aufrufe_gesamt": 8656,
    "stunden_gesamt": 21.5,
    "gesehen_pct_28t": 79.6,
-   "aufrufe_jetzt": 8567,
+   "aufrufe_jetzt": 8656,
    "abos_jetzt": 24,
-   "videos_jetzt": 78,
-   "jetzt_um": "19.12. um 13:16 Uhr"
+   "videos_jetzt": 79,
+   "jetzt_um": "19.12. um 18:12 Uhr"
   }
  ],
  "stand": "19.12.2026",
@@ -1710,5 +1710,5 @@
    "bis": "2026-12-16"
   }
  },
- "aktualisiert": "19.12.2026 um 13:16 Uhr"
+ "aktualisiert": "19.12.2026 um 18:12 Uhr"
 }
