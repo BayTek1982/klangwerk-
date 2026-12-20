@@ -628,7 +628,7 @@
    "titel": "Epic Violin Mix Powerful Cinematic Violin Music for Motivation & Focus (13 Min)",
    "typ": "Video",
    "laenge": "13:33",
-   "aufrufe": 187,
+   "aufrufe": 188,
    "stunden": 11.4,
    "abos": 0,
    "wiedergabe_pct": 30.1,
@@ -749,7 +749,7 @@
    "titel": "Rise Above the Storm – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
    "typ": "Video",
    "laenge": "9:55",
-   "aufrufe": 80,
+   "aufrufe": 82,
    "stunden": 3.5,
    "abos": 1,
    "wiedergabe_pct": 33.9,
@@ -760,7 +760,7 @@
    "titel": "Shadows to Sunrise – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
    "typ": "Video",
    "laenge": "9:55",
-   "aufrufe": 41,
+   "aufrufe": 42,
    "stunden": 0.9,
    "abos": 1,
    "wiedergabe_pct": 18.8,
@@ -1013,7 +1013,7 @@
    "titel": "Dow Jones: Das ganze Jahresplus ist weg",
    "typ": "Short",
    "laenge": "0:39",
-   "aufrufe": 214,
+   "aufrufe": 213,
    "stunden": 0.4,
    "abos": 0,
    "wiedergabe_pct": 51.8,
@@ -1112,7 +1112,7 @@
    "titel": "DAX: Autos geben Gas, MTU bremst",
    "typ": "Short",
    "laenge": "0:39",
-   "aufrufe": 125,
+   "aufrufe": 126,
    "stunden": 0.2,
    "abos": 0,
    "wiedergabe_pct": 50.9,
@@ -1233,7 +1233,7 @@
    "titel": "Oracle: +38 % Umsatz, aber 24 Mrd. $ fehlen",
    "typ": "Short",
    "laenge": "0:50",
-   "aufrufe": 42,
+   "aufrufe": 43,
    "stunden": 0.2,
    "abos": 0,
    "wiedergabe_pct": 72.4,
@@ -1244,7 +1244,7 @@
    "titel": "Boeing Aktie: minus 5,4 % an einem Tag",
    "typ": "Short",
    "laenge": "0:35",
-   "aufrufe": 39,
+   "aufrufe": 42,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1252,10 +1252,21 @@
   },
   {
    "kanal": "schule",
+   "titel": "TESLA +4,6 %: Robotaxi-ANTRAG",
+   "typ": "Short",
+   "laenge": "0:29",
+   "aufrufe": 36,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Lern-Short"
+  },
+  {
+   "kanal": "schule",
    "titel": "NVIDIA +12 % trotz Meldung?",
    "typ": "Short",
    "laenge": "0:37",
-   "aufrufe": 31,
+   "aufrufe": 33,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1266,7 +1277,18 @@
    "titel": "DAX trotz ZINSERHÖHUNG im Plus",
    "typ": "Short",
    "laenge": "0:37",
-   "aufrufe": 24,
+   "aufrufe": 26,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Lern-Short"
+  },
+  {
+   "kanal": "schule",
+   "titel": "ETHEREUM +10 %: Wende?",
+   "typ": "Short",
+   "laenge": "0:36",
+   "aufrufe": 23,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1285,14 +1307,14 @@
   },
   {
    "kanal": "schule",
-   "titel": "ETHEREUM +10 %: Wende?",
+   "titel": "Heidelberg Materials −7 %: Was ist ein Pre-Close-Call?",
    "typ": "Short",
-   "laenge": "0:36",
-   "aufrufe": 17,
+   "laenge": "0:45",
+   "aufrufe": 18,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
-   "kategorie": "Lern-Short"
+   "kategorie": "Märkte heute"
   },
   {
    "kanal": "schule",
@@ -1329,14 +1351,14 @@
   },
   {
    "kanal": "schule",
-   "titel": "Heidelberg Materials −7 %: Was ist ein Pre-Close-Call?",
+   "titel": "S&P 500 +3,2 % an EINEM Tag",
    "typ": "Short",
-   "laenge": "0:45",
-   "aufrufe": 15,
+   "laenge": "0:38",
+   "aufrufe": 12,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
-   "kategorie": "Märkte heute"
+   "kategorie": "Lern-Short"
   },
   {
    "kanal": "schule",
@@ -1351,20 +1373,9 @@
   },
   {
    "kanal": "schule",
-   "titel": "TESLA +4,6 %: Robotaxi-ANTRAG",
+   "titel": "ANTHROPIC knackt 2 BILLIONEN",
    "typ": "Short",
-   "laenge": "0:29",
-   "aufrufe": 11,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Lern-Short"
-  },
-  {
-   "kanal": "schule",
-   "titel": "S&P 500 +3,2 % an EINEM Tag",
-   "typ": "Short",
-   "laenge": "0:38",
+   "laenge": "0:45",
    "aufrufe": 11,
    "stunden": null,
    "abos": 0,
@@ -1376,7 +1387,7 @@
    "titel": "Aufsteigendes Dreieck einfach erklärt",
    "typ": "Short",
    "laenge": "0:22",
-   "aufrufe": 8,
+   "aufrufe": 9,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1403,17 +1414,6 @@
    "abos": 0,
    "wiedergabe_pct": null,
    "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "ANTHROPIC knackt 2 BILLIONEN",
-   "typ": "Short",
-   "laenge": "0:45",
-   "aufrufe": 5,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Lern-Short"
   },
   {
    "kanal": "schule",
@@ -1613,12 +1613,12 @@
   {
    "kanal": "schule",
    "quelle": "Shorts-Feed",
-   "aufrufe": 6280
+   "aufrufe": 6279
   },
   {
    "kanal": "schule",
    "quelle": "YouTube-Suche",
-   "aufrufe": 1504
+   "aufrufe": 1505
   },
   {
    "kanal": "schule",
@@ -1664,7 +1664,7 @@
    "aufrufe_jetzt": 2747,
    "abos_jetzt": 20,
    "videos_jetzt": 18,
-   "jetzt_um": "19.12. um 22:22 Uhr"
+   "jetzt_um": "20.12. um 06:07 Uhr"
   },
   {
    "kanal": "kids",
@@ -1678,7 +1678,7 @@
    "aufrufe_jetzt": 81408192,
    "abos_jetzt": 201000,
    "videos_jetzt": 97,
-   "jetzt_um": "19.12. um 22:22 Uhr"
+   "jetzt_um": "20.12. um 06:07 Uhr"
   },
   {
    "kanal": "schule",
@@ -1692,10 +1692,10 @@
    "aufrufe_jetzt": 8656,
    "abos_jetzt": 24,
    "videos_jetzt": 79,
-   "jetzt_um": "19.12. um 22:23 Uhr"
+   "jetzt_um": "20.12. um 06:07 Uhr"
   }
  ],
- "stand": "19.12.2026",
+ "stand": "20.12.2026",
  "zeitraum": {
   "music": {
    "von": "2026-11-20",
@@ -1710,5 +1710,5 @@
    "bis": "2026-12-17"
   }
  },
- "aktualisiert": "19.12.2026 um 22:23 Uhr"
+ "aktualisiert": "20.12.2026 um 06:07 Uhr"
 }
