@@ -1208,6 +1208,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "TESLA +4,6 %: Robotaxi-ANTRAG",
+   "typ": "Short",
+   "laenge": "0:29",
+   "aufrufe": 46,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Lern-Short"
+  },
+  {
+   "kanal": "schule",
    "titel": "DAX verliert 370 Punkte: Zinsangst trifft SAP",
    "typ": "Short",
    "laenge": "0:36",
@@ -1252,17 +1263,6 @@
   },
   {
    "kanal": "schule",
-   "titel": "TESLA +4,6 %: Robotaxi-ANTRAG",
-   "typ": "Short",
-   "laenge": "0:29",
-   "aufrufe": 36,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Lern-Short"
-  },
-  {
-   "kanal": "schule",
    "titel": "NVIDIA +12 % trotz Meldung?",
    "typ": "Short",
    "laenge": "0:37",
@@ -1274,10 +1274,10 @@
   },
   {
    "kanal": "schule",
-   "titel": "DAX trotz ZINSERHÖHUNG im Plus",
+   "titel": "ETHEREUM +10 %: Wende?",
    "typ": "Short",
-   "laenge": "0:37",
-   "aufrufe": 26,
+   "laenge": "0:36",
+   "aufrufe": 29,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1285,10 +1285,10 @@
   },
   {
    "kanal": "schule",
-   "titel": "ETHEREUM +10 %: Wende?",
+   "titel": "DAX trotz ZINSERHÖHUNG im Plus",
    "typ": "Short",
-   "laenge": "0:36",
-   "aufrufe": 23,
+   "laenge": "0:37",
+   "aufrufe": 27,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1351,6 +1351,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "ANTHROPIC knackt 2 BILLIONEN",
+   "typ": "Short",
+   "laenge": "0:45",
+   "aufrufe": 12,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Lern-Short"
+  },
+  {
+   "kanal": "schule",
    "titel": "S&P 500 +3,2 % an EINEM Tag",
    "typ": "Short",
    "laenge": "0:38",
@@ -1373,21 +1384,10 @@
   },
   {
    "kanal": "schule",
-   "titel": "ANTHROPIC knackt 2 BILLIONEN",
-   "typ": "Short",
-   "laenge": "0:45",
-   "aufrufe": 11,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Lern-Short"
-  },
-  {
-   "kanal": "schule",
    "titel": "Aufsteigendes Dreieck einfach erklärt",
    "typ": "Short",
    "laenge": "0:22",
-   "aufrufe": 9,
+   "aufrufe": 11,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1428,6 +1428,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "Bullische Flagge einfach erklärt",
+   "typ": "Short",
+   "laenge": "0:24",
+   "aufrufe": 1,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
    "titel": "HEXENSABBAT: Was ist das?",
    "typ": "Short",
    "laenge": "0:39",
@@ -1436,17 +1447,6 @@
    "abos": 0,
    "wiedergabe_pct": null,
    "kategorie": "Lern-Short"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Bullische Flagge einfach erklärt",
-   "typ": "Short",
-   "laenge": "0:24",
-   "aufrufe": 0,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
   },
   {
    "kanal": "schule",
@@ -1664,7 +1664,7 @@
    "aufrufe_jetzt": 2747,
    "abos_jetzt": 20,
    "videos_jetzt": 18,
-   "jetzt_um": "20.12. um 06:07 Uhr"
+   "jetzt_um": "20.12. um 13:24 Uhr"
   },
   {
    "kanal": "kids",
@@ -1678,7 +1678,7 @@
    "aufrufe_jetzt": 81408192,
    "abos_jetzt": 201000,
    "videos_jetzt": 97,
-   "jetzt_um": "20.12. um 06:07 Uhr"
+   "jetzt_um": "20.12. um 13:24 Uhr"
   },
   {
    "kanal": "schule",
@@ -1686,13 +1686,13 @@
    "abos_28t": 22,
    "aufrufe_28t": 8424,
    "stunden_28t": 21.3,
-   "aufrufe_gesamt": 8656,
+   "aufrufe_gesamt": 8735,
    "stunden_gesamt": 22.1,
    "gesehen_pct_28t": 76.9,
-   "aufrufe_jetzt": 8656,
+   "aufrufe_jetzt": 8735,
    "abos_jetzt": 24,
    "videos_jetzt": 79,
-   "jetzt_um": "20.12. um 06:07 Uhr"
+   "jetzt_um": "20.12. um 13:24 Uhr"
   }
  ],
  "stand": "20.12.2026",
@@ -1710,5 +1710,5 @@
    "bis": "2026-12-17"
   }
  },
- "aktualisiert": "20.12.2026 um 06:07 Uhr"
+ "aktualisiert": "20.12.2026 um 13:24 Uhr"
 }
