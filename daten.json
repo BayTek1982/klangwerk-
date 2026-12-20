@@ -683,7 +683,7 @@
    "titel": "Csárdás – Fiery Gypsy Violin #shorts",
    "typ": "Short",
    "laenge": "0:56",
-   "aufrufe": 146,
+   "aufrufe": 147,
    "stunden": 1.5,
    "abos": 2,
    "wiedergabe_pct": 142.6,
@@ -694,7 +694,7 @@
    "titel": "Csárdás – Fiery Gypsy Violin Remix Hall of Legends | 10 Minutes [4K]",
    "typ": "Video",
    "laenge": "9:54",
-   "aufrufe": 141,
+   "aufrufe": 142,
    "stunden": 4.6,
    "abos": 0,
    "wiedergabe_pct": 23.4,
@@ -749,7 +749,7 @@
    "titel": "Rise Above the Storm – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
    "typ": "Video",
    "laenge": "9:55",
-   "aufrufe": 82,
+   "aufrufe": 84,
    "stunden": 3.5,
    "abos": 1,
    "wiedergabe_pct": 33.9,
@@ -760,7 +760,7 @@
    "titel": "Shadows to Sunrise – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
    "typ": "Video",
    "laenge": "9:55",
-   "aufrufe": 42,
+   "aufrufe": 45,
    "stunden": 0.9,
    "abos": 1,
    "wiedergabe_pct": 18.8,
@@ -1153,6 +1153,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "Rheinmetall +4 %, aber −47 % im Jahr",
+   "typ": "Short",
+   "laenge": "0:42",
+   "aufrufe": 78,
+   "stunden": 0.3,
+   "abos": 0,
+   "wiedergabe_pct": 56.8,
+   "kategorie": "Märkte heute"
+  },
+  {
+   "kanal": "schule",
    "titel": "Hanging Man einfach erklärt",
    "typ": "Short",
    "laenge": "0:21",
@@ -1161,17 +1172,6 @@
    "abos": 0,
    "wiedergabe_pct": 78.6,
    "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Rheinmetall +4 %, aber −47 % im Jahr",
-   "typ": "Short",
-   "laenge": "0:42",
-   "aufrufe": 76,
-   "stunden": 0.3,
-   "abos": 0,
-   "wiedergabe_pct": 56.8,
-   "kategorie": "Märkte heute"
   },
   {
    "kanal": "schule",
@@ -1189,7 +1189,7 @@
    "titel": "Bayer +4,8 %: Der Konkurrent scheitert",
    "typ": "Short",
    "laenge": "0:40",
-   "aufrufe": 62,
+   "aufrufe": 65,
    "stunden": 0.2,
    "abos": 1,
    "wiedergabe_pct": 51.2,
@@ -1211,7 +1211,7 @@
    "titel": "TESLA +4,6 %: Robotaxi-ANTRAG",
    "typ": "Short",
    "laenge": "0:29",
-   "aufrufe": 46,
+   "aufrufe": 51,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1277,7 +1277,7 @@
    "titel": "ETHEREUM +10 %: Wende?",
    "typ": "Short",
    "laenge": "0:36",
-   "aufrufe": 29,
+   "aufrufe": 32,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1288,11 +1288,22 @@
    "titel": "DAX trotz ZINSERHÖHUNG im Plus",
    "typ": "Short",
    "laenge": "0:37",
-   "aufrufe": 27,
+   "aufrufe": 28,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
    "kategorie": "Lern-Short"
+  },
+  {
+   "kanal": "schule",
+   "titel": "Heidelberg Materials −7 %: Was ist ein Pre-Close-Call?",
+   "typ": "Short",
+   "laenge": "0:45",
+   "aufrufe": 20,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Märkte heute"
   },
   {
    "kanal": "schule",
@@ -1307,21 +1318,10 @@
   },
   {
    "kanal": "schule",
-   "titel": "Heidelberg Materials −7 %: Was ist ein Pre-Close-Call?",
-   "typ": "Short",
-   "laenge": "0:45",
-   "aufrufe": 18,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Märkte heute"
-  },
-  {
-   "kanal": "schule",
    "titel": "Ölpreis springt: Brent +3,6 % auf 86 Dollar",
    "typ": "Short",
    "laenge": "0:35",
-   "aufrufe": 17,
+   "aufrufe": 18,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1354,7 +1354,7 @@
    "titel": "ANTHROPIC knackt 2 BILLIONEN",
    "typ": "Short",
    "laenge": "0:45",
-   "aufrufe": 12,
+   "aufrufe": 14,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1362,14 +1362,14 @@
   },
   {
    "kanal": "schule",
-   "titel": "S&P 500 +3,2 % an EINEM Tag",
+   "titel": "Aufsteigendes Dreieck einfach erklärt",
    "typ": "Short",
-   "laenge": "0:38",
-   "aufrufe": 12,
+   "laenge": "0:22",
+   "aufrufe": 14,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
-   "kategorie": "Lern-Short"
+   "kategorie": "Chart-Schule"
   },
   {
    "kanal": "schule",
@@ -1384,14 +1384,36 @@
   },
   {
    "kanal": "schule",
-   "titel": "Aufsteigendes Dreieck einfach erklärt",
+   "titel": "S&P 500 +3,2 % an EINEM Tag",
    "typ": "Short",
-   "laenge": "0:22",
+   "laenge": "0:38",
    "aufrufe": 11,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
+   "kategorie": "Lern-Short"
+  },
+  {
+   "kanal": "schule",
+   "titel": "Fallender Keil einfach erklärt",
+   "typ": "Short",
+   "laenge": "0:22",
+   "aufrufe": 10,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
    "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
+   "titel": "BITCOIN +7 % trotz ANGST?",
+   "typ": "Short",
+   "laenge": "0:41",
+   "aufrufe": 6,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Lern-Short"
   },
   {
    "kanal": "schule",
@@ -1417,6 +1439,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "Bullische Flagge einfach erklärt",
+   "typ": "Short",
+   "laenge": "0:24",
+   "aufrufe": 4,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
    "titel": "S&P 500 minus 2,91 %: Was steckt dahinter?",
    "typ": "Short",
    "laenge": "0:43",
@@ -1425,17 +1458,6 @@
    "abos": 0,
    "wiedergabe_pct": null,
    "kategorie": "Märkte heute"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Bullische Flagge einfach erklärt",
-   "typ": "Short",
-   "laenge": "0:24",
-   "aufrufe": 1,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
   },
   {
    "kanal": "schule",
@@ -1475,28 +1497,6 @@
    "titel": "Fibonacci & Golden Zone einfach erklärt",
    "typ": "Short",
    "laenge": "0:28",
-   "aufrufe": 0,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Gleitende Durchschnitte & Golden Cross erklärt",
-   "typ": "Short",
-   "laenge": "0:20",
-   "aufrufe": 0,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "ATR einfach erklärt: wie stark schwankt der Kurs?",
-   "typ": "Short",
-   "laenge": "0:22",
    "aufrufe": 0,
    "stunden": null,
    "abos": 0,
@@ -1664,7 +1664,7 @@
    "aufrufe_jetzt": 2747,
    "abos_jetzt": 20,
    "videos_jetzt": 18,
-   "jetzt_um": "20.12. um 13:24 Uhr"
+   "jetzt_um": "20.12. um 20:21 Uhr"
   },
   {
    "kanal": "kids",
@@ -1677,8 +1677,8 @@
    "gesehen_pct_28t": 40.7,
    "aufrufe_jetzt": 81408192,
    "abos_jetzt": 201000,
-   "videos_jetzt": 97,
-   "jetzt_um": "20.12. um 13:24 Uhr"
+   "videos_jetzt": 90,
+   "jetzt_um": "20.12. um 20:21 Uhr"
   },
   {
    "kanal": "schule",
@@ -1686,13 +1686,13 @@
    "abos_28t": 22,
    "aufrufe_28t": 8424,
    "stunden_28t": 21.3,
-   "aufrufe_gesamt": 8735,
+   "aufrufe_gesamt": 8792,
    "stunden_gesamt": 22.1,
    "gesehen_pct_28t": 76.9,
-   "aufrufe_jetzt": 8735,
+   "aufrufe_jetzt": 8792,
    "abos_jetzt": 24,
-   "videos_jetzt": 79,
-   "jetzt_um": "20.12. um 13:24 Uhr"
+   "videos_jetzt": 81,
+   "jetzt_um": "20.12. um 20:22 Uhr"
   }
  ],
  "stand": "20.12.2026",
@@ -1710,5 +1710,5 @@
    "bis": "2026-12-17"
   }
  },
- "aktualisiert": "20.12.2026 um 13:24 Uhr"
+ "aktualisiert": "20.12.2026 um 20:22 Uhr"
 }
