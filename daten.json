@@ -570,7 +570,7 @@
   {
    "kanal": "schule",
    "datum": "2026-12-17",
-   "aufrufe": 285,
+   "aufrufe": 283,
    "stunden": 0.6,
    "abos": 3
   },
@@ -988,17 +988,6 @@
   },
   {
    "kanal": "schule",
-   "titel": "Inside Bar einfach erklärt",
-   "typ": "Short",
-   "laenge": "0:22",
-   "aufrufe": 242,
-   "stunden": 0.2,
-   "abos": 0,
-   "wiedergabe_pct": 52.3,
-   "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
    "titel": "Dow Jones: Das ganze Jahresplus ist weg",
    "typ": "Short",
    "laenge": "0:39",
@@ -1039,17 +1028,6 @@
    "stunden": 0.3,
    "abos": 0,
    "wiedergabe_pct": 79.5,
-   "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Harami-Kerzenmuster einfach erklärt",
-   "typ": "Short",
-   "laenge": "0:20",
-   "aufrufe": 164,
-   "stunden": 0.2,
-   "abos": 0,
-   "wiedergabe_pct": 63.0,
    "kategorie": "Chart-Schule"
   },
   {
@@ -1178,7 +1156,7 @@
    "titel": "Fallender Keil einfach erklärt",
    "typ": "Short",
    "laenge": "0:22",
-   "aufrufe": 65,
+   "aufrufe": 70,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1204,6 +1182,17 @@
    "stunden": 0.0,
    "abos": 0,
    "wiedergabe_pct": 45.5,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
+   "titel": "Inverse Schulter-Kopf-Schulter erklärt",
+   "typ": "Short",
+   "laenge": "0:26",
+   "aufrufe": 52,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
    "kategorie": "Chart-Schule"
   },
   {
@@ -1263,17 +1252,6 @@
   },
   {
    "kanal": "schule",
-   "titel": "Inverse Schulter-Kopf-Schulter erklärt",
-   "typ": "Short",
-   "laenge": "0:26",
-   "aufrufe": 39,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
    "titel": "ETHEREUM +10 %: Wende?",
    "typ": "Short",
    "laenge": "0:36",
@@ -1310,7 +1288,7 @@
    "titel": "Ölpreis springt: Brent +3,6 % auf 86 Dollar",
    "typ": "Short",
    "laenge": "0:35",
-   "aufrufe": 22,
+   "aufrufe": 23,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1329,6 +1307,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "BITCOIN +7 % trotz ANGST?",
+   "typ": "Short",
+   "laenge": "0:41",
+   "aufrufe": 20,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Lern-Short"
+  },
+  {
+   "kanal": "schule",
    "titel": "S&P 500 unter 7.000 – und keiner nennt den Grund",
    "typ": "Short",
    "laenge": "0:33",
@@ -1337,17 +1326,6 @@
    "abos": 0,
    "wiedergabe_pct": null,
    "kategorie": "Märkte heute"
-  },
-  {
-   "kanal": "schule",
-   "titel": "BITCOIN +7 % trotz ANGST?",
-   "typ": "Short",
-   "laenge": "0:41",
-   "aufrufe": 18,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Lern-Short"
   },
   {
    "kanal": "schule",
@@ -1420,7 +1398,18 @@
    "titel": "Bullische Flagge einfach erklärt",
    "typ": "Short",
    "laenge": "0:24",
-   "aufrufe": 8,
+   "aufrufe": 9,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
+   "titel": "Doppelter Boden: die W-Formation erklärt",
+   "typ": "Short",
+   "laenge": "0:22",
+   "aufrufe": 9,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1431,22 +1420,11 @@
    "titel": "ANTHROPIC im NASDAQ-100",
    "typ": "Short",
    "laenge": "0:42",
-   "aufrufe": 7,
+   "aufrufe": 8,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
    "kategorie": "Lern-Short"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Doppelter Boden: die W-Formation erklärt",
-   "typ": "Short",
-   "laenge": "0:22",
-   "aufrufe": 7,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
   },
   {
    "kanal": "schule",
@@ -1461,6 +1439,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "ANTHROPIC fällt am 1. Tag im NASDAQ",
+   "typ": "Short",
+   "laenge": "0:37",
+   "aufrufe": 4,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Lern-Short"
+  },
+  {
+   "kanal": "schule",
    "titel": "S&P 500 minus 2,91 %: Was steckt dahinter?",
    "typ": "Short",
    "laenge": "0:43",
@@ -1472,10 +1461,32 @@
   },
   {
    "kanal": "schule",
+   "titel": "DAX: Startet die WEIHNACHTSRALLYE?",
+   "typ": "Short",
+   "laenge": "0:41",
+   "aufrufe": 1,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Lern-Short"
+  },
+  {
+   "kanal": "schule",
    "titel": "HEXENSABBAT: Was ist das?",
    "typ": "Short",
    "laenge": "0:39",
    "aufrufe": 1,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Lern-Short"
+  },
+  {
+   "kanal": "schule",
+   "titel": "GOOGLE steigt dank neuer KI",
+   "typ": "Short",
+   "laenge": "0:39",
+   "aufrufe": 0,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1491,17 +1502,6 @@
    "abos": 0,
    "wiedergabe_pct": null,
    "kategorie": "Märkte heute"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Fehlausbruch: So erkennst du die Bullenfalle",
-   "typ": "Short",
-   "laenge": "0:21",
-   "aufrufe": 0,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
   }
  ],
  "quellen": [
@@ -1664,7 +1664,7 @@
    "aufrufe_jetzt": 2779,
    "abos_jetzt": 20,
    "videos_jetzt": 18,
-   "jetzt_um": "21.12. um 22:06 Uhr"
+   "jetzt_um": "22.12. um 03:41 Uhr"
   },
   {
    "kanal": "kids",
@@ -1678,7 +1678,7 @@
    "aufrufe_jetzt": 81409818,
    "abos_jetzt": 201000,
    "videos_jetzt": 91,
-   "jetzt_um": "21.12. um 22:06 Uhr"
+   "jetzt_um": "22.12. um 03:41 Uhr"
   },
   {
    "kanal": "schule",
@@ -1691,11 +1691,11 @@
    "gesehen_pct_28t": 81.0,
    "aufrufe_jetzt": 8921,
    "abos_jetzt": 25,
-   "videos_jetzt": 83,
-   "jetzt_um": "21.12. um 22:06 Uhr"
+   "videos_jetzt": 86,
+   "jetzt_um": "22.12. um 03:42 Uhr"
   }
  ],
- "stand": "21.12.2026",
+ "stand": "22.12.2026",
  "zeitraum": {
   "music": {
    "von": "2026-11-22",
@@ -1710,5 +1710,5 @@
    "bis": "2026-12-19"
   }
  },
- "aktualisiert": "21.12.2026 um 22:06 Uhr"
+ "aktualisiert": "22.12.2026 um 03:42 Uhr"
 }
