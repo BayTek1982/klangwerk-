@@ -4,6 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Klangwerk – Kanal-Dashboard</title>
+<meta name="description" content="Dein YouTube-Kanal in Zahlen.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Klangwerk – Kanal-Dashboard">
+<meta property="og:description" content="Dein YouTube-Kanal in Zahlen.">
+<meta property="og:url" content="https://klangwerk.kompassapps.de/">
+<meta property="og:image" content="https://klangwerk.kompassapps.de/vorschau.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0f1115">
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎻</text></svg>">
@@ -275,5 +286,8 @@ fetch('daten.json?v=' + Date.now()).then((r) => r.json()).then((d) => {
   zeige(['kids', 'schule'].includes(h) ? h : 'music');
 }).catch(() => { document.getElementById('stand').textContent = 'Daten konnten nicht geladen werden'; });
 </script>
+<script src="kompass-start.js"></script>
+<script src="kompass-farben.js"></script>
+<script>if("serviceWorker" in navigator&&location.protocol==="https:"&&/kompassapps\.de$/.test(location.hostname))navigator.serviceWorker.register("sw.js").catch(function(){})</script>
 </body>
 </html>
