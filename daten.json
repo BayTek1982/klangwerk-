@@ -1,202 +1,6 @@
 {
  "taeglich": [
   {
-   "kanal": "kids",
-   "datum": "2026-11-22",
-   "aufrufe": 32,
-   "stunden": 0.2,
-   "abos": 0
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-11-23",
-   "aufrufe": 20,
-   "stunden": 0.2,
-   "abos": -1
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-11-24",
-   "aufrufe": 12,
-   "stunden": 0.0,
-   "abos": -5
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-11-25",
-   "aufrufe": 11,
-   "stunden": 0.1,
-   "abos": -5
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-11-26",
-   "aufrufe": 11,
-   "stunden": 0.1,
-   "abos": -4
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-11-27",
-   "aufrufe": 15,
-   "stunden": 0.5,
-   "abos": -2
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-11-28",
-   "aufrufe": 23,
-   "stunden": 0.4,
-   "abos": -3
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-11-29",
-   "aufrufe": 21,
-   "stunden": 0.2,
-   "abos": -6
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-11-30",
-   "aufrufe": 28,
-   "stunden": 0.2,
-   "abos": -1
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-12-01",
-   "aufrufe": 62,
-   "stunden": 0.6,
-   "abos": -2
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-12-02",
-   "aufrufe": 23,
-   "stunden": 0.2,
-   "abos": -8
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-12-03",
-   "aufrufe": 16,
-   "stunden": 0.2,
-   "abos": -3
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-12-04",
-   "aufrufe": 10,
-   "stunden": 0.1,
-   "abos": -5
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-12-05",
-   "aufrufe": 24,
-   "stunden": 0.6,
-   "abos": -7
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-12-06",
-   "aufrufe": 17,
-   "stunden": 0.3,
-   "abos": -6
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-12-07",
-   "aufrufe": 29,
-   "stunden": 1.0,
-   "abos": -2
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-12-08",
-   "aufrufe": 11,
-   "stunden": 0.1,
-   "abos": -5
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-12-09",
-   "aufrufe": 18,
-   "stunden": 0.2,
-   "abos": -4
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-12-10",
-   "aufrufe": 18,
-   "stunden": 0.2,
-   "abos": -1
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-12-11",
-   "aufrufe": 27,
-   "stunden": 0.2,
-   "abos": -3
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-12-12",
-   "aufrufe": 21,
-   "stunden": 0.5,
-   "abos": -2
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-12-13",
-   "aufrufe": 43,
-   "stunden": 0.5,
-   "abos": -10
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-12-14",
-   "aufrufe": 33,
-   "stunden": 0.2,
-   "abos": -1
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-12-15",
-   "aufrufe": 15,
-   "stunden": 0.2,
-   "abos": -2
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-12-16",
-   "aufrufe": 279,
-   "stunden": 1.6,
-   "abos": -7
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-12-17",
-   "aufrufe": 149,
-   "stunden": 0.8,
-   "abos": -12
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-12-18",
-   "aufrufe": 62,
-   "stunden": 0.5,
-   "abos": -4
-  },
-  {
-   "kanal": "kids",
-   "datum": "2026-12-19",
-   "aufrufe": 1564,
-   "stunden": 7.2,
-   "abos": 0
-  },
-  {
    "kanal": "music",
    "datum": "2026-11-22",
    "aufrufe": 37,
@@ -390,6 +194,202 @@
    "datum": "2026-12-19",
    "aufrufe": 13,
    "stunden": 0.8,
+   "abos": 0
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-11-22",
+   "aufrufe": 32,
+   "stunden": 0.2,
+   "abos": 0
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-11-23",
+   "aufrufe": 20,
+   "stunden": 0.2,
+   "abos": -1
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-11-24",
+   "aufrufe": 12,
+   "stunden": 0.0,
+   "abos": -5
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-11-25",
+   "aufrufe": 11,
+   "stunden": 0.1,
+   "abos": -5
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-11-26",
+   "aufrufe": 11,
+   "stunden": 0.1,
+   "abos": -4
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-11-27",
+   "aufrufe": 15,
+   "stunden": 0.5,
+   "abos": -2
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-11-28",
+   "aufrufe": 23,
+   "stunden": 0.4,
+   "abos": -3
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-11-29",
+   "aufrufe": 21,
+   "stunden": 0.2,
+   "abos": -6
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-11-30",
+   "aufrufe": 28,
+   "stunden": 0.2,
+   "abos": -1
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-12-01",
+   "aufrufe": 62,
+   "stunden": 0.6,
+   "abos": -2
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-12-02",
+   "aufrufe": 23,
+   "stunden": 0.2,
+   "abos": -8
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-12-03",
+   "aufrufe": 16,
+   "stunden": 0.2,
+   "abos": -3
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-12-04",
+   "aufrufe": 10,
+   "stunden": 0.1,
+   "abos": -5
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-12-05",
+   "aufrufe": 24,
+   "stunden": 0.6,
+   "abos": -7
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-12-06",
+   "aufrufe": 17,
+   "stunden": 0.3,
+   "abos": -6
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-12-07",
+   "aufrufe": 29,
+   "stunden": 1.0,
+   "abos": -2
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-12-08",
+   "aufrufe": 11,
+   "stunden": 0.1,
+   "abos": -5
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-12-09",
+   "aufrufe": 18,
+   "stunden": 0.2,
+   "abos": -4
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-12-10",
+   "aufrufe": 18,
+   "stunden": 0.2,
+   "abos": -1
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-12-11",
+   "aufrufe": 27,
+   "stunden": 0.2,
+   "abos": -3
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-12-12",
+   "aufrufe": 21,
+   "stunden": 0.5,
+   "abos": -2
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-12-13",
+   "aufrufe": 43,
+   "stunden": 0.5,
+   "abos": -10
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-12-14",
+   "aufrufe": 33,
+   "stunden": 0.2,
+   "abos": -1
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-12-15",
+   "aufrufe": 15,
+   "stunden": 0.2,
+   "abos": -2
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-12-16",
+   "aufrufe": 279,
+   "stunden": 1.6,
+   "abos": -7
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-12-17",
+   "aufrufe": 149,
+   "stunden": 0.8,
+   "abos": -12
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-12-18",
+   "aufrufe": 62,
+   "stunden": 0.5,
+   "abos": -4
+  },
+  {
+   "kanal": "kids",
+   "datum": "2026-12-19",
+   "aufrufe": 1564,
+   "stunden": 7.2,
    "abos": 0
   },
   {
@@ -591,6 +591,204 @@
  ],
  "videos": [
   {
+   "kanal": "music",
+   "titel": "In the Hall of the Mountain King – Epic Violin Remix #shorts",
+   "typ": "Short",
+   "laenge": "0:56",
+   "aufrufe": 420,
+   "stunden": 1.2,
+   "abos": 1,
+   "wiedergabe_pct": 36.9,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Uplifting Violin Mix Energetic Electronic Violin Music for Focus & Motivation (12 Min)",
+   "typ": "Video",
+   "laenge": "12:22",
+   "aufrufe": 286,
+   "stunden": 15.4,
+   "abos": 1,
+   "wiedergabe_pct": 28.4,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Für Elise Violin Remix Legends Rising Part 1 & 2 – Epic Classical Violin Music Focus & Motivation",
+   "typ": "Video",
+   "laenge": "9:56",
+   "aufrufe": 209,
+   "stunden": 12.2,
+   "abos": 1,
+   "wiedergabe_pct": 41.2,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Epic Violin Mix Powerful Cinematic Violin Music for Motivation & Focus (13 Min)",
+   "typ": "Video",
+   "laenge": "13:33",
+   "aufrufe": 188,
+   "stunden": 11.7,
+   "abos": 0,
+   "wiedergabe_pct": 29.5,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Für Elise – Epic Violin Remix #shorts",
+   "typ": "Short",
+   "laenge": "0:56",
+   "aufrufe": 185,
+   "stunden": 0.7,
+   "abos": 3,
+   "wiedergabe_pct": 50.5,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Epic Violin Mix – Powerful Boom Bap Violin #shorts",
+   "typ": "Short",
+   "laenge": "0:56",
+   "aufrufe": 180,
+   "stunden": 0.7,
+   "abos": 0,
+   "wiedergabe_pct": 45.8,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "In the Hall of the Mountain King Epic Violin Remix – Powerful Music for Motivation & Focus",
+   "typ": "Video",
+   "laenge": "9:55",
+   "aufrufe": 177,
+   "stunden": 8.5,
+   "abos": 1,
+   "wiedergabe_pct": 39.4,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Uplifting Violin Mix – Euphoric Dance Violin #shorts",
+   "typ": "Short",
+   "laenge": "0:56",
+   "aufrufe": 173,
+   "stunden": 0.6,
+   "abos": 0,
+   "wiedergabe_pct": 49.5,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Csárdás – Fiery Gypsy Violin #shorts",
+   "typ": "Short",
+   "laenge": "0:56",
+   "aufrufe": 147,
+   "stunden": 1.5,
+   "abos": 2,
+   "wiedergabe_pct": 142.6,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Csárdás – Fiery Gypsy Violin Remix Hall of Legends | 10 Minutes [4K]",
+   "typ": "Video",
+   "laenge": "9:54",
+   "aufrufe": 142,
+   "stunden": 4.6,
+   "abos": 0,
+   "wiedergabe_pct": 23.2,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Für Elise Violin Remix Legends Rising Part 3 & 4 – Epic Classical Violin Music Focus & Motivation",
+   "typ": "Video",
+   "laenge": "9:56",
+   "aufrufe": 135,
+   "stunden": 8.1,
+   "abos": 0,
+   "wiedergabe_pct": 45.8,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Rise Above the Storm – Epic Violin #shorts",
+   "typ": "Short",
+   "laenge": "0:51",
+   "aufrufe": 122,
+   "stunden": 0.4,
+   "abos": 0,
+   "wiedergabe_pct": 45.6,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Csárdás – Fiery Gypsy Violin Remix #shorts",
+   "typ": "Short",
+   "laenge": "0:51",
+   "aufrufe": 104,
+   "stunden": 1.2,
+   "abos": 0,
+   "wiedergabe_pct": 221.3,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Für Elise Violin Remix Legends Rising Part 3 & 4 #shorts",
+   "typ": "Short",
+   "laenge": "0:47",
+   "aufrufe": 90,
+   "stunden": 0.2,
+   "abos": 0,
+   "wiedergabe_pct": 37.5,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Rise Above the Storm – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
+   "typ": "Video",
+   "laenge": "9:55",
+   "aufrufe": 89,
+   "stunden": 4.3,
+   "abos": 1,
+   "wiedergabe_pct": 39.6,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Shadows to Sunrise – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
+   "typ": "Video",
+   "laenge": "9:55",
+   "aufrufe": 59,
+   "stunden": 1.5,
+   "abos": 1,
+   "wiedergabe_pct": 24.0,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Every Night Ends With a Sunrise Epic Violin #shorts",
+   "typ": "Short",
+   "laenge": "0:51",
+   "aufrufe": 35,
+   "stunden": 0.2,
+   "abos": 0,
+   "wiedergabe_pct": 218.5,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
+   "titel": "Shadows to Sunrise – Epic Violin #shorts",
+   "typ": "Short",
+   "laenge": "0:51",
+   "aufrufe": 29,
+   "stunden": 0.1,
+   "abos": 0,
+   "wiedergabe_pct": 39.1,
+   "kategorie": "Violine"
+  },
+  {
    "kanal": "kids",
    "titel": "Lale aslında Hollanda'dan gelmedi",
    "typ": "Short",
@@ -756,204 +954,6 @@
    "kategorie": "Kinderlied"
   },
   {
-   "kanal": "music",
-   "titel": "In the Hall of the Mountain King – Epic Violin Remix #shorts",
-   "typ": "Short",
-   "laenge": "0:56",
-   "aufrufe": 420,
-   "stunden": 1.2,
-   "abos": 1,
-   "wiedergabe_pct": 36.9,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Uplifting Violin Mix Energetic Electronic Violin Music for Focus & Motivation (12 Min)",
-   "typ": "Video",
-   "laenge": "12:22",
-   "aufrufe": 286,
-   "stunden": 15.4,
-   "abos": 1,
-   "wiedergabe_pct": 28.4,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Für Elise Violin Remix Legends Rising Part 1 & 2 – Epic Classical Violin Music Focus & Motivation",
-   "typ": "Video",
-   "laenge": "9:56",
-   "aufrufe": 209,
-   "stunden": 12.2,
-   "abos": 1,
-   "wiedergabe_pct": 41.2,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Epic Violin Mix Powerful Cinematic Violin Music for Motivation & Focus (13 Min)",
-   "typ": "Video",
-   "laenge": "13:33",
-   "aufrufe": 188,
-   "stunden": 11.7,
-   "abos": 0,
-   "wiedergabe_pct": 29.5,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Für Elise – Epic Violin Remix #shorts",
-   "typ": "Short",
-   "laenge": "0:56",
-   "aufrufe": 185,
-   "stunden": 0.7,
-   "abos": 3,
-   "wiedergabe_pct": 50.5,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Epic Violin Mix – Powerful Boom Bap Violin #shorts",
-   "typ": "Short",
-   "laenge": "0:56",
-   "aufrufe": 180,
-   "stunden": 0.7,
-   "abos": 0,
-   "wiedergabe_pct": 45.8,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "In the Hall of the Mountain King Epic Violin Remix – Powerful Music for Motivation & Focus",
-   "typ": "Video",
-   "laenge": "9:55",
-   "aufrufe": 177,
-   "stunden": 8.5,
-   "abos": 1,
-   "wiedergabe_pct": 39.4,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Uplifting Violin Mix – Euphoric Dance Violin #shorts",
-   "typ": "Short",
-   "laenge": "0:56",
-   "aufrufe": 173,
-   "stunden": 0.6,
-   "abos": 0,
-   "wiedergabe_pct": 49.5,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Csárdás – Fiery Gypsy Violin #shorts",
-   "typ": "Short",
-   "laenge": "0:56",
-   "aufrufe": 147,
-   "stunden": 1.5,
-   "abos": 2,
-   "wiedergabe_pct": 142.6,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Csárdás – Fiery Gypsy Violin Remix Hall of Legends | 10 Minutes [4K]",
-   "typ": "Video",
-   "laenge": "9:54",
-   "aufrufe": 142,
-   "stunden": 4.6,
-   "abos": 0,
-   "wiedergabe_pct": 23.2,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Für Elise Violin Remix Legends Rising Part 3 & 4 – Epic Classical Violin Music Focus & Motivation",
-   "typ": "Video",
-   "laenge": "9:56",
-   "aufrufe": 135,
-   "stunden": 8.1,
-   "abos": 0,
-   "wiedergabe_pct": 45.8,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Rise Above the Storm – Epic Violin #shorts",
-   "typ": "Short",
-   "laenge": "0:51",
-   "aufrufe": 122,
-   "stunden": 0.4,
-   "abos": 0,
-   "wiedergabe_pct": 45.6,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Csárdás – Fiery Gypsy Violin Remix #shorts",
-   "typ": "Short",
-   "laenge": "0:51",
-   "aufrufe": 104,
-   "stunden": 1.2,
-   "abos": 0,
-   "wiedergabe_pct": 221.3,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Für Elise Violin Remix Legends Rising Part 3 & 4 #shorts",
-   "typ": "Short",
-   "laenge": "0:47",
-   "aufrufe": 90,
-   "stunden": 0.2,
-   "abos": 0,
-   "wiedergabe_pct": 37.5,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Rise Above the Storm – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
-   "typ": "Video",
-   "laenge": "9:55",
-   "aufrufe": 88,
-   "stunden": 4.3,
-   "abos": 1,
-   "wiedergabe_pct": 39.6,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Shadows to Sunrise – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
-   "typ": "Video",
-   "laenge": "9:55",
-   "aufrufe": 58,
-   "stunden": 1.5,
-   "abos": 1,
-   "wiedergabe_pct": 24.0,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Every Night Ends With a Sunrise Epic Violin #shorts",
-   "typ": "Short",
-   "laenge": "0:51",
-   "aufrufe": 35,
-   "stunden": 0.2,
-   "abos": 0,
-   "wiedergabe_pct": 218.5,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
-   "titel": "Shadows to Sunrise – Epic Violin #shorts",
-   "typ": "Short",
-   "laenge": "0:51",
-   "aufrufe": 29,
-   "stunden": 0.1,
-   "abos": 0,
-   "wiedergabe_pct": 39.1,
-   "kategorie": "Violine"
-  },
-  {
    "kanal": "schule",
    "titel": "Öl −6 %: Exxon fällt, Airlines heben ab",
    "typ": "Short",
@@ -969,7 +969,7 @@
    "titel": "Schulter-Kopf-Schulter einfach erklärt",
    "typ": "Short",
    "laenge": "0:24",
-   "aufrufe": 421,
+   "aufrufe": 423,
    "stunden": 0.8,
    "abos": 0,
    "wiedergabe_pct": 69.5,
@@ -1142,21 +1142,10 @@
   },
   {
    "kanal": "schule",
-   "titel": "Kann ein Quantencomputer Bitcoin knacken?",
-   "typ": "Short",
-   "laenge": "0:23",
-   "aufrufe": 76,
-   "stunden": 0.1,
-   "abos": 0,
-   "wiedergabe_pct": 75.0,
-   "kategorie": "Quanten-Schule"
-  },
-  {
-   "kanal": "schule",
    "titel": "Fallender Keil einfach erklärt",
    "typ": "Short",
    "laenge": "0:22",
-   "aufrufe": 71,
+   "aufrufe": 73,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1175,21 +1164,10 @@
   },
   {
    "kanal": "schule",
-   "titel": "Tweezer Bottom einfach erklärt",
-   "typ": "Short",
-   "laenge": "0:21",
-   "aufrufe": 54,
-   "stunden": 0.0,
-   "abos": 0,
-   "wiedergabe_pct": 45.5,
-   "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
    "titel": "Inverse Schulter-Kopf-Schulter erklärt",
    "typ": "Short",
    "laenge": "0:26",
-   "aufrufe": 52,
+   "aufrufe": 55,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1200,7 +1178,7 @@
    "titel": "TESLA +4,6 %: Robotaxi-ANTRAG",
    "typ": "Short",
    "laenge": "0:29",
-   "aufrufe": 52,
+   "aufrufe": 54,
    "stunden": 0.1,
    "abos": 0,
    "wiedergabe_pct": 70.8,
@@ -1255,7 +1233,7 @@
    "titel": "ETHEREUM +10 %: Wende?",
    "typ": "Short",
    "laenge": "0:36",
-   "aufrufe": 36,
+   "aufrufe": 39,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1288,7 +1266,7 @@
    "titel": "Ölpreis springt: Brent +3,6 % auf 86 Dollar",
    "typ": "Short",
    "laenge": "0:35",
-   "aufrufe": 23,
+   "aufrufe": 25,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1299,7 +1277,7 @@
    "titel": "Heidelberg Materials −7 %: Was ist ein Pre-Close-Call?",
    "typ": "Short",
    "laenge": "0:45",
-   "aufrufe": 22,
+   "aufrufe": 23,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1310,7 +1288,7 @@
    "titel": "BITCOIN +7 % trotz ANGST?",
    "typ": "Short",
    "laenge": "0:41",
-   "aufrufe": 20,
+   "aufrufe": 21,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1384,6 +1362,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "Bullische Flagge einfach erklärt",
+   "typ": "Short",
+   "laenge": "0:24",
+   "aufrufe": 11,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
    "titel": "S&P 500 +3,2 % an EINEM Tag",
    "typ": "Short",
    "laenge": "0:38",
@@ -1395,10 +1384,10 @@
   },
   {
    "kanal": "schule",
-   "titel": "Bullische Flagge einfach erklärt",
+   "titel": "Doppelter Boden: die W-Formation erklärt",
    "typ": "Short",
-   "laenge": "0:24",
-   "aufrufe": 9,
+   "laenge": "0:22",
+   "aufrufe": 10,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1406,14 +1395,14 @@
   },
   {
    "kanal": "schule",
-   "titel": "Doppelter Boden: die W-Formation erklärt",
+   "titel": "US-ZINSEN knacken 5 %",
    "typ": "Short",
-   "laenge": "0:22",
-   "aufrufe": 9,
+   "laenge": "0:41",
+   "aufrufe": 8,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
+   "kategorie": "Lern-Short"
   },
   {
    "kanal": "schule",
@@ -1428,21 +1417,21 @@
   },
   {
    "kanal": "schule",
-   "titel": "Stop-Hunt & Liquidität einfach erklärt",
-   "typ": "Short",
-   "laenge": "0:41",
-   "aufrufe": 6,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
    "titel": "ANTHROPIC fällt am 1. Tag im NASDAQ",
    "typ": "Short",
    "laenge": "0:37",
-   "aufrufe": 5,
+   "aufrufe": 7,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Lern-Short"
+  },
+  {
+   "kanal": "schule",
+   "titel": "DAX: Startet die WEIHNACHTSRALLYE?",
+   "typ": "Short",
+   "laenge": "0:41",
+   "aufrufe": 4,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1461,10 +1450,10 @@
   },
   {
    "kanal": "schule",
-   "titel": "DAX: Startet die WEIHNACHTSRALLYE?",
+   "titel": "GOOGLE steigt dank neuer KI",
    "typ": "Short",
-   "laenge": "0:41",
-   "aufrufe": 1,
+   "laenge": "0:39",
+   "aufrufe": 3,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1472,9 +1461,20 @@
   },
   {
    "kanal": "schule",
-   "titel": "GOOGLE steigt dank neuer KI",
+   "titel": "Absteigendes Dreieck einfach erklärt",
    "typ": "Short",
-   "laenge": "0:39",
+   "laenge": "0:24",
+   "aufrufe": 2,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
+   "titel": "GM springt: Hilft die Goldman-Prognose?",
+   "typ": "Short",
+   "laenge": "0:41",
    "aufrufe": 1,
    "stunden": null,
    "abos": 0,
@@ -1505,56 +1505,6 @@
   }
  ],
  "quellen": [
-  {
-   "kanal": "kids",
-   "quelle": "Shorts-Feed",
-   "aufrufe": 1964
-  },
-  {
-   "kanal": "kids",
-   "quelle": "YouTube-Suche",
-   "aufrufe": 256
-  },
-  {
-   "kanal": "kids",
-   "quelle": "Extern",
-   "aufrufe": 155
-  },
-  {
-   "kanal": "kids",
-   "quelle": "Startseite & Abos",
-   "aufrufe": 49
-  },
-  {
-   "kanal": "kids",
-   "quelle": "Kanalseite",
-   "aufrufe": 41
-  },
-  {
-   "kanal": "kids",
-   "quelle": "Playlists",
-   "aufrufe": 32
-  },
-  {
-   "kanal": "kids",
-   "quelle": "Benachrichtigungen",
-   "aufrufe": 30
-  },
-  {
-   "kanal": "kids",
-   "quelle": "Direkt/unbekannt",
-   "aufrufe": 26
-  },
-  {
-   "kanal": "kids",
-   "quelle": "Videovorschläge",
-   "aufrufe": 24
-  },
-  {
-   "kanal": "kids",
-   "quelle": "Sonstiges",
-   "aufrufe": 17
-  },
   {
    "kanal": "music",
    "quelle": "Shorts-Feed",
@@ -1611,6 +1561,56 @@
    "aufrufe": 45
   },
   {
+   "kanal": "kids",
+   "quelle": "Shorts-Feed",
+   "aufrufe": 1964
+  },
+  {
+   "kanal": "kids",
+   "quelle": "YouTube-Suche",
+   "aufrufe": 256
+  },
+  {
+   "kanal": "kids",
+   "quelle": "Extern",
+   "aufrufe": 155
+  },
+  {
+   "kanal": "kids",
+   "quelle": "Startseite & Abos",
+   "aufrufe": 49
+  },
+  {
+   "kanal": "kids",
+   "quelle": "Kanalseite",
+   "aufrufe": 41
+  },
+  {
+   "kanal": "kids",
+   "quelle": "Playlists",
+   "aufrufe": 32
+  },
+  {
+   "kanal": "kids",
+   "quelle": "Benachrichtigungen",
+   "aufrufe": 30
+  },
+  {
+   "kanal": "kids",
+   "quelle": "Direkt/unbekannt",
+   "aufrufe": 26
+  },
+  {
+   "kanal": "kids",
+   "quelle": "Videovorschläge",
+   "aufrufe": 24
+  },
+  {
+   "kanal": "kids",
+   "quelle": "Sonstiges",
+   "aufrufe": 17
+  },
+  {
    "kanal": "schule",
    "quelle": "Shorts-Feed",
    "aufrufe": 6426
@@ -1653,20 +1653,6 @@
  ],
  "ueberblick": [
   {
-   "kanal": "kids",
-   "abos_gesamt": 201521,
-   "abos_28t": -111,
-   "aufrufe_28t": 2594,
-   "stunden_28t": 17.3,
-   "aufrufe_gesamt": 81409818,
-   "stunden_gesamt": 13390959.4,
-   "gesehen_pct_28t": 50.5,
-   "aufrufe_jetzt": 81409818,
-   "abos_jetzt": 201000,
-   "videos_jetzt": 91,
-   "jetzt_um": "22.12. um 03:41 Uhr"
-  },
-  {
    "kanal": "music",
    "abos_gesamt": 20,
    "abos_28t": 4,
@@ -1678,7 +1664,21 @@
    "aufrufe_jetzt": 2779,
    "abos_jetzt": 20,
    "videos_jetzt": 18,
-   "jetzt_um": "22.12. um 11:19 Uhr"
+   "jetzt_um": "22.12. um 20:22 Uhr"
+  },
+  {
+   "kanal": "kids",
+   "abos_gesamt": 201521,
+   "abos_28t": -111,
+   "aufrufe_28t": 2594,
+   "stunden_28t": 17.3,
+   "aufrufe_gesamt": 81409818,
+   "stunden_gesamt": 13390959.4,
+   "gesehen_pct_28t": 50.5,
+   "aufrufe_jetzt": 81409818,
+   "abos_jetzt": 201000,
+   "videos_jetzt": 92,
+   "jetzt_um": "22.12. um 20:23 Uhr"
   },
   {
    "kanal": "schule",
@@ -1686,13 +1686,13 @@
    "abos_28t": 23,
    "aufrufe_28t": 7843,
    "stunden_28t": 20.1,
-   "aufrufe_gesamt": 9012,
+   "aufrufe_gesamt": 9036,
    "stunden_gesamt": 22.8,
    "gesehen_pct_28t": 81.0,
-   "aufrufe_jetzt": 9012,
+   "aufrufe_jetzt": 9036,
    "abos_jetzt": 25,
-   "videos_jetzt": 86,
-   "jetzt_um": "22.12. um 11:19 Uhr"
+   "videos_jetzt": 89,
+   "jetzt_um": "22.12. um 20:23 Uhr"
   }
  ],
  "stand": "22.12.2026",
@@ -1710,5 +1710,5 @@
    "bis": "2026-12-19"
   }
  },
- "aktualisiert": "22.12.2026 um 11:19 Uhr"
+ "aktualisiert": "22.12.2026 um 20:23 Uhr"
 }
