@@ -1,202 +1,6 @@
 {
  "taeglich": [
   {
-   "kanal": "music",
-   "datum": "2026-11-22",
-   "aufrufe": 37,
-   "stunden": 0.9,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-23",
-   "aufrufe": 42,
-   "stunden": 3.5,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-24",
-   "aufrufe": 13,
-   "stunden": 0.5,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-25",
-   "aufrufe": 24,
-   "stunden": 0.7,
-   "abos": 1
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-26",
-   "aufrufe": 24,
-   "stunden": 1.1,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-27",
-   "aufrufe": 20,
-   "stunden": 1.3,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-28",
-   "aufrufe": 17,
-   "stunden": 0.5,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-29",
-   "aufrufe": 79,
-   "stunden": 1.2,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-11-30",
-   "aufrufe": 65,
-   "stunden": 0.5,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-12-01",
-   "aufrufe": 25,
-   "stunden": 0.3,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-12-02",
-   "aufrufe": 29,
-   "stunden": 0.5,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-12-03",
-   "aufrufe": 13,
-   "stunden": 0.9,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-12-04",
-   "aufrufe": 18,
-   "stunden": 0.2,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-12-05",
-   "aufrufe": 6,
-   "stunden": 0.1,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-12-06",
-   "aufrufe": 7,
-   "stunden": 0.1,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-12-07",
-   "aufrufe": 32,
-   "stunden": 1.5,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-12-08",
-   "aufrufe": 44,
-   "stunden": 0.9,
-   "abos": 1
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-12-09",
-   "aufrufe": 20,
-   "stunden": 0.6,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-12-10",
-   "aufrufe": 9,
-   "stunden": 0.5,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-12-11",
-   "aufrufe": 21,
-   "stunden": 1.0,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-12-12",
-   "aufrufe": 18,
-   "stunden": 1.3,
-   "abos": 1
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-12-13",
-   "aufrufe": 21,
-   "stunden": 0.3,
-   "abos": 1
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-12-14",
-   "aufrufe": 17,
-   "stunden": 0.6,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-12-15",
-   "aufrufe": 10,
-   "stunden": 0.6,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-12-16",
-   "aufrufe": 11,
-   "stunden": 0.5,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-12-17",
-   "aufrufe": 14,
-   "stunden": 0.8,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-12-18",
-   "aufrufe": 19,
-   "stunden": 0.9,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
-   "datum": "2026-12-19",
-   "aufrufe": 13,
-   "stunden": 0.8,
-   "abos": 0
-  },
-  {
    "kanal": "kids",
    "datum": "2026-11-22",
    "aufrufe": 32,
@@ -390,6 +194,202 @@
    "datum": "2026-12-19",
    "aufrufe": 1564,
    "stunden": 7.2,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-22",
+   "aufrufe": 37,
+   "stunden": 0.9,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-23",
+   "aufrufe": 42,
+   "stunden": 3.5,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-24",
+   "aufrufe": 13,
+   "stunden": 0.5,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-25",
+   "aufrufe": 24,
+   "stunden": 0.7,
+   "abos": 1
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-26",
+   "aufrufe": 24,
+   "stunden": 1.1,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-27",
+   "aufrufe": 20,
+   "stunden": 1.3,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-28",
+   "aufrufe": 17,
+   "stunden": 0.5,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-29",
+   "aufrufe": 79,
+   "stunden": 1.2,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-11-30",
+   "aufrufe": 65,
+   "stunden": 0.5,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-12-01",
+   "aufrufe": 25,
+   "stunden": 0.3,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-12-02",
+   "aufrufe": 29,
+   "stunden": 0.5,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-12-03",
+   "aufrufe": 13,
+   "stunden": 0.9,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-12-04",
+   "aufrufe": 18,
+   "stunden": 0.2,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-12-05",
+   "aufrufe": 6,
+   "stunden": 0.1,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-12-06",
+   "aufrufe": 7,
+   "stunden": 0.1,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-12-07",
+   "aufrufe": 32,
+   "stunden": 1.5,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-12-08",
+   "aufrufe": 44,
+   "stunden": 0.9,
+   "abos": 1
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-12-09",
+   "aufrufe": 20,
+   "stunden": 0.6,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-12-10",
+   "aufrufe": 9,
+   "stunden": 0.5,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-12-11",
+   "aufrufe": 21,
+   "stunden": 1.0,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-12-12",
+   "aufrufe": 18,
+   "stunden": 1.3,
+   "abos": 1
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-12-13",
+   "aufrufe": 21,
+   "stunden": 0.3,
+   "abos": 1
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-12-14",
+   "aufrufe": 17,
+   "stunden": 0.6,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-12-15",
+   "aufrufe": 10,
+   "stunden": 0.6,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-12-16",
+   "aufrufe": 11,
+   "stunden": 0.5,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-12-17",
+   "aufrufe": 14,
+   "stunden": 0.8,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-12-18",
+   "aufrufe": 19,
+   "stunden": 0.9,
+   "abos": 0
+  },
+  {
+   "kanal": "music",
+   "datum": "2026-12-19",
+   "aufrufe": 13,
+   "stunden": 0.8,
    "abos": 0
   },
   {
@@ -591,6 +591,171 @@
  ],
  "videos": [
   {
+   "kanal": "kids",
+   "titel": "Lale aslında Hollanda'dan gelmedi",
+   "typ": "Short",
+   "laenge": "1:00",
+   "aufrufe": 1005,
+   "stunden": 2.9,
+   "abos": 2,
+   "wiedergabe_pct": 56.8,
+   "kategorie": "Neu"
+  },
+  {
+   "kanal": "kids",
+   "titel": "Das Croissant und die Wiener Legende",
+   "typ": "Video",
+   "laenge": "1:02",
+   "aufrufe": 379,
+   "stunden": 3.8,
+   "abos": 0,
+   "wiedergabe_pct": 104.6,
+   "kategorie": "Neu"
+  },
+  {
+   "kanal": "kids",
+   "titel": "Why Every Ship Has This Strange Symbol",
+   "typ": "Short",
+   "laenge": "0:51",
+   "aufrufe": 323,
+   "stunden": 1.7,
+   "abos": 1,
+   "wiedergabe_pct": 70.0,
+   "kategorie": "Neu"
+  },
+  {
+   "kanal": "kids",
+   "titel": "Türchen für Türchen – Adventskalender-Lied für Kinder",
+   "typ": "Video",
+   "laenge": "2:59",
+   "aufrufe": 66,
+   "stunden": 0.7,
+   "abos": 0,
+   "wiedergabe_pct": 22.2,
+   "kategorie": "Kinderlied"
+  },
+  {
+   "kanal": "kids",
+   "titel": "The Croissant and the Vienna Legend",
+   "typ": "Short",
+   "laenge": "0:54",
+   "aufrufe": 59,
+   "stunden": 0.1,
+   "abos": 0,
+   "wiedergabe_pct": 16.9,
+   "kategorie": "Neu"
+  },
+  {
+   "kanal": "kids",
+   "titel": "Minecraft PS4 - Lederrüstung selber einfärben - Tipps und Tricks",
+   "typ": "Video",
+   "laenge": "2:19",
+   "aufrufe": 58,
+   "stunden": 0.9,
+   "abos": 0,
+   "wiedergabe_pct": 49.0,
+   "kategorie": "Alte Videos"
+  },
+  {
+   "kanal": "kids",
+   "titel": "Kleiner Stern, leuchte hell – Weihnachtliches Schlaflied für Kinder",
+   "typ": "Video",
+   "laenge": "3:01",
+   "aufrufe": 45,
+   "stunden": 0.5,
+   "abos": 0,
+   "wiedergabe_pct": 20.5,
+   "kategorie": "Kinderlied"
+  },
+  {
+   "kanal": "kids",
+   "titel": "Enderportal bauen Minecraft-Tipp für Kinder #shorts",
+   "typ": "Short",
+   "laenge": "2:36",
+   "aufrufe": 44,
+   "stunden": 1.7,
+   "abos": 0,
+   "wiedergabe_pct": 107.9,
+   "kategorie": "Minecraft-Tipp"
+  },
+  {
+   "kanal": "kids",
+   "titel": "Tulips Aren't Really From Holland",
+   "typ": "Short",
+   "laenge": "0:50",
+   "aufrufe": 42,
+   "stunden": 0.0,
+   "abos": 0,
+   "wiedergabe_pct": 17.4,
+   "kategorie": "Neu"
+  },
+  {
+   "kanal": "kids",
+   "titel": "Kruvasan ve Viyana efsanesi",
+   "typ": "Video",
+   "laenge": "1:01",
+   "aufrufe": 42,
+   "stunden": 0.1,
+   "abos": 0,
+   "wiedergabe_pct": 28.1,
+   "kategorie": "Neu"
+  },
+  {
+   "kanal": "kids",
+   "titel": "Der Weihnachtsmann hat Schnupfen – lustiges Weihnachtslied für Kinder",
+   "typ": "Video",
+   "laenge": "3:00",
+   "aufrufe": 36,
+   "stunden": 0.6,
+   "abos": 0,
+   "wiedergabe_pct": 30.2,
+   "kategorie": "Kinderlied"
+  },
+  {
+   "kanal": "kids",
+   "titel": "Sieben Tage hat die Woche Wochentage lernen – Kinderlied #shorts",
+   "typ": "Short",
+   "laenge": "0:34",
+   "aufrufe": 35,
+   "stunden": 0.1,
+   "abos": 0,
+   "wiedergabe_pct": 58.1,
+   "kategorie": "Kinderlied"
+  },
+  {
+   "kanal": "kids",
+   "titel": "Notruf 112 Eins, eins, zwei – Kinderlied #Shorts",
+   "typ": "Short",
+   "laenge": "0:37",
+   "aufrufe": 34,
+   "stunden": 0.1,
+   "abos": 0,
+   "wiedergabe_pct": 69.4,
+   "kategorie": "Kinderlied"
+  },
+  {
+   "kanal": "kids",
+   "titel": "Sieben Tage hat die Woche Wochentage lernen – Kinderlied zum Mitsingen",
+   "typ": "Video",
+   "laenge": "2:59",
+   "aufrufe": 34,
+   "stunden": 0.4,
+   "abos": 0,
+   "wiedergabe_pct": 27.2,
+   "kategorie": "Kinderlied"
+  },
+  {
+   "kanal": "kids",
+   "titel": "Eins, eins, zwei Notruf 112 – Kinderlied zum Mitsingen",
+   "typ": "Video",
+   "laenge": "3:00",
+   "aufrufe": 33,
+   "stunden": 0.7,
+   "abos": 0,
+   "wiedergabe_pct": 43.9,
+   "kategorie": "Kinderlied"
+  },
+  {
    "kanal": "music",
    "titel": "In the Hall of the Mountain King – Epic Violin Remix #shorts",
    "typ": "Short",
@@ -760,7 +925,7 @@
    "titel": "Shadows to Sunrise – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
    "typ": "Video",
    "laenge": "9:55",
-   "aufrufe": 56,
+   "aufrufe": 58,
    "stunden": 1.5,
    "abos": 1,
    "wiedergabe_pct": 24.0,
@@ -787,171 +952,6 @@
    "abos": 0,
    "wiedergabe_pct": 39.1,
    "kategorie": "Violine"
-  },
-  {
-   "kanal": "kids",
-   "titel": "Lale aslında Hollanda'dan gelmedi",
-   "typ": "Short",
-   "laenge": "1:00",
-   "aufrufe": 1005,
-   "stunden": 2.9,
-   "abos": 2,
-   "wiedergabe_pct": 56.8,
-   "kategorie": "Neu"
-  },
-  {
-   "kanal": "kids",
-   "titel": "Das Croissant und die Wiener Legende",
-   "typ": "Video",
-   "laenge": "1:02",
-   "aufrufe": 379,
-   "stunden": 3.8,
-   "abos": 0,
-   "wiedergabe_pct": 104.6,
-   "kategorie": "Neu"
-  },
-  {
-   "kanal": "kids",
-   "titel": "Why Every Ship Has This Strange Symbol",
-   "typ": "Short",
-   "laenge": "0:51",
-   "aufrufe": 323,
-   "stunden": 1.7,
-   "abos": 1,
-   "wiedergabe_pct": 70.0,
-   "kategorie": "Neu"
-  },
-  {
-   "kanal": "kids",
-   "titel": "Türchen für Türchen – Adventskalender-Lied für Kinder",
-   "typ": "Video",
-   "laenge": "2:59",
-   "aufrufe": 66,
-   "stunden": 0.7,
-   "abos": 0,
-   "wiedergabe_pct": 22.2,
-   "kategorie": "Kinderlied"
-  },
-  {
-   "kanal": "kids",
-   "titel": "The Croissant and the Vienna Legend",
-   "typ": "Short",
-   "laenge": "0:54",
-   "aufrufe": 59,
-   "stunden": 0.1,
-   "abos": 0,
-   "wiedergabe_pct": 16.9,
-   "kategorie": "Neu"
-  },
-  {
-   "kanal": "kids",
-   "titel": "Minecraft PS4 - Lederrüstung selber einfärben - Tipps und Tricks",
-   "typ": "Video",
-   "laenge": "2:19",
-   "aufrufe": 58,
-   "stunden": 0.9,
-   "abos": 0,
-   "wiedergabe_pct": 49.0,
-   "kategorie": "Alte Videos"
-  },
-  {
-   "kanal": "kids",
-   "titel": "Kleiner Stern, leuchte hell – Weihnachtliches Schlaflied für Kinder",
-   "typ": "Video",
-   "laenge": "3:01",
-   "aufrufe": 45,
-   "stunden": 0.5,
-   "abos": 0,
-   "wiedergabe_pct": 20.5,
-   "kategorie": "Kinderlied"
-  },
-  {
-   "kanal": "kids",
-   "titel": "Enderportal bauen Minecraft-Tipp für Kinder #shorts",
-   "typ": "Short",
-   "laenge": "2:36",
-   "aufrufe": 44,
-   "stunden": 1.7,
-   "abos": 0,
-   "wiedergabe_pct": 107.9,
-   "kategorie": "Minecraft-Tipp"
-  },
-  {
-   "kanal": "kids",
-   "titel": "Tulips Aren't Really From Holland",
-   "typ": "Short",
-   "laenge": "0:50",
-   "aufrufe": 42,
-   "stunden": 0.0,
-   "abos": 0,
-   "wiedergabe_pct": 17.4,
-   "kategorie": "Neu"
-  },
-  {
-   "kanal": "kids",
-   "titel": "Kruvasan ve Viyana efsanesi",
-   "typ": "Video",
-   "laenge": "1:01",
-   "aufrufe": 42,
-   "stunden": 0.1,
-   "abos": 0,
-   "wiedergabe_pct": 28.1,
-   "kategorie": "Neu"
-  },
-  {
-   "kanal": "kids",
-   "titel": "Der Weihnachtsmann hat Schnupfen – lustiges Weihnachtslied für Kinder",
-   "typ": "Video",
-   "laenge": "3:00",
-   "aufrufe": 36,
-   "stunden": 0.6,
-   "abos": 0,
-   "wiedergabe_pct": 30.2,
-   "kategorie": "Kinderlied"
-  },
-  {
-   "kanal": "kids",
-   "titel": "Sieben Tage hat die Woche Wochentage lernen – Kinderlied #shorts",
-   "typ": "Short",
-   "laenge": "0:34",
-   "aufrufe": 35,
-   "stunden": 0.1,
-   "abos": 0,
-   "wiedergabe_pct": 58.1,
-   "kategorie": "Kinderlied"
-  },
-  {
-   "kanal": "kids",
-   "titel": "Notruf 112 Eins, eins, zwei – Kinderlied #Shorts",
-   "typ": "Short",
-   "laenge": "0:37",
-   "aufrufe": 34,
-   "stunden": 0.1,
-   "abos": 0,
-   "wiedergabe_pct": 69.4,
-   "kategorie": "Kinderlied"
-  },
-  {
-   "kanal": "kids",
-   "titel": "Sieben Tage hat die Woche Wochentage lernen – Kinderlied zum Mitsingen",
-   "typ": "Video",
-   "laenge": "2:59",
-   "aufrufe": 34,
-   "stunden": 0.4,
-   "abos": 0,
-   "wiedergabe_pct": 27.2,
-   "kategorie": "Kinderlied"
-  },
-  {
-   "kanal": "kids",
-   "titel": "Eins, eins, zwei Notruf 112 – Kinderlied zum Mitsingen",
-   "typ": "Video",
-   "laenge": "3:00",
-   "aufrufe": 33,
-   "stunden": 0.7,
-   "abos": 0,
-   "wiedergabe_pct": 43.9,
-   "kategorie": "Kinderlied"
   },
   {
    "kanal": "schule",
@@ -1112,7 +1112,7 @@
    "titel": "Micron-Aktie +7,9 %: Apple-Speicherdeal?",
    "typ": "Short",
    "laenge": "0:40",
-   "aufrufe": 81,
+   "aufrufe": 82,
    "stunden": 0.2,
    "abos": 1,
    "wiedergabe_pct": 56.9,
@@ -1156,7 +1156,7 @@
    "titel": "Fallender Keil einfach erklärt",
    "typ": "Short",
    "laenge": "0:22",
-   "aufrufe": 70,
+   "aufrufe": 71,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1442,7 +1442,7 @@
    "titel": "ANTHROPIC fällt am 1. Tag im NASDAQ",
    "typ": "Short",
    "laenge": "0:37",
-   "aufrufe": 4,
+   "aufrufe": 5,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1472,7 +1472,7 @@
   },
   {
    "kanal": "schule",
-   "titel": "HEXENSABBAT: Was ist das?",
+   "titel": "GOOGLE steigt dank neuer KI",
    "typ": "Short",
    "laenge": "0:39",
    "aufrufe": 1,
@@ -1483,10 +1483,10 @@
   },
   {
    "kanal": "schule",
-   "titel": "GOOGLE steigt dank neuer KI",
+   "titel": "HEXENSABBAT: Was ist das?",
    "typ": "Short",
    "laenge": "0:39",
-   "aufrufe": 0,
+   "aufrufe": 1,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1505,6 +1505,56 @@
   }
  ],
  "quellen": [
+  {
+   "kanal": "kids",
+   "quelle": "Shorts-Feed",
+   "aufrufe": 1964
+  },
+  {
+   "kanal": "kids",
+   "quelle": "YouTube-Suche",
+   "aufrufe": 256
+  },
+  {
+   "kanal": "kids",
+   "quelle": "Extern",
+   "aufrufe": 155
+  },
+  {
+   "kanal": "kids",
+   "quelle": "Startseite & Abos",
+   "aufrufe": 49
+  },
+  {
+   "kanal": "kids",
+   "quelle": "Kanalseite",
+   "aufrufe": 41
+  },
+  {
+   "kanal": "kids",
+   "quelle": "Playlists",
+   "aufrufe": 32
+  },
+  {
+   "kanal": "kids",
+   "quelle": "Benachrichtigungen",
+   "aufrufe": 30
+  },
+  {
+   "kanal": "kids",
+   "quelle": "Direkt/unbekannt",
+   "aufrufe": 26
+  },
+  {
+   "kanal": "kids",
+   "quelle": "Videovorschläge",
+   "aufrufe": 24
+  },
+  {
+   "kanal": "kids",
+   "quelle": "Sonstiges",
+   "aufrufe": 17
+  },
   {
    "kanal": "music",
    "quelle": "Shorts-Feed",
@@ -1561,56 +1611,6 @@
    "aufrufe": 45
   },
   {
-   "kanal": "kids",
-   "quelle": "Shorts-Feed",
-   "aufrufe": 1964
-  },
-  {
-   "kanal": "kids",
-   "quelle": "YouTube-Suche",
-   "aufrufe": 256
-  },
-  {
-   "kanal": "kids",
-   "quelle": "Extern",
-   "aufrufe": 155
-  },
-  {
-   "kanal": "kids",
-   "quelle": "Startseite & Abos",
-   "aufrufe": 49
-  },
-  {
-   "kanal": "kids",
-   "quelle": "Kanalseite",
-   "aufrufe": 41
-  },
-  {
-   "kanal": "kids",
-   "quelle": "Playlists",
-   "aufrufe": 32
-  },
-  {
-   "kanal": "kids",
-   "quelle": "Benachrichtigungen",
-   "aufrufe": 30
-  },
-  {
-   "kanal": "kids",
-   "quelle": "Direkt/unbekannt",
-   "aufrufe": 26
-  },
-  {
-   "kanal": "kids",
-   "quelle": "Videovorschläge",
-   "aufrufe": 24
-  },
-  {
-   "kanal": "kids",
-   "quelle": "Sonstiges",
-   "aufrufe": 17
-  },
-  {
    "kanal": "schule",
    "quelle": "Shorts-Feed",
    "aufrufe": 6426
@@ -1653,20 +1653,6 @@
  ],
  "ueberblick": [
   {
-   "kanal": "music",
-   "abos_gesamt": 20,
-   "abos_28t": 4,
-   "aufrufe_28t": 668,
-   "stunden_28t": 22.8,
-   "aufrufe_gesamt": 2779,
-   "stunden_gesamt": 75.6,
-   "gesehen_pct_28t": 35.1,
-   "aufrufe_jetzt": 2779,
-   "abos_jetzt": 20,
-   "videos_jetzt": 18,
-   "jetzt_um": "22.12. um 03:41 Uhr"
-  },
-  {
    "kanal": "kids",
    "abos_gesamt": 201521,
    "abos_28t": -111,
@@ -1681,18 +1667,32 @@
    "jetzt_um": "22.12. um 03:41 Uhr"
   },
   {
+   "kanal": "music",
+   "abos_gesamt": 20,
+   "abos_28t": 4,
+   "aufrufe_28t": 668,
+   "stunden_28t": 22.8,
+   "aufrufe_gesamt": 2779,
+   "stunden_gesamt": 75.6,
+   "gesehen_pct_28t": 35.1,
+   "aufrufe_jetzt": 2779,
+   "abos_jetzt": 20,
+   "videos_jetzt": 18,
+   "jetzt_um": "22.12. um 11:19 Uhr"
+  },
+  {
    "kanal": "schule",
    "abos_gesamt": 24,
    "abos_28t": 23,
    "aufrufe_28t": 7843,
    "stunden_28t": 20.1,
-   "aufrufe_gesamt": 8921,
+   "aufrufe_gesamt": 9012,
    "stunden_gesamt": 22.8,
    "gesehen_pct_28t": 81.0,
-   "aufrufe_jetzt": 8921,
+   "aufrufe_jetzt": 9012,
    "abos_jetzt": 25,
    "videos_jetzt": 86,
-   "jetzt_um": "22.12. um 03:42 Uhr"
+   "jetzt_um": "22.12. um 11:19 Uhr"
   }
  ],
  "stand": "22.12.2026",
@@ -1710,5 +1710,5 @@
    "bis": "2026-12-19"
   }
  },
- "aktualisiert": "22.12.2026 um 03:42 Uhr"
+ "aktualisiert": "22.12.2026 um 11:19 Uhr"
 }
