@@ -2,13 +2,6 @@
  "taeglich": [
   {
    "kanal": "music",
-   "datum": "2026-11-22",
-   "aufrufe": 37,
-   "stunden": 0.9,
-   "abos": 0
-  },
-  {
-   "kanal": "music",
    "datum": "2026-11-23",
    "aufrufe": 42,
    "stunden": 3.5,
@@ -197,10 +190,10 @@
    "abos": 0
   },
   {
-   "kanal": "kids",
-   "datum": "2026-11-22",
-   "aufrufe": 32,
-   "stunden": 0.2,
+   "kanal": "music",
+   "datum": "2026-12-20",
+   "aufrufe": 15,
+   "stunden": 0.6,
    "abos": 0
   },
   {
@@ -393,11 +386,11 @@
    "abos": 0
   },
   {
-   "kanal": "schule",
-   "datum": "2026-11-22",
-   "aufrufe": 106,
-   "stunden": 0.3,
-   "abos": 0
+   "kanal": "kids",
+   "datum": "2026-12-20",
+   "aufrufe": 569,
+   "stunden": 2.5,
+   "abos": -4
   },
   {
    "kanal": "schule",
@@ -587,6 +580,13 @@
    "aufrufe": 152,
    "stunden": 0.4,
    "abos": 0
+  },
+  {
+   "kanal": "schule",
+   "datum": "2026-12-20",
+   "aufrufe": 130,
+   "stunden": 0.2,
+   "abos": 1
   }
  ],
  "videos": [
@@ -661,10 +661,10 @@
    "titel": "In the Hall of the Mountain King Epic Violin Remix – Powerful Music for Motivation & Focus",
    "typ": "Video",
    "laenge": "9:55",
-   "aufrufe": 177,
+   "aufrufe": 178,
    "stunden": 8.5,
    "abos": 1,
-   "wiedergabe_pct": 39.4,
+   "wiedergabe_pct": 39.1,
    "kategorie": "Violine"
   },
   {
@@ -694,10 +694,10 @@
    "titel": "Csárdás – Fiery Gypsy Violin Remix Hall of Legends | 10 Minutes [4K]",
    "typ": "Video",
    "laenge": "9:54",
-   "aufrufe": 142,
+   "aufrufe": 143,
    "stunden": 4.6,
    "abos": 0,
-   "wiedergabe_pct": 23.2,
+   "wiedergabe_pct": 23.0,
    "kategorie": "Violine"
   },
   {
@@ -708,7 +708,7 @@
    "aufrufe": 135,
    "stunden": 8.1,
    "abos": 0,
-   "wiedergabe_pct": 45.8,
+   "wiedergabe_pct": 45.5,
    "kategorie": "Violine"
   },
   {
@@ -735,6 +735,17 @@
   },
   {
    "kanal": "music",
+   "titel": "Rise Above the Storm – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
+   "typ": "Video",
+   "laenge": "9:55",
+   "aufrufe": 91,
+   "stunden": 4.5,
+   "abos": 1,
+   "wiedergabe_pct": 39.6,
+   "kategorie": "Violine"
+  },
+  {
+   "kanal": "music",
    "titel": "Für Elise Violin Remix Legends Rising Part 3 & 4 #shorts",
    "typ": "Short",
    "laenge": "0:47",
@@ -746,24 +757,13 @@
   },
   {
    "kanal": "music",
-   "titel": "Rise Above the Storm – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
-   "typ": "Video",
-   "laenge": "9:55",
-   "aufrufe": 89,
-   "stunden": 4.3,
-   "abos": 1,
-   "wiedergabe_pct": 39.6,
-   "kategorie": "Violine"
-  },
-  {
-   "kanal": "music",
    "titel": "Shadows to Sunrise – Epic Violin Music Hall of Legends | 10 Minutes [4K]",
    "typ": "Video",
    "laenge": "9:55",
-   "aufrufe": 59,
-   "stunden": 1.5,
+   "aufrufe": 62,
+   "stunden": 1.9,
    "abos": 1,
-   "wiedergabe_pct": 24.0,
+   "wiedergabe_pct": 24.9,
    "kategorie": "Violine"
   },
   {
@@ -793,8 +793,8 @@
    "titel": "Lale aslında Hollanda'dan gelmedi",
    "typ": "Short",
    "laenge": "1:00",
-   "aufrufe": 1005,
-   "stunden": 2.9,
+   "aufrufe": 1017,
+   "stunden": 3.0,
    "abos": 2,
    "wiedergabe_pct": 56.8,
    "kategorie": "Neu"
@@ -804,10 +804,10 @@
    "titel": "Das Croissant und die Wiener Legende",
    "typ": "Video",
    "laenge": "1:02",
-   "aufrufe": 379,
-   "stunden": 3.8,
-   "abos": 0,
-   "wiedergabe_pct": 104.6,
+   "aufrufe": 761,
+   "stunden": 5.9,
+   "abos": 1,
+   "wiedergabe_pct": 75.6,
    "kategorie": "Neu"
   },
   {
@@ -823,6 +823,28 @@
   },
   {
    "kanal": "kids",
+   "titel": "The Croissant and the Vienna Legend",
+   "typ": "Short",
+   "laenge": "0:54",
+   "aufrufe": 126,
+   "stunden": 0.1,
+   "abos": 0,
+   "wiedergabe_pct": 19.7,
+   "kategorie": "Neu"
+  },
+  {
+   "kanal": "kids",
+   "titel": "Tulips Aren't Really From Holland",
+   "typ": "Short",
+   "laenge": "0:50",
+   "aufrufe": 103,
+   "stunden": 0.1,
+   "abos": 0,
+   "wiedergabe_pct": 30.4,
+   "kategorie": "Neu"
+  },
+  {
+   "kanal": "kids",
    "titel": "Türchen für Türchen – Adventskalender-Lied für Kinder",
    "typ": "Video",
    "laenge": "2:59",
@@ -834,24 +856,13 @@
   },
   {
    "kanal": "kids",
-   "titel": "The Croissant and the Vienna Legend",
-   "typ": "Short",
-   "laenge": "0:54",
-   "aufrufe": 59,
-   "stunden": 0.1,
-   "abos": 0,
-   "wiedergabe_pct": 16.9,
-   "kategorie": "Neu"
-  },
-  {
-   "kanal": "kids",
    "titel": "Minecraft PS4 - Lederrüstung selber einfärben - Tipps und Tricks",
    "typ": "Video",
    "laenge": "2:19",
-   "aufrufe": 58,
+   "aufrufe": 59,
    "stunden": 0.9,
    "abos": 0,
-   "wiedergabe_pct": 49.0,
+   "wiedergabe_pct": 47.3,
    "kategorie": "Alte Videos"
   },
   {
@@ -859,65 +870,43 @@
    "titel": "Kleiner Stern, leuchte hell – Weihnachtliches Schlaflied für Kinder",
    "typ": "Video",
    "laenge": "3:01",
-   "aufrufe": 45,
+   "aufrufe": 48,
    "stunden": 0.5,
    "abos": 0,
-   "wiedergabe_pct": 20.5,
+   "wiedergabe_pct": 20.8,
    "kategorie": "Kinderlied"
-  },
-  {
-   "kanal": "kids",
-   "titel": "Enderportal bauen Minecraft-Tipp für Kinder #shorts",
-   "typ": "Short",
-   "laenge": "2:36",
-   "aufrufe": 44,
-   "stunden": 1.7,
-   "abos": 0,
-   "wiedergabe_pct": 107.9,
-   "kategorie": "Minecraft-Tipp"
-  },
-  {
-   "kanal": "kids",
-   "titel": "Tulips Aren't Really From Holland",
-   "typ": "Short",
-   "laenge": "0:50",
-   "aufrufe": 42,
-   "stunden": 0.0,
-   "abos": 0,
-   "wiedergabe_pct": 17.4,
-   "kategorie": "Neu"
   },
   {
    "kanal": "kids",
    "titel": "Kruvasan ve Viyana efsanesi",
    "typ": "Video",
    "laenge": "1:01",
-   "aufrufe": 42,
+   "aufrufe": 44,
    "stunden": 0.1,
    "abos": 0,
-   "wiedergabe_pct": 28.1,
+   "wiedergabe_pct": 27.5,
    "kategorie": "Neu"
+  },
+  {
+   "kanal": "kids",
+   "titel": "Enderportal bauen Minecraft-Tipp für Kinder #shorts",
+   "typ": "Short",
+   "laenge": "2:36",
+   "aufrufe": 40,
+   "stunden": 1.6,
+   "abos": 0,
+   "wiedergabe_pct": 114.0,
+   "kategorie": "Minecraft-Tipp"
   },
   {
    "kanal": "kids",
    "titel": "Der Weihnachtsmann hat Schnupfen – lustiges Weihnachtslied für Kinder",
    "typ": "Video",
    "laenge": "3:00",
-   "aufrufe": 36,
+   "aufrufe": 37,
    "stunden": 0.6,
    "abos": 0,
-   "wiedergabe_pct": 30.2,
-   "kategorie": "Kinderlied"
-  },
-  {
-   "kanal": "kids",
-   "titel": "Sieben Tage hat die Woche Wochentage lernen – Kinderlied #shorts",
-   "typ": "Short",
-   "laenge": "0:34",
-   "aufrufe": 35,
-   "stunden": 0.1,
-   "abos": 0,
-   "wiedergabe_pct": 58.1,
+   "wiedergabe_pct": 29.3,
    "kategorie": "Kinderlied"
   },
   {
@@ -952,6 +941,17 @@
    "abos": 0,
    "wiedergabe_pct": 43.9,
    "kategorie": "Kinderlied"
+  },
+  {
+   "kanal": "kids",
+   "titel": "Minecraft PS4 - So baut man ein Enderportal - Tipps und Tricks",
+   "typ": "Video",
+   "laenge": "2:36",
+   "aufrufe": 31,
+   "stunden": 1.0,
+   "abos": 0,
+   "wiedergabe_pct": 72.3,
+   "kategorie": "Alte Videos"
   },
   {
    "kanal": "schule",
@@ -999,6 +999,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "Umgekehrter Hammer einfach erklärt",
+   "typ": "Short",
+   "laenge": "0:20",
+   "aufrufe": 211,
+   "stunden": 0.2,
+   "abos": 0,
+   "wiedergabe_pct": 69.7,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
    "titel": "DAX verliert 2,3 % in einer Woche, BMW steigt",
    "typ": "Short",
    "laenge": "0:37",
@@ -1010,24 +1021,13 @@
   },
   {
    "kanal": "schule",
-   "titel": "Umgekehrter Hammer einfach erklärt",
-   "typ": "Short",
-   "laenge": "0:20",
-   "aufrufe": 209,
-   "stunden": 0.2,
-   "abos": 0,
-   "wiedergabe_pct": 69.7,
-   "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
    "titel": "Drei schwarze Krähen einfach erklärt",
    "typ": "Short",
    "laenge": "0:22",
    "aufrufe": 198,
    "stunden": 0.3,
    "abos": 0,
-   "wiedergabe_pct": 79.5,
+   "wiedergabe_pct": 79.8,
    "kategorie": "Chart-Schule"
   },
   {
@@ -1038,7 +1038,7 @@
    "aufrufe": 158,
    "stunden": 0.3,
    "abos": 1,
-   "wiedergabe_pct": 78.9,
+   "wiedergabe_pct": 78.8,
    "kategorie": "Chart-Schule"
   },
   {
@@ -1071,7 +1071,7 @@
    "aufrufe": 131,
    "stunden": 0.2,
    "abos": 0,
-   "wiedergabe_pct": 50.1,
+   "wiedergabe_pct": 51.5,
    "kategorie": "Märkte heute"
   },
   {
@@ -1082,7 +1082,7 @@
    "aufrufe": 130,
    "stunden": 0.2,
    "abos": 0,
-   "wiedergabe_pct": 39.1,
+   "wiedergabe_pct": 38.6,
    "kategorie": "Märkte heute"
   },
   {
@@ -1098,6 +1098,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "Micron-Aktie +7,9 %: Apple-Speicherdeal?",
+   "typ": "Short",
+   "laenge": "0:40",
+   "aufrufe": 83,
+   "stunden": 0.2,
+   "abos": 1,
+   "wiedergabe_pct": 56.9,
+   "kategorie": "Märkte heute"
+  },
+  {
+   "kanal": "schule",
    "titel": "Tweezer Top einfach erklärt",
    "typ": "Short",
    "laenge": "0:22",
@@ -1106,17 +1117,6 @@
    "abos": 1,
    "wiedergabe_pct": 61.3,
    "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Micron-Aktie +7,9 %: Apple-Speicherdeal?",
-   "typ": "Short",
-   "laenge": "0:40",
-   "aufrufe": 82,
-   "stunden": 0.2,
-   "abos": 1,
-   "wiedergabe_pct": 56.9,
-   "kategorie": "Märkte heute"
   },
   {
    "kanal": "schule",
@@ -1146,9 +1146,9 @@
    "typ": "Short",
    "laenge": "0:22",
    "aufrufe": 73,
-   "stunden": null,
+   "stunden": 0.1,
    "abos": 0,
-   "wiedergabe_pct": null,
+   "wiedergabe_pct": 55.6,
    "kategorie": "Chart-Schule"
   },
   {
@@ -1159,7 +1159,7 @@
    "aufrufe": 65,
    "stunden": 0.2,
    "abos": 1,
-   "wiedergabe_pct": 50.5,
+   "wiedergabe_pct": 52.1,
    "kategorie": "Märkte heute"
   },
   {
@@ -1167,7 +1167,7 @@
    "titel": "Inverse Schulter-Kopf-Schulter erklärt",
    "typ": "Short",
    "laenge": "0:26",
-   "aufrufe": 55,
+   "aufrufe": 57,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1181,7 +1181,7 @@
    "aufrufe": 54,
    "stunden": 0.1,
    "abos": 0,
-   "wiedergabe_pct": 70.8,
+   "wiedergabe_pct": 64.4,
    "kategorie": "Lern-Short"
   },
   {
@@ -1201,9 +1201,9 @@
    "typ": "Short",
    "laenge": "0:38",
    "aufrufe": 44,
-   "stunden": 0.2,
+   "stunden": null,
    "abos": 0,
-   "wiedergabe_pct": 77.5,
+   "wiedergabe_pct": null,
    "kategorie": "Märkte heute"
   },
   {
@@ -1277,7 +1277,7 @@
    "titel": "Heidelberg Materials −7 %: Was ist ein Pre-Close-Call?",
    "typ": "Short",
    "laenge": "0:45",
-   "aufrufe": 23,
+   "aufrufe": 24,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1288,7 +1288,7 @@
    "titel": "BITCOIN +7 % trotz ANGST?",
    "typ": "Short",
    "laenge": "0:41",
-   "aufrufe": 21,
+   "aufrufe": 22,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1329,6 +1329,17 @@
   },
   {
    "kanal": "schule",
+   "titel": "Aufsteigendes Dreieck einfach erklärt",
+   "typ": "Short",
+   "laenge": "0:22",
+   "aufrufe": 15,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
    "titel": "Chip-Rally: SMH springt 5,5 % an einem Tag",
    "typ": "Short",
    "laenge": "0:42",
@@ -1340,14 +1351,14 @@
   },
   {
    "kanal": "schule",
-   "titel": "Aufsteigendes Dreieck einfach erklärt",
+   "titel": "US-ZINSEN knacken 5 %",
    "typ": "Short",
-   "laenge": "0:22",
-   "aufrufe": 14,
+   "laenge": "0:41",
+   "aufrufe": 12,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
+   "kategorie": "Lern-Short"
   },
   {
    "kanal": "schule",
@@ -1387,22 +1398,11 @@
    "titel": "Doppelter Boden: die W-Formation erklärt",
    "typ": "Short",
    "laenge": "0:22",
-   "aufrufe": 10,
+   "aufrufe": 11,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
    "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
-   "titel": "US-ZINSEN knacken 5 %",
-   "typ": "Short",
-   "laenge": "0:41",
-   "aufrufe": 8,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Lern-Short"
   },
   {
    "kanal": "schule",
@@ -1428,9 +1428,31 @@
   },
   {
    "kanal": "schule",
+   "titel": "Absteigendes Dreieck einfach erklärt",
+   "typ": "Short",
+   "laenge": "0:24",
+   "aufrufe": 6,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Chart-Schule"
+  },
+  {
+   "kanal": "schule",
    "titel": "DAX: Startet die WEIHNACHTSRALLYE?",
    "typ": "Short",
    "laenge": "0:41",
+   "aufrufe": 5,
+   "stunden": null,
+   "abos": 0,
+   "wiedergabe_pct": null,
+   "kategorie": "Lern-Short"
+  },
+  {
+   "kanal": "schule",
+   "titel": "GOOGLE steigt dank neuer KI",
+   "typ": "Short",
+   "laenge": "0:39",
    "aufrufe": 4,
    "stunden": null,
    "abos": 0,
@@ -1450,32 +1472,10 @@
   },
   {
    "kanal": "schule",
-   "titel": "GOOGLE steigt dank neuer KI",
-   "typ": "Short",
-   "laenge": "0:39",
-   "aufrufe": 3,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Lern-Short"
-  },
-  {
-   "kanal": "schule",
-   "titel": "Absteigendes Dreieck einfach erklärt",
-   "typ": "Short",
-   "laenge": "0:24",
-   "aufrufe": 2,
-   "stunden": null,
-   "abos": 0,
-   "wiedergabe_pct": null,
-   "kategorie": "Chart-Schule"
-  },
-  {
-   "kanal": "schule",
    "titel": "GM springt: Hilft die Goldman-Prognose?",
    "typ": "Short",
    "laenge": "0:41",
-   "aufrufe": 1,
+   "aufrufe": 2,
    "stunden": null,
    "abos": 0,
    "wiedergabe_pct": null,
@@ -1513,17 +1513,17 @@
   {
    "kanal": "music",
    "quelle": "Videovorschläge",
-   "aufrufe": 522
+   "aufrufe": 528
   },
   {
    "kanal": "music",
    "quelle": "YouTube-Suche",
-   "aufrufe": 467
+   "aufrufe": 469
   },
   {
    "kanal": "music",
    "quelle": "Startseite & Abos",
-   "aufrufe": 414
+   "aufrufe": 418
   },
   {
    "kanal": "music",
@@ -1533,7 +1533,7 @@
   {
    "kanal": "music",
    "quelle": "Playlists",
-   "aufrufe": 98
+   "aufrufe": 101
   },
   {
    "kanal": "music",
@@ -1563,47 +1563,47 @@
   {
    "kanal": "kids",
    "quelle": "Shorts-Feed",
-   "aufrufe": 1964
+   "aufrufe": 2479
   },
   {
    "kanal": "kids",
    "quelle": "YouTube-Suche",
-   "aufrufe": 256
+   "aufrufe": 272
   },
   {
    "kanal": "kids",
    "quelle": "Extern",
-   "aufrufe": 155
+   "aufrufe": 154
   },
   {
    "kanal": "kids",
    "quelle": "Startseite & Abos",
-   "aufrufe": 49
+   "aufrufe": 53
   },
   {
    "kanal": "kids",
    "quelle": "Kanalseite",
-   "aufrufe": 41
+   "aufrufe": 42
   },
   {
    "kanal": "kids",
    "quelle": "Playlists",
-   "aufrufe": 32
+   "aufrufe": 34
   },
   {
    "kanal": "kids",
    "quelle": "Benachrichtigungen",
-   "aufrufe": 30
+   "aufrufe": 29
   },
   {
    "kanal": "kids",
    "quelle": "Direkt/unbekannt",
-   "aufrufe": 26
+   "aufrufe": 28
   },
   {
    "kanal": "kids",
    "quelle": "Videovorschläge",
-   "aufrufe": 24
+   "aufrufe": 23
   },
   {
    "kanal": "kids",
@@ -1613,32 +1613,32 @@
   {
    "kanal": "schule",
    "quelle": "Shorts-Feed",
-   "aufrufe": 6426
+   "aufrufe": 6504
   },
   {
    "kanal": "schule",
    "quelle": "YouTube-Suche",
-   "aufrufe": 1625
+   "aufrufe": 1664
   },
   {
    "kanal": "schule",
    "quelle": "Kanalseite",
-   "aufrufe": 359
+   "aufrufe": 365
   },
   {
    "kanal": "schule",
    "quelle": "Benachrichtigungen",
-   "aufrufe": 34
+   "aufrufe": 36
   },
   {
    "kanal": "schule",
    "quelle": "Extern",
-   "aufrufe": 29
+   "aufrufe": 30
   },
   {
    "kanal": "schule",
    "quelle": "Startseite & Abos",
-   "aufrufe": 18
+   "aufrufe": 19
   },
   {
    "kanal": "schule",
@@ -1648,7 +1648,7 @@
   {
    "kanal": "schule",
    "quelle": "Sonstiges",
-   "aufrufe": 295
+   "aufrufe": 298
   }
  ],
  "ueberblick": [
@@ -1656,59 +1656,59 @@
    "kanal": "music",
    "abos_gesamt": 20,
    "abos_28t": 4,
-   "aufrufe_28t": 668,
-   "stunden_28t": 22.8,
-   "aufrufe_gesamt": 2779,
-   "stunden_gesamt": 75.6,
+   "aufrufe_28t": 646,
+   "stunden_28t": 22.5,
+   "aufrufe_gesamt": 2794,
+   "stunden_gesamt": 76.2,
    "gesehen_pct_28t": 35.1,
-   "aufrufe_jetzt": 2779,
+   "aufrufe_jetzt": 2794,
    "abos_jetzt": 20,
    "videos_jetzt": 18,
-   "jetzt_um": "22.12. um 20:22 Uhr"
+   "jetzt_um": "23.12. um 02:25 Uhr"
   },
   {
    "kanal": "kids",
-   "abos_gesamt": 201521,
-   "abos_28t": -111,
-   "aufrufe_28t": 2594,
-   "stunden_28t": 17.3,
-   "aufrufe_gesamt": 81409818,
-   "stunden_gesamt": 13390959.4,
-   "gesehen_pct_28t": 50.5,
-   "aufrufe_jetzt": 81409818,
+   "abos_gesamt": 201517,
+   "abos_28t": -115,
+   "aufrufe_28t": 3131,
+   "stunden_28t": 19.6,
+   "aufrufe_gesamt": 81410387,
+   "stunden_gesamt": 13390962.0,
+   "gesehen_pct_28t": 50.1,
+   "aufrufe_jetzt": 81410387,
    "abos_jetzt": 201000,
    "videos_jetzt": 92,
-   "jetzt_um": "22.12. um 20:23 Uhr"
+   "jetzt_um": "23.12. um 02:25 Uhr"
   },
   {
    "kanal": "schule",
-   "abos_gesamt": 24,
-   "abos_28t": 23,
-   "aufrufe_28t": 7843,
-   "stunden_28t": 20.1,
+   "abos_gesamt": 25,
+   "abos_28t": 24,
+   "aufrufe_28t": 7867,
+   "stunden_28t": 20.0,
    "aufrufe_gesamt": 9036,
-   "stunden_gesamt": 22.8,
-   "gesehen_pct_28t": 81.0,
+   "stunden_gesamt": 23.1,
+   "gesehen_pct_28t": 81.5,
    "aufrufe_jetzt": 9036,
    "abos_jetzt": 25,
    "videos_jetzt": 89,
-   "jetzt_um": "22.12. um 20:23 Uhr"
+   "jetzt_um": "23.12. um 02:26 Uhr"
   }
  ],
- "stand": "22.12.2026",
+ "stand": "23.12.2026",
  "zeitraum": {
   "music": {
-   "von": "2026-11-22",
-   "bis": "2026-12-19"
+   "von": "2026-11-23",
+   "bis": "2026-12-20"
   },
   "kids": {
-   "von": "2026-11-22",
-   "bis": "2026-12-19"
+   "von": "2026-11-23",
+   "bis": "2026-12-20"
   },
   "schule": {
-   "von": "2026-11-22",
-   "bis": "2026-12-19"
+   "von": "2026-11-23",
+   "bis": "2026-12-20"
   }
  },
- "aktualisiert": "22.12.2026 um 20:23 Uhr"
+ "aktualisiert": "23.12.2026 um 02:26 Uhr"
 }
