@@ -2,289 +2,366 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Klangwerk – Kanal-Dashboard</title>
-<meta name="description" content="Dein YouTube-Kanal in Zahlen.">
+<meta name="description" content="Drei YouTube-Kanäle in Zahlen.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
 <meta property="og:title" content="Klangwerk – Kanal-Dashboard">
-<meta property="og:description" content="Dein YouTube-Kanal in Zahlen.">
+<meta property="og:description" content="Drei YouTube-Kanäle in Zahlen.">
 <meta property="og:url" content="https://klangwerk.kompassapps.de/">
 <meta property="og:image" content="https://klangwerk.kompassapps.de/vorschau.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#0f1115">
+<meta name="theme-color" content="#05080d">
 <meta name="robots" content="noindex">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎻</text></svg>">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
 <style>
-:root{--bg:#0f1115;--panel:#181b22;--line:#2a2f3a;--fg:#eef0f4;--muted:#9aa3b2;--music:#e0b252;--kids:#5bb8f0;--schule:#4fd18b;--ok:#46c47e;--bad:#ef6b6b;--grid:#252a34}
-@media (prefers-color-scheme: light){:root{--bg:#f6f7f9;--panel:#fff;--line:#e3e6eb;--fg:#15181e;--muted:#5d6675;--music:#b8861f;--kids:#1f87c7;--schule:#1f9d5c;--grid:#eceff3}}
+@font-face{font-family:Inter;src:url(schrift/inter.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Inter;src:url(schrift/inter-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF}
+@font-face{font-family:"JetBrains Mono";src:url(schrift/jetbrains-mono.woff2) format("woff2");font-weight:100 800;font-display:swap}
+:root{color-scheme:dark;--bg:#05080d;--surface:#0f1620;--panel2:#0b1118;--line:#1b2532;--line-strong:#36465b;--ink:#dfe6ef;--ink2:#93a0b2;
+ --gruen:#1fcf8f;--rot:#f0605d;--gold:#f5c542;--blau:#4c9aff;--lila:#b388ff;
+ --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+:root[data-theme="light"]{color-scheme:light;--bg:#f3f5f9;--surface:#ffffff;--panel2:#eef2f7;--line:#dde3ec;--line-strong:#b7c2d1;--ink:#131a26;--ink2:#5d6879;
+ --gruen:#087f5b;--rot:#c62f2c;--gold:#946200;--blau:#1a66c9;--lila:#7445cc}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.wrap{max-width:1100px;margin:0 auto;padding:20px 16px 40px;display:flex;flex-direction:column;gap:18px}
-h1{font:400 30px/1.15 Georgia,"Times New Roman",serif;margin:0}
-h2{font-size:16px;font-weight:600;margin:0 0 10px}
-.lead{color:var(--muted);margin:4px 0 0}
-.satz{font-size:16px;margin:0}
-.satz b{font-variant-numeric:tabular-nums}
-.tabs{display:flex;gap:8px;flex-wrap:wrap}
-.tab{font:inherit;cursor:pointer;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--fg)}
-.tab[aria-selected="true"]{background:var(--fg);color:var(--bg)}
-.sec{display:flex;flex-direction:column;gap:18px}
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;min-width:0}
-.lbl{color:var(--muted);font-size:13px}
-.num{font:400 32px/1.2 Georgia,serif;font-variant-numeric:tabular-nums;margin-top:4px}
-.sub{color:var(--muted);font-size:13px}
-.good{color:var(--ok)} .bad{color:var(--bad)}
-.chart{position:relative;min-height:220px}
+.music{--acc:var(--gold)} .kids{--acc:var(--blau)} .schule{--acc:var(--lila)}
+body{margin:0;background:var(--bg);color:var(--ink);font:14.5px/1.5 var(--sans)}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:calc(18px + env(safe-area-inset-top)) 16px 40px;display:flex;flex-direction:column;gap:16px}
+header{display:flex;align-items:center;gap:10px}
+header>div{flex:1;min-width:0}
+h1{font:800 clamp(22px,6vw,34px)/1.1 var(--mono);letter-spacing:.03em;text-transform:uppercase;margin:0}
+.stand{color:var(--ink2);font-size:13px;margin:5px 0 0}
+.stand b{color:var(--ink);font-weight:600}
+.leiste{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+.seg{display:grid;grid-auto-flow:column;gap:6px}
+.seg button{min-height:40px;padding:0 13px;border-radius:10px;border:1px solid var(--line);background:var(--surface);font:700 13px/1.15 var(--mono);color:var(--ink2);white-space:nowrap}
+.seg button:hover{border-color:var(--line-strong)}
+.seg button[aria-pressed="true"],.seg button[aria-selected="true"]{color:var(--acc,var(--gold));border-color:var(--acc,var(--gold));background:color-mix(in srgb,var(--acc,var(--gold)) 12%,var(--surface))}
+.hinweis{border:1px solid color-mix(in srgb,var(--gold) 50%,transparent);background:color-mix(in srgb,var(--gold) 10%,transparent);border-radius:14px;padding:11px 15px}
+.hinweis b{font-family:var(--mono);color:var(--gold)}
+main{display:flex;flex-direction:column;gap:12px}
+.satz{font-size:15.5px;margin:2px 0 4px;text-wrap:pretty}
+.karte{position:relative;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px;min-width:0}
+.karte h2{font:800 15px/1.25 var(--mono);letter-spacing:.03em;text-transform:uppercase;margin:0 0 12px;color:var(--acc,var(--gold))}
+.karte h2 small{font:500 12px var(--mono);letter-spacing:0;color:var(--ink2);text-transform:none;white-space:nowrap}
+.lbl{font:700 11px/1.35 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+.zahl{font:800 clamp(21px,6.2vw,31px)/1.2 var(--mono);font-variant-numeric:tabular-nums;letter-spacing:-.02em;margin:5px 0 3px;white-space:nowrap}
+.klein{color:var(--ink2);font-size:13px;line-height:1.4}
+.gut{color:var(--gruen);font-weight:700}.schlecht{color:var(--rot);font-weight:700}
+.kacheln{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kacheln .karte{padding:14px 15px;border-top:3px solid var(--acc)}
+.drei{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+.gross{text-align:left;width:100%;display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;border-top:3px solid var(--acc);transition:transform .15s,border-color .15s}
+.gross:hover{transform:translateY(-2px);border-color:var(--acc)}
+.gross h2{font-size:19px;display:flex;justify-content:space-between;gap:8px}
+.gross .paar{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.gross .zahl{font-size:23px}
+.gross .fuss{display:flex;justify-content:space-between;margin-top:auto;padding-top:10px;font:500 12px var(--mono);color:var(--ink2)}
+.zwei{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.chart{position:relative}
 .chart svg{display:block;width:100%;height:auto}
-.chart svg text{fill:var(--muted);font-size:12px}
-.tip{position:absolute;pointer-events:none;background:var(--panel);border:1px solid var(--line);box-shadow:0 6px 20px rgba(0,0,0,.25);border-radius:8px;padding:5px 9px;font-size:12px;white-space:nowrap;opacity:0;transition:opacity .1s}
-.tw{overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
-th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}
-th{color:var(--muted);font-weight:600;font-size:12px}
-.n{text-align:right;white-space:nowrap}
-.pill{display:inline-block;font-size:12px;padding:0 7px;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
-.note{color:var(--muted);font-size:13px;margin:8px 0 0}
-.jetzt{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;background:rgba(61,214,198,.08);border:1px solid rgba(61,214,198,.35);border-radius:12px;padding:10px 14px;margin:12px 0 0}
-.jetzt .t{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#3dd6c6;font-weight:700}
-.jetzt b{font-size:20px;font-variant-numeric:tabular-nums}
-.jetzt span{color:var(--muted);font-size:13px}
-.verzug{color:var(--muted);font-size:13px;margin:6px 0 0}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-@media (max-width:900px){.two{grid-template-columns:1fr}}
-/* Handy: Videoliste als Karten statt Tabelle */
-@media (max-width:640px){
-  .tw table,.tw tbody{display:block}
-  .tw thead{display:none}
-  .tw tr{display:grid;grid-template-columns:repeat(3,auto) 1fr;gap:4px 14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
-  .tw td{border:0;padding:0;text-align:left}
-  .tw td:first-child{grid-column:1/-1;font-weight:600}
-  .tw td:nth-child(2){grid-column:1/-1}
-  .tw td.n{font-size:13px;color:var(--muted)}
-  .tw td.n::before{content:attr(data-l) " ";color:var(--muted)}
-  .tw td.n b{color:var(--fg);font-weight:600}
-}
-footer{color:var(--muted);font-size:12px;text-align:center}
+.chart text{fill:var(--ink2);font:500 12px var(--mono)}
+.chart .gitter{stroke:var(--line)}
+.balken{fill:var(--acc);transition:opacity .15s}
+.tip{position:absolute;pointer-events:none;background:var(--panel2);border:1px solid var(--acc);border-radius:10px;padding:6px 10px;font-size:12.5px;line-height:1.35;opacity:0;transition:opacity .1s;max-width:100%;z-index:2}
+.tip b{font-family:var(--mono)}
+.note{color:var(--ink2);font-size:13px;margin:10px 0 0}
+.bz{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.bz div{display:flex;justify-content:space-between;gap:10px;font-size:13.5px}
+.bz div span:last-child{font:600 12.5px var(--mono);white-space:nowrap}
+.bz i{display:block;height:7px;border-radius:99px;background:var(--line);margin-top:4px;overflow:hidden}
+.bz i::before{content:"";display:block;height:100%;width:var(--w);min-width:2px;background:var(--acc);border-radius:99px}
+.filter{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+.filter select{min-height:40px;border:1px solid var(--line);background:var(--panel2);border-radius:10px;padding:0 10px;max-width:100%;flex:1 1 150px}
+.liste{margin:0;padding:0;list-style:none}
+.liste a{display:grid;grid-template-columns:76px minmax(0,1fr);gap:2px 12px;align-items:center;padding:11px 0;border-top:1px solid var(--line);color:inherit;text-decoration:none}
+.liste li:first-child a{border-top:0}
+.liste a:hover .t{color:var(--acc);text-decoration:underline}
+.bild{width:76px;height:64px;border-radius:9px;background:var(--panel2);overflow:hidden;display:flex;justify-content:center;grid-row:1/3;align-self:start}
+.bild img{height:100%;width:100%;object-fit:cover}
+.bild.s img{width:38px}
+.t{font-weight:600;line-height:1.35;overflow-wrap:anywhere}
+.m{color:var(--ink2);font-size:12.5px}
+.pille{display:inline-block;font:700 11px/1.5 var(--mono);color:var(--acc);border:1px solid color-mix(in srgb,var(--acc) 45%,transparent);border-radius:6px;padding:0 6px;white-space:nowrap}
+.w{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:3px 16px;font-size:12.5px;color:var(--ink2);margin-top:5px}
+.w b{font:700 13.5px var(--mono);color:var(--ink)}
+.mehr{width:100%;min-height:44px;margin-top:10px;border-radius:10px;border:1px solid var(--line-strong);background:var(--panel2);font:700 13px var(--mono)}
+.mehr:hover{border-color:var(--acc)}
+footer{color:var(--ink2);font-size:12.5px;text-align:center}
+footer a{color:inherit}
+@media (min-width:760px){.kacheln{grid-template-columns:repeat(4,1fr)}.kacheln .zahl{font-size:clamp(21px,2.7vw,31px)}
+ .liste a{grid-template-columns:76px minmax(0,1fr) auto}.liste .w{grid-column:3;grid-row:1/3;margin:0;display:grid;grid-template-columns:78px 66px 74px 52px 82px;gap:8px;text-align:right}.w span{display:flex;flex-direction:column}
+ .karte{padding:20px}}
+@media (max-width:759px){.zwei{grid-template-columns:1fr}.leiste .seg{width:100%}.tabs{grid-auto-flow:row;grid-template-columns:1fr 1fr}.zeit{grid-auto-columns:1fr}.zeit button{padding:0 4px}}
+@media (min-width:480px) and (max-width:759px){.tabs{grid-template-columns:repeat(4,auto)}}
+@media (min-width:596px) and (max-width:880px){.drei{grid-template-columns:1fr 1fr}.drei>:nth-child(3){grid-column:1/-1}}
+@media (min-width:881px){.drei{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:359px){.karte{padding:14px}.kacheln .karte{padding:12px}.kacheln .zahl{font-size:17.5px}.tabs button{font-size:12px;padding:0 6px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <h1>Klangwerk – Kanal-Dashboard</h1>
-    <p class="lead">Letzte Aktualisierung: <b id="stand">—</b> · wird automatisch alle 3 Stunden aktualisiert</p>
+    <div>
+      <h1>Klangwerk</h1>
+      <p class="stand">Letzte Aktualisierung: <b id="stand">wird geladen …</b></p>
+    </div>
   </header>
-
-  <nav class="tabs" role="tablist">
-    <button class="tab" role="tab" data-tab="music" aria-selected="true">🎻 Klangwerk Music</button>
-    <button class="tab" role="tab" data-tab="kids" aria-selected="false">🧸 Klangwerk Kids</button>
-    <button class="tab" role="tab" data-tab="schule" aria-selected="false">🧭 Kompass Schule</button>
-  </nav>
-
-  <section class="sec" id="music">
-    <p class="satz">In den letzten 28 Tagen hatte Klangwerk Music <b data-k="aufrufe_28t">—</b> Aufrufe. Der beste Tag war der <b data-best="datum">—</b> mit <b data-best="aufrufe">—</b> Aufrufen.</p>
-    <div class="tiles">
-      <div class="card"><div class="lbl">Abonnenten gesamt</div><div class="num" data-k="abos_gesamt">—</div><div class="sub"><span data-k="abos_28t" data-signed="1">—</span> in 28 Tagen</div></div>
-      <div class="card"><div class="lbl">Aufrufe · letzte 28 Tage</div><div class="num" data-k="aufrufe_28t">—</div><div class="sub">seit Start: <span data-k="aufrufe_gesamt">—</span></div></div>
-      <div class="card"><div class="lbl">Wiedergabezeit · 28 Tage</div><div class="num"><span data-k="stunden_28t" data-dec="1">—</span> h</div><div class="sub">seit Start: <span data-k="stunden_gesamt" data-dec="1">—</span> h</div></div>
-      <div class="card"><div class="lbl">⌀ angeschaut · 28 Tage</div><div class="num"><span data-k="gesehen_pct_28t" data-dec="1">—</span> %</div><div class="sub">so viel von einem Video wird im Schnitt gesehen</div></div>
+  <div class="leiste">
+    <nav class="seg tabs" role="tablist" aria-label="Kanal">
+      <button role="tab" data-tab="start">Übersicht</button>
+      <button role="tab" data-tab="music" class="music">Music</button>
+      <button role="tab" data-tab="kids" class="kids">Kids</button>
+      <button role="tab" data-tab="schule" class="schule">Kompass Schule</button>
+    </nav>
+    <div class="seg zeit" role="group" aria-label="Zeitraum">
+      <button data-zeit="7">7 Tage</button>
+      <button data-zeit="28">28 Tage</button>
+      <button data-zeit="90">90 Tage</button>
+      <button data-zeit="gesamt">Gesamt</button>
     </div>
-    <div class="card"><h2>Aufrufe pro Tag <span class="sub" data-zeitraum></span></h2><div class="chart" data-chart="tage"></div><p class="note">Tipp auf einen Balken, um die Werte zu sehen.</p></div>
-    <div class="two">
-      <div class="card"><h2>So finden die Zuschauer den Kanal</h2><div class="chart" data-chart="quellen"></div><p class="note">Aufrufe seit Kanalstart.</p></div>
-      <div class="card"><h2>Alle Videos &amp; Shorts</h2><div class="tw"><table><thead><tr><th>Titel</th><th>Art</th><th class="n">Aufrufe</th><th class="n">Std.</th><th class="n">⌀ gesehen</th></tr></thead><tbody data-table></tbody></table></div><p class="note">Seit Kanalstart. „⌀ gesehen“ = wie viel vom Video im Schnitt angeschaut wird.</p></div>
-    </div>
-  </section>
-
-  <section class="sec" id="kids" hidden>
-    <p class="satz">In den letzten 28 Tagen hatte Klangwerk Kids <b data-k="aufrufe_28t">—</b> Aufrufe – davon kamen <b data-anteil="pct">—</b> % schon von den neuen Kinderliedern. Der beste Tag war der <b data-best="datum">—</b> mit <b data-best="aufrufe">—</b> Aufrufen.</p>
-    <div class="tiles">
-      <div class="card"><div class="lbl">Abonnenten gesamt</div><div class="num" data-k="abos_gesamt">—</div><div class="sub"><span data-k="abos_28t" data-signed="1">—</span> in 28 Tagen</div></div>
-      <div class="card"><div class="lbl">Aufrufe · letzte 28 Tage</div><div class="num" data-k="aufrufe_28t">—</div><div class="sub">alle Videos des Kanals</div></div>
-      <div class="card"><div class="lbl">Wiedergabezeit · 28 Tage</div><div class="num"><span data-k="stunden_28t" data-dec="1">—</span> h</div><div class="sub">alle Videos des Kanals</div></div>
-      <div class="card"><div class="lbl">Aufrufe Kinderlieder · 28 Tage</div><div class="num" data-anteil="aufrufe">—</div><div class="sub">Videos + Shorts</div></div>
-    </div>
-    <p class="note">Der Kanal hat viele alte Abonnenten aus der Minecraft-/TUT-TUT-Zeit. Die verliert er langsam – das erklärt das Minus bei den Abos.</p>
-    <div class="card"><h2>Aufrufe pro Tag <span class="sub" data-zeitraum></span></h2><div class="chart" data-chart="tage"></div><p class="note">Tipp auf einen Balken, um die Werte zu sehen.</p></div>
-    <div class="two">
-      <div class="card"><h2>So finden die Zuschauer den Kanal</h2><div class="chart" data-chart="quellen"></div><p class="note">Aufrufe der letzten 28 Tage.</p></div>
-      <div class="card"><h2>Meistgesehene Videos · 28 Tage</h2><div class="tw"><table><thead><tr><th>Titel</th><th>Art</th><th class="n">Aufrufe</th><th class="n">Std.</th><th class="n">⌀ gesehen</th></tr></thead><tbody data-table></tbody></table></div><p class="note">Über 100 % bei Shorts heißt: Kinder schauen sie mehrmals hintereinander.</p></div>
-    </div>
-  </section>
-
-
-  <section class="sec" id="schule" hidden>
-    <p class="satz">Kompass Schule ist neu gestartet: bisher <b data-k="aufrufe_gesamt">—</b> Aufrufe für die ersten Lern-Shorts. Der beste Tag war der <b data-best="datum">—</b> mit <b data-best="aufrufe">—</b> Aufrufen.</p>
-    <div class="tiles">
-      <div class="card"><div class="lbl">Abonnenten gesamt</div><div class="num" data-k="abos_gesamt">—</div><div class="sub"><span data-k="abos_28t" data-signed="1">—</span> in 28 Tagen</div></div>
-      <div class="card"><div class="lbl">Aufrufe seit Start</div><div class="num" data-k="aufrufe_gesamt">—</div><div class="sub">alle Shorts zusammen</div></div>
-      <div class="card"><div class="lbl">Wiedergabezeit seit Start</div><div class="num"><span data-k="stunden_gesamt" data-dec="1">—</span> h</div><div class="sub">alle Shorts zusammen</div></div>
-      <div class="card"><div class="lbl">⌀ angeschaut</div><div class="num"><span data-k="gesehen_pct_28t" data-dec="1">—</span> %</div><div class="sub">über 100 % = mehrmals hintereinander geschaut</div></div>
-    </div>
-    <p class="note">Der Kanal ist ganz neu. YouTube braucht ein paar Tage, bis alle Zahlen in der Statistik auftauchen.</p>
-    <div class="card"><h2>Aufrufe pro Tag <span class="sub" data-zeitraum></span></h2><div class="chart" data-chart="tage"></div><p class="note">Tipp auf einen Balken, um die Werte zu sehen.</p></div>
-    <div class="two">
-      <div class="card"><h2>So finden die Zuschauer den Kanal</h2><div class="chart" data-chart="quellen"></div><p class="note">Aufrufe seit Kanalstart.</p></div>
-      <div class="card"><h2>Alle Shorts</h2><div class="tw"><table><thead><tr><th>Titel</th><th>Art</th><th class="n">Aufrufe</th><th class="n">Std.</th><th class="n">⌀ gesehen</th></tr></thead><tbody data-table></tbody></table></div><p class="note">Aufrufe laut Videoliste in YouTube Studio. „—“ = Wert liegt noch nicht vor.</p></div>
-    </div>
-  </section>
-
-  <footer>Daten aus YouTube Studio · klangwerk.kompassapps.de · <a href="datenschutz.html" style="color:inherit">Datenschutz</a></footer>
+  </div>
+  <div id="hinweise" hidden></div>
+  <main id="inhalt"></main>
+  <footer>Daten von YouTube, werden mehrmals täglich automatisch geholt · <a href="datenschutz.html">Datenschutz</a></footer>
 </div>
 
 <script>
+const KANAL = {music: 'Klangwerk Music', kids: 'Klangwerk Kids', schule: 'Kompass Schule'};
+const ZEIT = {'7': 'letzte 7 Tage', '28': 'letzte 28 Tage', '90': 'letzte 90 Tage', gesamt: 'seit Kanalstart'};
+const VERZUG = 'YouTube liefert die genauen Tageszahlen erst 2–3 Tage später.';
+const $ = (s, w = document) => w.querySelector(s);
+const zahl = (v, d = 0) => v == null || isNaN(v) ? '—' : Number(v).toLocaleString('de-DE', {minimumFractionDigits: d, maximumFractionDigits: d});
+const kurzZahl = (v) => v >= 1e6 ? zahl(v / 1e6, 1) + ' Mio.' : zahl(v); /* für Kacheln, damit nichts abgeschnitten wird */
+const vz = (v) => (v > 0 ? '+' : v < 0 ? '−' : '±') + zahl(Math.abs(v));
+const std = (v) => zahl(v, v != null && v < 1000 ? 1 : 0);
+const tag = (s) => s.slice(8, 10) + '.' + s.slice(5, 7) + '.';
+const datum = (s) => tag(s) + s.slice(0, 4);
+const MON = ['Jan.', 'Feb.', 'März', 'Apr.', 'Mai', 'Juni', 'Juli', 'Aug.', 'Sep.', 'Okt.', 'Nov.', 'Dez.'];
+const monat = (s) => MON[+s.slice(5, 7) - 1] + ' ' + s.slice(0, 4);
+const uhr = (iso) => datum(iso) + ' um ' + iso.slice(11, 16) + ' Uhr';
+/* Element bauen: e('div.klasse', {attr}, kinder…) – Texte immer als Text, nie als HTML */
+function e(art, attr, ...kinder) {
+  const [name, ...kl] = art.split('.'); const n = document.createElement(name); if (kl.length) n.className = kl.join(' ');
+  for (const k in attr || {}) k.startsWith('on') ? n.addEventListener(k.slice(2), attr[k]) : n.setAttribute(k, attr[k]);
+  n.append(...kinder.flat(Infinity).filter((x) => x != null)); return n;
+}
 const NS = 'http://www.w3.org/2000/svg';
-const fmt = (v, dec = 0) => (v == null || isNaN(v)) ? '—' : Number(v).toLocaleString('de-DE', {minimumFractionDigits: dec, maximumFractionDigits: dec});
-const tag = (s) => { const [, m, d] = String(s).split('-'); return d + '.' + m + '.'; };
-const el = (name, attrs = {}, parent) => { const e = document.createElementNS(NS, name); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
-const farbe = (k) => getComputedStyle(document.documentElement).getPropertyValue('--' + k).trim();
-let DATA = null;
+const g = (name, attr, w) => { const n = document.createElementNS(NS, name); for (const k in attr) n.setAttribute(k, attr[k]); if (w) w.append(n); return n; };
 
-function niceMax(v) { if (v <= 0) return 1; const p = Math.pow(10, Math.floor(Math.log10(v))); const n = v / p; return (n <= 1 ? 1 : n <= 2 ? 2 : n <= 5 ? 5 : 10) * p; }
+let D = null, tab = 'start', zeit = '28';
+const filter = {sort: 'aufrufe', typ: '', kat: '', alle: false};
+try { const z = localStorage.getItem('klangwerkZeit'); if (ZEIT[z]) zeit = z; } catch (_) {}
 
-function tagesChart(box, kanal) {
-  const rows = DATA.taeglich.filter((r) => r.kanal === kanal);
-  box.replaceChildren();
-  const W = Math.max(280, box.clientWidth), H = 220, m = {t: 10, r: 6, b: 26};
-  const max = niceMax(Math.max(...rows.map((r) => r.aufrufe)));
-  const ticks = [0, max / 4, max / 2, max * 3 / 4, max];
-  const svg = el('svg', {viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': 'Aufrufe pro Tag, letzte 28 Tage'}, box);
-  const y = (v) => H - m.b - (v / max) * (H - m.t - m.b);
-  // Achsen-Beschriftung links messen
-  let lw = 0; const lbls = ticks.map((t) => { const tx = el('text', {y: y(t) + 4, 'text-anchor': 'end'}, svg); tx.textContent = fmt(t); return tx; });
-  lbls.forEach((t) => { lw = Math.max(lw, t.getComputedTextLength()); });
-  const L = lw + 10; lbls.forEach((t) => t.setAttribute('x', L - 6));
-  ticks.forEach((t) => el('line', {x1: L, x2: W - m.r, y1: y(t), y2: y(t), stroke: 'var(--grid)'}, svg));
-  const step = (W - m.r - L) / rows.length, bw = step * 0.78, col = farbe(kanal);
-  const every = W < 450 ? 7 : 4;
-  rows.forEach((r, i) => {
-    const x = L + i * step + (step - bw) / 2;
-    el('rect', {x, width: bw, y: y(r.aufrufe), height: Math.max(0, y(0) - y(r.aufrufe)), rx: 2, fill: col}, svg);
-    if (i % every === 0) { const t = el('text', {x: x + bw / 2, y: H - 8, 'text-anchor': 'middle'}, svg); t.textContent = tag(r.datum); }
+/* Vergleich zum gleich langen Zeitraum davor */
+function vergleich(z, feld) {
+  if (zeit === 'gesamt') return null;
+  if (!z.vor) return e('span', null, 'noch kein Vergleich');
+  const a = z[feld], b = z.vor[feld];
+  if (a == null || b == null) return null;
+  if (feld === 'abos') return e('span', null, 'davor ' + vz(b));
+  if (feld === 'pct') { const d = Math.round((a - b) * 10) / 10; return e('span', null, e('span.' + (d >= 0 ? 'gut' : 'schlecht'), null, (d >= 0 ? '▲ +' : '▼ −') + zahl(Math.abs(d), 1)), ' Punkte gegenüber davor'); }
+  if (!b) return null;
+  const p = Math.round((a / b - 1) * 100);
+  const t = p >= 400 ? '▲ ' + zahl(a / b) + '× so viel' : p >= 0 ? '▲ +' + zahl(p) + ' %' : '▼ −' + zahl(-p) + ' %';
+  return e('span', null, e('span.' + (p >= 0 ? 'gut' : 'schlecht'), null, t), ' gegenüber davor');
+}
+
+function reihen(k) { /* Balken für den gewählten Zeitraum: Tage, bei langen Zeiträumen Monate */
+  if (zeit !== 'gesamt') return {art: 'Tag', r: k.tage.slice(-zeit)};
+  return k.tage[0][0] === k.start ? {art: 'Tag', r: k.tage} : {art: 'Monat', r: k.monate};
+}
+
+function balken(box, k, klein) {
+  const {art, r} = reihen(k), W = Math.max(200, box.clientWidth), H = klein ? 54 : 220;
+  const m = klein ? {t: 2, r: 0, b: 0} : {t: 8, r: 2, b: 26}, hoch = Math.max(1, ...r.map((x) => x[1]));
+  let ticks = [], max = hoch;
+  if (!klein) { /* feine Stufen, damit wenig Platz leer bleibt */
+    const roh = hoch / 5, p = 10 ** Math.floor(Math.log10(roh));
+    const s = Math.max(1, [1, 2, 2.5, 5, 10].map((f) => f * p).find((f) => f >= roh));
+    max = Math.ceil(hoch / s) * s; for (let t = 0; t <= max + s / 9; t += s) ticks.push(t);
+  }
+  const svg = g('svg', {viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': `Aufrufe pro ${art}, höchster Wert ${zahl(hoch)}`});
+  box.replaceChildren(svg);
+  const y = (v) => H - m.b - v / max * (H - m.t - m.b);
+  const kurz = (t) => t >= 1e6 ? zahl(t / 1e6, t % 1e6 ? 1 : 0) + ' Mio.' : zahl(t);
+  const lt = ticks.map((t) => { const x = g('text', {y: y(t) + 4, 'text-anchor': 'end'}, svg); x.textContent = kurz(t); return x; });
+  const L = klein ? 0 : Math.max(...lt.map((t) => t.getComputedTextLength())) + 8;
+  lt.forEach((t) => t.setAttribute('x', L - 6));
+  ticks.forEach((t) => g('line', {class: 'gitter', x1: L, x2: W, y1: y(t), y2: y(t)}, svg));
+  const s = (W - m.r - L) / r.length, bw = Math.max(.8, s * (r.length > 60 ? .85 : .76));
+  const jede = Math.max(1, Math.ceil(r.length / Math.max(2, Math.floor((W - L) / (art === 'Tag' ? 62 : 86)))));
+  const bs = r.map((x, i) => {
+    const bx = L + i * s + (s - bw) / 2, mitte = bx + bw / 2;
+    const b = g('rect', {class: 'balken', x: bx, width: bw, y: y(x[1]), height: Math.max(x[1] ? 1 : 0, y(0) - y(x[1])), rx: Math.min(2, bw / 3)}, svg);
+    if (!klein && i % jede === 0 && mitte < W - 18) { const t = g('text', {x: Math.max(mitte, L + 16), y: H - 8, 'text-anchor': 'middle'}, svg); t.textContent = art === 'Tag' ? tag(x[0]) : monat(x[0]); }
+    return b;
   });
-  const tip = document.createElement('div'); tip.className = 'tip'; box.appendChild(tip);
-  const bars = [...svg.querySelectorAll('rect')];
-  let fest = -1; // angetippter Balken bleibt stehen
-  const markiere = (i) => bars.forEach((b, j) => { b.style.opacity = (i < 0 || i === j) ? 1 : 0.35; });
-  const zeigeTip = (r, px, py) => {
-    tip.textContent = `${tag(r.datum)}: ${fmt(r.aufrufe)} Aufrufe · ${fmt(r.stunden, 1)} h · Abos ${r.abos > 0 ? '+' : ''}${r.abos}`;
-    const tw = tip.offsetWidth; tip.style.left = Math.min(Math.max(0, px - tw / 2), box.clientWidth - tw) + 'px';
-    tip.style.top = Math.max(0, py - 42) + 'px'; tip.style.opacity = 1;
+  if (klein) return;
+  const tip = e('div.tip'); box.append(tip); let fest = -1;
+  const zeige = (i) => {
+    bs.forEach((b, j) => { b.style.opacity = i < 0 || i === j ? 1 : .35; });
+    if (i < 0) { tip.style.opacity = 0; return; }
+    const x = r[i];
+    tip.replaceChildren(e('b', null, art === 'Tag' ? datum(x[0]) : monat(x[0])), e('div', null, `${zahl(x[1])} Aufrufe · ${std(x[2])} Std. · Abos ${vz(x[3])}`));
+    const tw = tip.offsetWidth, mitte = L + (i + .5) * s;
+    tip.style.left = Math.min(Math.max(0, mitte - tw / 2), W - tw) + 'px'; tip.style.top = '0px'; tip.style.opacity = 1;
   };
-  const verstecke = () => { fest = -1; tip.style.opacity = 0; markiere(-1); };
-  rows.forEach((r, i) => {
-    const hit = el('rect', {x: L + i * step, width: step, y: m.t, height: H - m.t - m.b, fill: 'transparent'}, svg);
-    hit.style.cursor = 'pointer';
-    const pos = (ev) => { const b = box.getBoundingClientRect(); return [ev.clientX - b.left, ev.clientY - b.top]; };
-    hit.addEventListener('pointermove', (ev) => { if (ev.pointerType === 'mouse' && fest < 0) { const [x, y] = pos(ev); zeigeTip(r, x, y); markiere(i); } });
-    hit.addEventListener('pointerleave', (ev) => { if (ev.pointerType === 'mouse' && fest < 0) { tip.style.opacity = 0; markiere(-1); } });
-    hit.addEventListener('click', (ev) => {
-      ev.stopPropagation();
-      if (fest === i) { verstecke(); return; }
-      fest = i; const [x] = pos(ev); zeigeTip(r, x, 0); markiere(i);
-    });
-  });
-  box._verstecke = verstecke;
-  if (!box._klick) { box._klick = true; document.addEventListener('click', (ev) => { if (!box.contains(ev.target) && box._verstecke) box._verstecke(); }); }
+  const wo = (ev) => Math.min(r.length - 1, Math.max(0, Math.floor((ev.clientX - box.getBoundingClientRect().left - L) / s)));
+  svg.style.cursor = 'pointer';
+  svg.addEventListener('pointermove', (ev) => { if (ev.pointerType === 'mouse' && fest < 0) zeige(wo(ev)); });
+  svg.addEventListener('pointerleave', () => { if (fest < 0) zeige(-1); });
+  svg.addEventListener('click', (ev) => { const i = wo(ev); fest = fest === i ? -1 : i; zeige(fest); ev.stopPropagation(); });
+  loslassen = () => { fest = -1; zeige(-1); };
+}
+let loslassen = () => {};
+document.addEventListener('click', () => loslassen());
+
+function anteile(paare) { /* waagerechte Balken: [[Name, Wert], …] */
+  const ges = paare.reduce((s, p) => s + p[1], 0), max = Math.max(1, ...paare.map((p) => p[1]));
+  if (!ges) return e('p.klein', null, 'In diesem Zeitraum gibt es noch keine Zahlen.');
+  return e('ul.bz', null, paare.map(([n, v]) => {
+    const p = v / ges * 100;
+    return e('li', null, e('div', null, e('span', null, n), e('span', null, `${zahl(v)} · ${p > 0 && p < 1 ? '<1' : zahl(p)} %`)), e('i', {style: `--w:${v / max * 100}%`}));
+  }));
+}
+function kuerzen(q) { /* die 6 wichtigsten Quellen, der Rest zusammengefasst */
+  const haupt = q.filter((x) => x[0] !== 'Sonstiges').slice(0, 6), rest = q.reduce((s, x) => s + x[1], 0) - haupt.reduce((s, x) => s + x[1], 0);
+  return rest > 0 ? [...haupt, ['Sonstiges', rest]] : haupt;
+}
+function gruppen(k, id) {
+  const s = {}; k.videos.forEach((v) => { const n = id === 'music' ? (v.typ === 'Short' ? 'Shorts' : 'Lange Videos') : v.kategorie; s[n] = (s[n] || 0) + ((v.z[zeit] || [0])[0]); });
+  return Object.entries(s).filter((x) => x[1] > 0).sort((a, b) => b[1] - a[1]);
 }
 
-function quellenChart(box, kanal) {
-  const rows = DATA.quellen.filter((r) => r.kanal === kanal);
-  const total = rows.reduce((s, r) => s + r.aufrufe, 0);
-  box.replaceChildren();
-  const W = Math.max(260, box.clientWidth), rh = 26, H = rows.length * rh + 4;
-  const svg = el('svg', {viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': 'Aufrufe nach Zugriffsquelle'}, box);
-  let lw = 0;
-  const labels = rows.map((r, i) => { const t = el('text', {x: 0, y: i * rh + rh / 2 + 4}, svg); t.textContent = r.quelle; return t; });
-  labels.forEach((t) => { lw = Math.max(lw, t.getComputedTextLength()); }); lw += 10;
-  const max = Math.max(...rows.map((r) => r.aufrufe)), avail = Math.max(40, W - lw - 90), col = farbe(kanal);
-  rows.forEach((r, i) => {
-    const w = Math.max(1, r.aufrufe / max * avail);
-    el('rect', {x: lw, y: i * rh + 5, width: w, height: rh - 10, rx: 2, fill: col}, svg);
-    const t = el('text', {x: lw + w + 6, y: i * rh + rh / 2 + 4}, svg);
-    t.textContent = `${fmt(r.aufrufe)} · ${fmt(total ? r.aufrufe / total * 100 : 0)} %`;
-  });
+function videoZeile(v, id, k) {
+  const z = v.z[zeit], neu = !z && v.datum > k.bis; /* so neu, dass die Statistik noch fehlt */
+  const w = z || (neu ? v.z.gesamt : [0, 0, null]);
+  const feld = (t, l) => e('span', null, e('b', null, t), ' ' + l);
+  return e('li.' + id, null, e('a', {href: v.typ === 'Short' ? 'https://www.youtube.com/shorts/' + v.id : 'https://www.youtube.com/watch?v=' + v.id, target: '_blank', rel: 'noopener'},
+    e('span.bild' + (v.typ === 'Short' ? '.s' : ''), null, v.bild ? e('img', {src: 'bilder/' + v.id + '.jpg', alt: '', loading: 'lazy', width: 76, height: 64}) : null),
+    e('span.t', null, v.titel),
+    e('span.m', null, e('span.pille', null, tab === 'start' ? KANAL[id] : v.kategorie || v.typ), ` ${v.kategorie || tab === 'start' ? v.typ + ' · ' : ''}${v.laenge !== '0:00' ? v.laenge + ' · ' : ''}${datum(v.datum)}${neu ? ' · ganz neu' : ''}`),
+    e('span.w', null, feld(zahl(w[0]), 'Aufrufe'), feld(w[1] == null ? '—' : std(w[1]), 'Std.'), feld(w[2] == null ? '—' : zahl(w[2]) + ' %', 'gesehen'), feld(zahl(v.likes), 'Likes'), feld(zahl(v.kommentare), v.kommentare === 1 ? 'Kommentar' : 'Kommentare'))));
 }
 
-function tabelle(tb, kanal) {
-  tb.replaceChildren();
-  DATA.videos.filter((r) => r.kanal === kanal).sort((a, b) => b.aufrufe - a.aufrufe).forEach((r) => {
-    const tr = document.createElement('tr');
-    const td = (t, c) => { const x = document.createElement('td'); x.textContent = t; if (c) x.className = c; tr.appendChild(x); return x; };
-    td(r.titel);
-    const p = document.createElement('span'); p.className = 'pill'; p.textContent = kanal === 'music' ? r.typ : r.kategorie; td('').appendChild(p);
-    const zahl = (t, l) => { const c = td('', 'n'); c.dataset.l = l; const b = document.createElement('b'); b.textContent = t; c.appendChild(b); };
-    zahl(fmt(r.aufrufe), 'Aufrufe'); zahl(fmt(r.stunden, 1), 'Std.'); zahl(r.wiedergabe_pct == null ? '—' : fmt(r.wiedergabe_pct, 1) + ' %', '⌀ gesehen');
-    tb.appendChild(tr);
-  });
+function videoListe(k, id) {
+  const box = e('section.karte.' + id), liste = e('ul.liste'), h = e('h2');
+  const wert = (v, i) => { const z = v.z[zeit] || (v.datum > k.bis ? v.z.gesamt : null); return z && z[i] != null ? z[i] : -1; };
+  const sorten = {aufrufe: (v) => wert(v, 0), neu: (v) => Date.parse(v.datum), stunden: (v) => wert(v, 1), pct: (v) => wert(v, 2), likes: (v) => v.likes ?? -1, kommentare: (v) => v.kommentare ?? -1};
+  const wahl = (name, label, opt) => { const s = e('select', {'aria-label': label, onchange: () => { filter[name] = s.value; filter.alle = false; fuelle(); }}, opt.map(([w, t]) => e('option', {value: w}, t))); s.value = filter[name]; return s; };
+  const knopf = e('button.mehr', {type: 'button', onclick: () => { filter.alle = !filter.alle; fuelle(); if (!filter.alle) box.scrollIntoView(); }});
+  function fuelle() {
+    const r = k.videos.filter((v) => (!filter.typ || v.typ === filter.typ) && (!filter.kat || v.kategorie === filter.kat) && (v.z[zeit] || v.datum > k.bis))
+      .sort((a, b) => sorten[filter.sort](b) - sorten[filter.sort](a) || wert(b, 0) - wert(a, 0));
+    h.replaceChildren('Videos & Shorts ', e('small', null, zahl(r.length) + (zeit === 'gesamt' ? '' : ' mit Aufrufen') + ' · ' + ZEIT[zeit]));
+    liste.replaceChildren(...(filter.alle ? r : r.slice(0, 10)).map((v) => videoZeile(v, id, k)));
+    if (!r.length) liste.append(e('li.klein', null, 'Hier gibt es in diesem Zeitraum keine Videos.'));
+    knopf.hidden = r.length <= 10; knopf.textContent = filter.alle ? 'Weniger anzeigen' : `Alle ${r.length} anzeigen`;
+  }
+  const kats = [...new Set(k.videos.map((v) => v.kategorie).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'de'));
+  const typen = new Set(k.videos.map((v) => v.typ));
+  box.append(h, e('div.filter', null,
+    wahl('sort', 'Sortieren', [['aufrufe', 'Meiste Aufrufe'], ['neu', 'Neueste zuerst'], ['pct', 'Am längsten angeschaut (%)'], ['stunden', 'Meiste Wiedergabezeit'], ['likes', 'Meiste Likes'], ['kommentare', 'Meiste Kommentare']]),
+    typen.size > 1 ? wahl('typ', 'Art', [['', 'Videos und Shorts'], ['Video', 'Nur Videos'], ['Short', 'Nur Shorts']]) : null,
+    kats.length > 1 ? wahl('kat', 'Gruppe', [['', 'Alle Gruppen'], ...kats.map((x) => [x, x])]) : null),
+  liste, knopf, e('p.note', null, 'Tipp auf ein Video, um es bei YouTube zu öffnen. „Gesehen“ = wie viel davon im Schnitt angeschaut wird; über 100 % heißt mehrmals hintereinander. Likes und Kommentare zählen immer seit Veröffentlichung.'));
+  fuelle(); return box;
 }
 
-function zahlen(sec, kanal) {
-  const u = DATA.ueberblick.find((r) => r.kanal === kanal) || {};
-  sec.querySelectorAll('[data-k]').forEach((e) => {
-    const v = u[e.dataset.k]; let t = fmt(v, +(e.dataset.dec || 0));
-    if (e.dataset.signed && v != null) { t = (v > 0 ? '+' : '') + t; e.classList.toggle('good', v > 0); e.classList.toggle('bad', v < 0); }
-    e.textContent = t;
-  });
-  sec.querySelectorAll('[data-zeitraum]').forEach((e) => { const z = (DATA.zeitraum || {})[kanal]; const r = DATA.taeglich.filter((x) => x.kanal === kanal); const von = z ? z.von : (r[0] || {}).datum, bis = z ? z.bis : (r[r.length - 1] || {}).datum; e.textContent = von ? '· ' + tag(von) + '–' + tag(bis) : ''; });
-  // Kasten „Stand jetzt“ (fast ohne Verzögerung) und Hinweis auf die 2–3 Tage Verzug der Tagesstatistik
-  let j = sec.querySelector('.jetzt');
-  if (!j) { j = document.createElement('div'); j.className = 'jetzt'; sec.querySelector('.satz').after(j); }
-  if (u.aufrufe_jetzt != null) {
-    j.hidden = false;
-    j.innerHTML = '<div class="t">Stand jetzt</div>'
-      + '<div><b>' + fmt(u.aufrufe_jetzt) + '</b> <span>Aufrufe insgesamt</span></div>'
-      + '<div><b>' + fmt(u.abos_jetzt) + '</b> <span>Abonnenten</span></div>'
-      + (u.videos_jetzt ? '<div><b>' + fmt(u.videos_jetzt) + '</b> <span>Videos &amp; Shorts</span></div>' : '')
-      + '<span style="flex-basis:100%">abgerufen am ' + (u.jetzt_um || '—') + ' · diese Zahlen kommen fast ohne Verzögerung</span>';
-  } else j.hidden = true;
-  const z2 = (DATA.zeitraum || {})[kanal];
-  sec.querySelectorAll('[data-chart="tage"]').forEach((c) => {
-    let v = c.parentElement.querySelector('.verzug');
-    if (!v) { v = document.createElement('p'); v.className = 'verzug'; c.after(v); }
-    v.textContent = z2 ? 'Die Tagesstatistik reicht bis ' + tag(z2.bis) + ' – YouTube liefert die genauen Tageszahlen erst 2–3 Tage später. Die 28 Tage sind ' + tag(z2.von) + '–' + tag(z2.bis) : '';
-  });
-  const rows = DATA.taeglich.filter((r) => r.kanal === kanal);
-  const best = rows.reduce((a, b) => (b.aufrufe > a.aufrufe ? b : a), rows[0]);
-  sec.querySelectorAll('[data-best]').forEach((e) => { e.textContent = e.dataset.best === 'datum' ? tag(best.datum) : fmt(best.aufrufe); });
-  const lieder = DATA.videos.filter((v) => v.kanal === kanal && v.kategorie === 'Kinderlied').reduce((s, v) => s + v.aufrufe, 0);
-  sec.querySelectorAll('[data-anteil]').forEach((e) => {
-    e.textContent = e.dataset.anteil === 'pct' ? fmt(u.aufrufe_28t ? lieder / u.aufrufe_28t * 100 : null, 1) : fmt(lieder);
-  });
+function kanalSeite(id) {
+  const k = D.kanaele[id], z = k.zeitraum[zeit], {art, r} = reihen(k), gr = gruppen(k, id);
+  const best = r.reduce((a, b) => b[1] > a[1] ? b : a, r[0]), ges = gr.reduce((s, x) => s + x[1], 0);
+  const kachel = (l, wert, ...sub) => e('div.karte', null, e('div.lbl', null, l), e('div.zahl', null, wert), e('div.klein', null, ...sub));
+  const chart = e('div.chart', {id: 'chart'});
+  const offen = k.videos.reduce((s, v) => s + v.z.gesamt[0], 0);
+  const satz = e('p.satz', null, e('b', null, KANAL[id]), ` hatte ${zeit === 'gesamt' ? 'seit dem Start am ' + datum(k.start) : 'in den letzten ' + zeit + ' Tagen'} `, e('b', null, zahl(z.aufrufe)), ' Aufrufe. ',
+    art === 'Tag' ? 'Der beste Tag war der ' : 'Der beste Monat war ', e('b', null, art === 'Tag' ? tag(best[0]) : monat(best[0])), ' mit ', e('b', null, zahl(best[1])), '.',
+    ges && (zeit !== 'gesamt' || offen >= k.aufrufe * .9) ? [' Die meisten Aufrufe kommen von ', e('b', null, `„${gr[0][0]}“`), ` (${zahl(gr[0][1] / ges * 100)}\u00a0%).`] : null);
+  return [satz,
+    e('div.kacheln.' + id, null,
+      kachel('Abonnenten', zahl(k.abos), zeit === 'gesamt' ? 'insgesamt' : [e('span.' + (z.abos < 0 ? 'schlecht' : 'gut'), null, vz(z.abos)), ` in ${zeit} Tagen`, z.vor ? [', ', vergleich(z, 'abos')] : null]),
+      kachel('Aufrufe', kurzZahl(z.aufrufe), zeit === 'gesamt' ? 'seit Kanalstart' : vergleich(z, 'aufrufe'), zeit === 'gesamt' ? null : e('div', null, 'insgesamt ' + zahl(k.aufrufe))),
+      kachel('Wiedergabezeit', (z.stunden >= 1e6 ? kurzZahl(z.stunden) : std(z.stunden)) + ' h', zeit === 'gesamt' ? 'seit Kanalstart' : vergleich(z, 'stunden')),
+      kachel('Angeschaut', z.pct == null ? '—' : zahl(z.pct, 1) + ' %', 'eines Videos im Schnitt', e('div', null, vergleich(z, 'pct') || ''))),
+    id === 'kids' && z.abos < 0 && zeit !== 'gesamt' ? e('p.note', {style: 'margin:0'}, 'Das Minus bei den Abos kommt von alten Abonnenten aus der Minecraft-/TUT-TUT-Zeit, die der Kanal langsam verliert.') : null,
+    e('section.karte.' + id, null, e('h2', null, `Aufrufe pro ${art} `, e('small', null, `${datum(z.von)} – ${datum(z.bis)}`)), chart, e('p.note', null, 'Tipp auf einen Balken, um die Werte zu sehen. ' + VERZUG)),
+    e('div.zwei.' + id, null,
+      e('section.karte', null, e('h2', null, id === 'music' ? 'Shorts oder lange Videos' : 'Welche Themen laufen'), anteile(gr),
+        zeit === 'gesamt' && offen < k.aufrufe * .9 ? e('p.note', null, `Gezählt sind nur die ${k.videos.length} Videos, die noch öffentlich sind. Der größte Teil der ${zahl(k.aufrufe)} Aufrufe kam von Videos, die es auf dem Kanal nicht mehr öffentlich gibt.`) : null),
+      e('section.karte', null, e('h2', null, 'So finden dich Zuschauer'), anteile(kuerzen(z.quellen)))),
+    videoListe(k, id)];
+}
+
+function uebersicht() {
+  const ids = Object.keys(KANAL).filter((i) => D.kanaele[i]);
+  const summe = ids.reduce((s, i) => s + D.kanaele[i].zeitraum[zeit].aufrufe, 0);
+  const top = ids.flatMap((i) => D.kanaele[i].videos.filter((v) => v.z[zeit]).map((v) => [v, i])).sort((a, b) => b[0].z[zeit][0] - a[0].z[zeit][0]).slice(0, 5);
+  return [e('p.satz', null, 'Alle Kanäle zusammen: ', e('b', null, zahl(summe)), ` Aufrufe ${zeit === 'gesamt' ? 'seit dem Start' : 'in den letzten ' + zeit + ' Tagen'}.`),
+    e('div.drei', null, ids.map((i) => {
+      const k = D.kanaele[i], z = k.zeitraum[zeit];
+      return e('button.karte.gross.' + i, {type: 'button', onclick: () => geh(i)}, e('h2', null, KANAL[i], e('span', {'aria-hidden': 'true'}, '›')),
+        e('div.paar', null,
+          e('div', null, e('div.lbl', null, 'Aufrufe'), e('div.zahl', null, kurzZahl(z.aufrufe)), e('div.klein', null, vergleich(z, 'aufrufe') || 'seit Kanalstart')),
+          e('div', null, e('div.lbl', null, 'Abonnenten'), e('div.zahl', null, zahl(k.abos)), e('div.klein', null, zeit === 'gesamt' ? 'insgesamt' : [e('span.' + (z.abos < 0 ? 'schlecht' : 'gut'), null, vz(z.abos)), ` in ${zeit} Tagen`]))),
+        e('div.chart', {'data-klein': i}), e('div.fuss', null, e('span', null, zahl(k.videos_anzahl) + ' Videos'), e('span', null, std(z.stunden) + ' Std. geschaut')));
+    })),
+    e('section.karte', null, e('h2', null, 'Top 5 aller Kanäle ', e('small', null, ZEIT[zeit])), e('ul.liste', null, top.map(([v, i]) => videoZeile(v, i, D.kanaele[i])))),
+    e('p.note', {style: 'margin:0'}, VERZUG)];
+}
+
+function hinweise() {
+  const t = [];
+  if (!navigator.onLine) t.push(['Kein Internet.', 'Du siehst den zuletzt gespeicherten Stand.']);
+  const alt = Object.keys(KANAL).filter((i) => D.kanaele[i] && !D.kanaele[i].ok);
+  alt.forEach((i) => t.push([KANAL[i] + ':', 'Der letzte Abruf hat nicht geklappt. Du siehst die Zahlen vom ' + uhr(D.kanaele[i].stand) + '.']));
+  if (navigator.onLine && Date.now() - Date.parse(D.aktualisiert) > 36 * 36e5) t.push(['Zahlen sind älter.', 'Der automatische Abruf lief seit über 36 Stunden nicht.']);
+  const h = $('#hinweise'); h.hidden = !t.length; h.className = 'hinweis'; h.replaceChildren(...t.map(([a, b]) => e('div', null, e('b', null, a), ' ' + b)));
 }
 
 function zeichne() {
-  document.querySelectorAll('.sec').forEach((sec) => {
-    if (sec.hidden) return;
-    const k = sec.id;
-    zahlen(sec, k);
-    sec.querySelectorAll('[data-chart="tage"]').forEach((b) => tagesChart(b, k));
-    sec.querySelectorAll('[data-chart="quellen"]').forEach((b) => quellenChart(b, k));
-    sec.querySelectorAll('[data-table]').forEach((t) => tabelle(t, k));
-  });
+  document.querySelectorAll('[data-tab]').forEach((b) => b.setAttribute('aria-selected', b.dataset.tab === tab));
+  document.querySelectorAll('[data-zeit]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.zeit === zeit));
+  if (!D) return;
+  loslassen = () => {}; hinweise();
+  const fehlt = tab !== 'start' && !D.kanaele[tab];
+  $('#inhalt').replaceChildren(...(fehlt ? [e('p.satz', null, 'Für diesen Kanal gibt es noch keine Zahlen.')] : tab === 'start' ? uebersicht() : kanalSeite(tab)).filter(Boolean));
+  diagramme();
 }
-
-function zeige(id) {
-  document.querySelectorAll('.tab').forEach((t) => t.setAttribute('aria-selected', String(t.dataset.tab === id)));
-  document.querySelectorAll('.sec').forEach((s) => { s.hidden = s.id !== id; });
-  history.replaceState(null, '', '#' + id);
-  if (DATA) zeichne();
+function diagramme() {
+  if ($('#chart')) balken($('#chart'), D.kanaele[tab]);
+  document.querySelectorAll('[data-klein]').forEach((b) => balken(b, D.kanaele[b.dataset.klein], true));
 }
-document.querySelectorAll('.tab').forEach((t) => t.addEventListener('click', () => zeige(t.dataset.tab)));
-window.addEventListener('hashchange', () => { const h = location.hash.slice(1); if (['music', 'kids', 'schule'].includes(h)) zeige(h); });
-let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => DATA && zeichne(), 150); });
-
-fetch('daten.json?v=' + Date.now()).then((r) => r.json()).then((d) => {
-  DATA = d;
-  document.getElementById('stand').textContent = d.aktualisiert || d.stand || '—';
-  const h = location.hash.slice(1);
-  zeige(['kids', 'schule'].includes(h) ? h : 'music');
-}).catch(() => { document.getElementById('stand').textContent = 'Daten konnten nicht geladen werden'; });
+function geh(id) {
+  if (id !== tab) Object.assign(filter, {typ: '', kat: '', alle: false});
+  tab = id; history.replaceState(null, '', '#' + id); zeichne(); scrollTo(0, 0);
+}
+document.querySelectorAll('[data-tab]').forEach((b) => b.addEventListener('click', () => geh(b.dataset.tab)));
+document.querySelectorAll('[data-zeit]').forEach((b) => b.addEventListener('click', () => { zeit = b.dataset.zeit; try { localStorage.setItem('klangwerkZeit', zeit); } catch (_) {} zeichne(); }));
+const ausHash = () => { const h = location.hash.slice(1); if (h === 'start' || KANAL[h]) tab = h; };
+addEventListener('hashchange', () => { ausHash(); zeichne(); });
+let rt, breite = innerWidth; addEventListener('resize', () => { if (innerWidth === breite) return; breite = innerWidth; clearTimeout(rt); rt = setTimeout(() => D && diagramme(), 150); });
+addEventListener('online', () => laden()); addEventListener('offline', () => D && hinweise());
+document.addEventListener('visibilitychange', () => { if (!document.hidden && D && Date.now() - geladen > 6e5) laden(); });
+let geladen = 0;
+function laden() {
+  return fetch('daten.json', {cache: 'no-cache'}).then((r) => { if (!r.ok) throw 0; return r.json(); }).then((d) => {
+    const neu = !D || d.aktualisiert !== D.aktualisiert; D = d; geladen = Date.now();
+    $('#stand').textContent = uhr(d.aktualisiert); neu ? zeichne() : hinweise();
+  }).catch(() => { if (!D) { $('#stand').textContent = '—'; $('#inhalt').replaceChildren(e('p.satz', null, 'Die Zahlen konnten nicht geladen werden. Prüfe dein Internet und lade die Seite neu.')); } });
+}
+ausHash(); zeichne();
+(document.fonts ? document.fonts.load('12px "JetBrains Mono"').catch(() => {}) : Promise.resolve()).then(laden);
 </script>
 <script src="kompass-start.js"></script>
 <script src="kompass-farben.js"></script>

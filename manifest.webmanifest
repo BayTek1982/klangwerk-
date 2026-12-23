@@ -1,13 +1,13 @@
 {
  "name": "Klangwerk",
  "short_name": "Klangwerk",
- "description": "Dein YouTube-Kanal in Zahlen.",
+ "description": "Drei YouTube-Kanäle in Zahlen.",
  "lang": "de",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#0f1115",
- "theme_color": "#0f1115",
+ "background_color": "#05080d",
+ "theme_color": "#05080d",
  "icons": [
   {
    "src": "icon-192.png",
