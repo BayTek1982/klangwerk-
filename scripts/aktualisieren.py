@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""Holt die Kanalzahlen von YouTube und schreibt daten.json neu.
+"""Holt die Zahlen aller drei YouTube-Kanäle und schreibt daten.json neu.
 
-Läuft täglich über GitHub Actions (.github/workflows/daten.yml).
+Läuft mehrmals täglich über GitHub Actions (.github/workflows/daten.yml).
 Benötigte Geheimnisse (GitHub → Settings → Secrets → Actions):
   GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET,
   REFRESH_TOKEN_MUSIC (Konto mit Klangwerk Music),
   REFRESH_TOKEN_KIDS  (Konto mit Klangwerk Kids),
   REFRESH_TOKEN_SCHULE (Konto mit Kompass Schule)
-Fehlt ein Token oder schlägt ein Kanal fehl, bleiben dessen alte Zahlen stehen.
+Fehlt ein Token oder schlägt ein Kanal fehl, bleiben dessen alte Zahlen stehen
+und die Webseite zeigt dort einen Hinweis.
 Nur Python-Standardbibliothek, keine Zusatzpakete nötig.
 """
 import datetime as dt
@@ -18,17 +19,22 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
+from zoneinfo import ZoneInfo
 
-DATEI = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "daten.json")
+ORDNER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+DATEI = os.path.join(ORDNER, "daten.json")
+BILDER = os.path.join(ORDNER, "bilder")
+BERLIN = ZoneInfo("Europe/Berlin")
 
-# kanal-id im Dashboard → Einstellungen
 KANAELE = {
-    "music": {"token_env": "REFRESH_TOKEN_MUSIC", "quellen_zeitraum": "gesamt", "videos_zeitraum": "gesamt", "max_videos": 50, "videos_liste": True},
-    "kids": {"token_env": "REFRESH_TOKEN_KIDS", "quellen_zeitraum": "28t", "videos_zeitraum": "28t", "max_videos": 15},
-    "schule": {"token_env": "REFRESH_TOKEN_SCHULE", "quellen_zeitraum": "gesamt", "videos_zeitraum": "gesamt", "max_videos": 50, "videos_liste": True},
+    "music": "REFRESH_TOKEN_MUSIC",
+    "kids": "REFRESH_TOKEN_KIDS",
+    "schule": "REFRESH_TOKEN_SCHULE",
 }
-# Ab diesem Datum veröffentlichte Videos auf Klangwerk Kids zählen als „Kinderlied“
-KINDERLIED_AB = "2026-10-01"
+ZEITRAEUME = {"7": 7, "28": 28, "90": 90}
+# Davor veröffentlichte Videos auf Klangwerk Kids zählen als „Alte Videos“
+KIDS_NEU_AB = "2026-10-01"
+ANFANG = "2005-01-01"
 
 QUELLEN_NAMEN = {
     "SHORTS": "Shorts-Feed",
@@ -42,6 +48,8 @@ QUELLEN_NAMEN = {
     "NO_LINK_OTHER": "Direkt/unbekannt",
     "NOTIFICATION": "Benachrichtigungen",
     "END_SCREEN": "Abspanne",
+    "YT_OTHER_PAGE": "Andere YouTube-Seiten",
+    "HASHTAGS": "Hashtags",
 }
 
 
@@ -86,7 +94,7 @@ def zugangs_token(refresh_token):
     return antwort["access_token"]
 
 
-def bericht(token, start, ende, metrics, dimensions=None, sort=None, max_results=None, filters=None):
+def bericht(token, start, ende, metrics, dimensions=None, sort=None, max_results=None, start_index=None):
     q = {"ids": "channel==MINE", "startDate": start, "endDate": ende, "metrics": metrics}
     if dimensions:
         q["dimensions"] = dimensions
@@ -94,8 +102,8 @@ def bericht(token, start, ende, metrics, dimensions=None, sort=None, max_results
         q["sort"] = sort
     if max_results:
         q["maxResults"] = max_results
-    if filters:
-        q["filters"] = filters
+    if start_index:
+        q["startIndex"] = start_index
     antwort = http("https://youtubeanalytics.googleapis.com/v2/reports?" + urllib.parse.urlencode(q), token=token)
     namen = [h["name"] for h in antwort.get("columnHeaders", [])]
     return [dict(zip(namen, zeile)) for zeile in antwort.get("rows", []) or []]
@@ -122,160 +130,236 @@ def kurz_titel(titel):
     return re.sub(r"\s{2,}", " ", t).strip(" |")
 
 
-def kanal_holen(kanal, cfg, heute):
-    token = zugangs_token(os.environ[cfg["token_env"]])
-    # YouTube Analytics hat 2-3 Tage Verzögerung: Ende = letzter Tag, der schon Daten hat
-    probe = bericht(token, (heute - dt.timedelta(days=40)).isoformat(), (heute - dt.timedelta(days=1)).isoformat(),
-                    "views", "day", "day")
-    tage_mit_daten = [r["day"] for r in probe if r.get("views", 0) > 0]
-    ende = dt.date.fromisoformat(max(tage_mit_daten)) if tage_mit_daten else heute - dt.timedelta(days=3)
-    start = ende - dt.timedelta(days=27)
-    s28, e = start.isoformat(), ende.isoformat()
-    s_ges = "2005-01-01"
+METRIKEN = "views,estimatedMinutesWatched,subscribersGained,subscribersLost,averageViewPercentage"
 
-    # Tageswerte
-    tage = {r["day"]: r for r in bericht(token, s28, e, "views,estimatedMinutesWatched,subscribersGained,subscribersLost", "day", "day")}
-    taeglich = []
-    for i in range(28):
-        tag = (start + dt.timedelta(days=i)).isoformat()
-        r = tage.get(tag, {})
-        taeglich.append({
-            "kanal": kanal, "datum": tag,
-            "aufrufe": int(r.get("views", 0)),
-            "stunden": round(r.get("estimatedMinutesWatched", 0) / 60, 1),
-            "abos": int(r.get("subscribersGained", 0) - r.get("subscribersLost", 0)),
-        })
 
-    # Summen
-    z28 = (bericht(token, s28, e, "views,estimatedMinutesWatched,subscribersGained,subscribersLost,averageViewPercentage") or [{}])[0]
-    zges = (bericht(token, s_ges, e, "views,estimatedMinutesWatched,subscribersGained,subscribersLost") or [{}])[0]
-
-    # Abonnenten gesamt: genaue Zahl aus Analytics, sonst gerundete Zahl aus der Data API
-    abos_gesamt = int(zges.get("subscribersGained", 0) - zges.get("subscribersLost", 0))
-    kanal_info = http("https://www.googleapis.com/youtube/v3/channels?part=statistics,snippet,contentDetails&mine=true", token=token)
-    items = kanal_info.get("items") or []
-    api_aufrufe, api_abos, api_videos, uploads = 0, 0, 0, None
-    if items:
-        st = items[0].get("statistics", {})
-        api_abos = int(st.get("subscriberCount", 0))
-        api_aufrufe = int(st.get("viewCount", 0))
-        api_videos = int(st.get("videoCount", 0))
-        uploads = items[0].get("contentDetails", {}).get("relatedPlaylists", {}).get("uploads")
-        if abos_gesamt <= 0 or abs(abos_gesamt - api_abos) > max(50, api_abos * 0.05):
-            abos_gesamt = api_abos
-
-    ueberblick = {
-        "kanal": kanal,
-        "abos_gesamt": abos_gesamt,
-        "abos_28t": int(z28.get("subscribersGained", 0) - z28.get("subscribersLost", 0)),
-        "aufrufe_28t": int(z28.get("views", 0)),
-        "stunden_28t": round(z28.get("estimatedMinutesWatched", 0) / 60, 1),
-        "aufrufe_gesamt": max(int(zges.get("views", 0)), api_aufrufe),
-        "stunden_gesamt": round(zges.get("estimatedMinutesWatched", 0) / 60, 1),
-        "gesehen_pct_28t": round(z28.get("averageViewPercentage", 0), 1),
+def werte(r):
+    """Eine Zeile aus YouTube Analytics in unsere Kennzahlen umrechnen."""
+    pct = r.get("averageViewPercentage")
+    return {
+        "aufrufe": int(r.get("views", 0)),
+        "stunden": round(r.get("estimatedMinutesWatched", 0) / 60, 1),
+        "abos": int(r.get("subscribersGained", 0) - r.get("subscribersLost", 0)),
+        "pct": round(pct, 1) if pct is not None and r.get("views") else None,
     }
 
-    # Zugriffsquellen
-    q_start = s_ges if cfg["quellen_zeitraum"] == "gesamt" else s28
+
+def summe(token, von, bis):
+    return werte((bericht(token, von, bis, METRIKEN) or [{}])[0])
+
+
+def playlist_ids(token, playlist):
+    ids, seite = [], None
+    while True:
+        q = {"part": "contentDetails", "maxResults": 50, "playlistId": playlist}
+        if seite:
+            q["pageToken"] = seite
+        antwort = http("https://www.googleapis.com/youtube/v3/playlistItems?" + urllib.parse.urlencode(q), token=token)
+        ids += [i["contentDetails"]["videoId"] for i in antwort.get("items", [])]
+        seite = antwort.get("nextPageToken")
+        if not seite:
+            return list(dict.fromkeys(ids))
+
+
+def video_zahlen(token, von, bis):
+    """Zahlen aller Videos im Zeitraum: {video-id: [aufrufe, stunden, pct, abos]}"""
+    ergebnis, start = {}, 1
+    while True:
+        zeilen = bericht(token, von, bis, METRIKEN, "video", "-views", 200, start)
+        for z in zeilen:
+            w = werte(z)
+            ergebnis[z["video"]] = [w["aufrufe"], w["stunden"], w["pct"], w["abos"]]
+        if len(zeilen) < 200 or start > 2000:
+            return ergebnis
+        start += 200
+
+
+def zugriffsquellen(token, von, bis):
     summen = {}
-    for r in bericht(token, q_start, e, "views", "insightTrafficSourceType", "-views"):
+    for r in bericht(token, von, bis, "views", "insightTrafficSourceType", "-views"):
         name = QUELLEN_NAMEN.get(r["insightTrafficSourceType"], "Sonstiges")
         summen[name] = summen.get(name, 0) + int(r["views"])
-    quellen = sorted(({"kanal": kanal, "quelle": k, "aufrufe": v} for k, v in summen.items() if v > 0), key=lambda x: -x["aufrufe"])
-    # „Sonstiges“ immer ans Ende
-    quellen.sort(key=lambda x: x["quelle"] == "Sonstiges")
+    # nach Größe, „Sonstiges“ immer ans Ende
+    return [[n, v] for n, v in sorted(summen.items(), key=lambda x: (x[0] == "Sonstiges", -x[1])) if v > 0]
 
-    # Videos
-    v_start = s_ges if cfg["videos_zeitraum"] == "gesamt" else s28
-    zeilen = bericht(token, v_start, e, "views,estimatedMinutesWatched,subscribersGained,subscribersLost,averageViewPercentage",
-                     "video", "-views", cfg["max_videos"])
-    if cfg.get("videos_liste") and uploads:
-        pl = http("https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&maxResults=50&playlistId=" + uploads, token=token)
-        liste_ids = [i["contentDetails"]["videoId"] for i in pl.get("items", [])]
-        bekannt = {z["video"]: z for z in zeilen}
-        zeilen = [bekannt.get(v, {"video": v}) for v in liste_ids]
-    ids = [z["video"] for z in zeilen]
+
+LIED = re.compile(r"\b(?!mitglied)\w*lied(?:er|ern|chen)?\b|\bsongs?\b|\bşarkı", re.I)
+BOERSE = re.compile(r"\b(dax|s&p|nasdaq|dow|smh|aktien?|bitcoin|ethereum|zins\w*|fed|ezb|us-zinsen|öl\w*|brent|gold\w*|börse\w*|etf|"
+                    r"nvidia|tesla|google|anthropic|gm|apple|amd|intel|micron|oracle|boeing|hexensabbat|\w*rall?ye?|\w*rally)\b|[+−-]\s?\d+(,\d+)?\s?%", re.I)
+
+
+def kategorie(kanal, titel, beschreibung, datum):
+    if kanal == "kids":
+        if datum < KIDS_NEU_AB:
+            return "Alte Videos"
+        if "minecraft" in titel.lower():
+            return "Minecraft-Tipp"
+        if LIED.search(titel) or LIED.search(beschreibung):
+            return "Kinderlied"
+        return "Wissen & Geschichten"
+    if kanal == "schule":
+        if "|" in titel:
+            return re.sub(r"\s*#\w+", "", titel.split("|")[-1]).strip() or "Lern-Short"
+        if re.search(r"erklärt", titel, re.I):
+            return "Chart-Schule"
+        return "Märkte heute" if BOERSE.search(titel) else "Lern-Short"
+    return None
+
+
+def bild_holen(vid, datum, heute):
+    """Vorschaubild einmal im Projekt ablegen – so lädt die Webseite nichts direkt von YouTube."""
+    ziel = os.path.join(BILDER, vid + ".jpg")
+    frisch = datum >= (heute - dt.timedelta(days=2)).isoformat()  # Bild wird anfangs oft noch getauscht
+    if os.path.exists(ziel) and not frisch:
+        return True
+    try:
+        with urllib.request.urlopen(f"https://i.ytimg.com/vi/{vid}/mqdefault.jpg", timeout=20) as r:
+            inhalt = r.read()
+        os.makedirs(BILDER, exist_ok=True)
+        with open(ziel, "wb") as f:
+            f.write(inhalt)
+    except Exception:  # ohne Bild geht es auch
+        return os.path.exists(ziel)
+    return True
+
+
+def kanal_holen(kanal, heute):
+    token = zugangs_token(os.environ[KANAELE[kanal]])
+
+    # Kanal und öffentliche Videos (fast ohne Verzögerung)
+    items = http("https://www.googleapis.com/youtube/v3/channels?part=statistics,contentDetails&mine=true", token=token).get("items") or []
+    if not items:
+        raise RuntimeError("Zu diesem Token gehört kein YouTube-Kanal.")
+    kanal_id, st = items[0]["id"], items[0].get("statistics", {})
+    alle_ids = playlist_ids(token, items[0]["contentDetails"]["relatedPlaylists"]["uploads"])
     infos = {}
-    if ids:
-        antwort = http("https://www.googleapis.com/youtube/v3/videos?part=snippet,contentDetails,statistics&id=" + ",".join(ids[:50]), token=token)
-        infos = {v["id"]: v for v in antwort.get("items", [])}
-    videos = []
-    for z in zeilen:
-        info = infos.get(z["video"], {})
-        sn = info.get("snippet", {})
-        titel = sn.get("title", z["video"])
-        sek = dauer_sekunden(info.get("contentDetails", {}).get("duration"))
-        ist_short = "#short" in titel.lower() or (0 < sek <= 60)
-        if kanal == "kids":
-            tl = titel.lower()
-            beschreibung = sn.get("description", "").lower()
-            if "lied" in tl or ("minecraft" not in tl and "lied" in beschreibung):
-                kategorie = "Kinderlied"
-            elif sn.get("publishedAt", "")[:10] >= KINDERLIED_AB:
-                kategorie = "Minecraft-Tipp" if "minecraft" in tl else "Neu"
-            else:
-                kategorie = "Alte Videos"
-        elif kanal == "schule":
-            kategorie = titel.split("|")[-1].strip() if "|" in titel else "Lern-Short"
-        else:
-            kategorie = "Violine"
-        t = kurz_titel(titel.split("|")[0] if kanal == "schule" else titel)
-        if any(v["titel"] == t for v in videos):  # Titel müssen eindeutig sein
-            t += " (Short)" if ist_short else " (Video)"
-        videos.append({
-            "kanal": kanal, "titel": t, "typ": "Short" if ist_short else "Video", "laenge": laenge_text(sek),
-            "aufrufe": max(int(z.get("views", 0)), int(info.get("statistics", {}).get("viewCount", 0))) if cfg.get("videos_liste") else int(z.get("views", 0)),
-            "stunden": round(z["estimatedMinutesWatched"] / 60, 1) if "estimatedMinutesWatched" in z else None,
-            "abos": int(z.get("subscribersGained", 0) - z.get("subscribersLost", 0)),
-            "wiedergabe_pct": round(z["averageViewPercentage"], 1) if "averageViewPercentage" in z else None,
-            "kategorie": kategorie,
-        })
-    videos.sort(key=lambda v: -v["aufrufe"])
+    for i in range(0, len(alle_ids), 50):
+        antwort = http("https://www.googleapis.com/youtube/v3/videos?part=snippet,contentDetails,statistics,status&id="
+                       + ",".join(alle_ids[i:i + 50]), token=token)
+        for v in antwort.get("items", []):
+            # Private, geplante und nicht gelistete Videos gehören nicht auf eine öffentliche Seite
+            if v.get("status", {}).get("privacyStatus") == "public":
+                infos[v["id"]] = v
+    # YouTube führt je Kanal eine eigene Liste aller Shorts (UUSH…)
+    try:
+        shorts = set(playlist_ids(token, "UUSH" + kanal_id[2:]))
+    except RuntimeError as ex:
+        print(f"{kanal}: Shorts-Liste nicht verfügbar, Erkennung über Titel/Länge ({str(ex)[:120]})")
+        shorts = None
 
-    # Zahlen „jetzt“: kommen fast ohne Verzögerung aus der Data API (nicht aus der Statistik mit 2–3 Tagen Verzug)
-    summe_videos = sum(int(i.get("statistics", {}).get("viewCount", 0)) for i in infos.values())
-    from zoneinfo import ZoneInfo
-    ueberblick["aufrufe_jetzt"] = max(api_aufrufe, summe_videos if cfg.get("videos_liste") else 0, ueberblick["aufrufe_gesamt"])
-    ueberblick["abos_jetzt"] = api_abos if api_abos else ueberblick["abos_gesamt"]
-    ueberblick["videos_jetzt"] = api_videos
-    ueberblick["jetzt_um"] = dt.datetime.now(ZoneInfo("Europe/Berlin")).strftime("%d.%m. um %H:%M Uhr")
-    return {"taeglich": taeglich, "ueberblick": [ueberblick], "quellen": quellen, "videos": videos,
-            "zeitraum": {"von": s28, "bis": e}}
+    # Tageswerte seit Kanalstart; Ende = letzter Tag, für den YouTube schon Zahlen hat
+    zeilen = [r for r in bericht(token, ANFANG, (heute - dt.timedelta(days=1)).isoformat(),
+                                 "views,estimatedMinutesWatched,subscribersGained,subscribersLost", "day", "day")]
+    mit_daten = [r["day"] for r in zeilen if r.get("views", 0) > 0]
+    if not mit_daten:
+        raise RuntimeError("YouTube liefert noch keine Tageswerte.")
+    start, ende = dt.date.fromisoformat(min(mit_daten)), dt.date.fromisoformat(max(mit_daten))
+    nach_tag = {r["day"]: werte(r) for r in zeilen}
+    leer = werte({})
+    tage, monate = [], {}
+    tag = start
+    while tag <= ende:
+        w = nach_tag.get(tag.isoformat(), leer)
+        if (ende - tag).days < 180:
+            tage.append([tag.isoformat(), w["aufrufe"], w["stunden"], w["abos"]])
+        m = monate.setdefault(tag.isoformat()[:7], [0, 0, 0])
+        m[0] += w["aufrufe"]
+        m[1] += w["stunden"]
+        m[2] += w["abos"]
+        tag += dt.timedelta(days=1)
+
+    # Zeiträume mit Vergleich zum gleich langen Zeitraum davor
+    zeitraeume, je_video = {}, {}
+    for name, laenge in ZEITRAEUME.items():
+        von = ende - dt.timedelta(days=laenge - 1)
+        v_bis = von - dt.timedelta(days=1)
+        v_von = v_bis - dt.timedelta(days=laenge - 1)
+        z = {"von": von.isoformat(), "bis": ende.isoformat(), **summe(token, von.isoformat(), ende.isoformat())}
+        # Nur vergleichen, wenn es den Kanal im ganzen Zeitraum davor schon gab
+        z["vor"] = summe(token, v_von.isoformat(), v_bis.isoformat()) if start <= v_von else None
+        z["quellen"] = zugriffsquellen(token, von.isoformat(), ende.isoformat())
+        zeitraeume[name] = z
+        je_video[name] = video_zahlen(token, von.isoformat(), ende.isoformat())
+    gesamt = {"von": start.isoformat(), "bis": ende.isoformat(), **summe(token, ANFANG, ende.isoformat()), "vor": None}
+    gesamt["quellen"] = zugriffsquellen(token, ANFANG, ende.isoformat())
+    je_video["gesamt"] = video_zahlen(token, ANFANG, ende.isoformat())
+
+    # Abonnenten: genaue Zahl aus Analytics, sonst die von YouTube gerundete
+    api_abos = int(st.get("subscriberCount", 0))
+    abos = gesamt["abos"]
+    if abos <= 0 or abs(abos - api_abos) > max(50, api_abos * 0.05):
+        abos = api_abos
+    summe_videos = sum(int(v.get("statistics", {}).get("viewCount", 0)) for v in infos.values())
+    gesamt["aufrufe"] = max(gesamt["aufrufe"], int(st.get("viewCount", 0)), summe_videos)
+    zeitraeume["gesamt"] = gesamt
+
+    videos = []
+    for vid, info in infos.items():
+        sn, stat = info["snippet"], info.get("statistics", {})
+        titel, datum = sn["title"], sn["publishedAt"][:10]
+        sek = dauer_sekunden(info.get("contentDetails", {}).get("duration"))
+        ist_short = vid in shorts if shorts is not None else ("#short" in titel.lower() or 0 < sek <= 60)
+        kurz = kurz_titel(titel.split("|")[0] if kanal == "schule" else titel)
+        kurz = re.sub(r"\s*#shorts?\b", "", kurz, flags=re.I).strip()
+        z = {n: je_video[n][vid] for n in je_video if vid in je_video[n]}
+        g = z.get("gesamt") or [0, None, None, 0]
+        z["gesamt"] = [max(g[0], int(stat.get("viewCount", 0)))] + g[1:]
+        v = {
+            "id": vid, "titel": kurz, "typ": "Short" if ist_short else "Video", "laenge": laenge_text(sek), "datum": datum,
+            "likes": int(stat["likeCount"]) if "likeCount" in stat else None,
+            "kommentare": int(stat["commentCount"]) if "commentCount" in stat else None,
+            "bild": bild_holen(vid, datum, heute), "z": z,
+        }
+        k = kategorie(kanal, titel, sn.get("description", ""), datum)
+        if k:
+            v["kategorie"] = k
+        videos.append(v)
+    videos.sort(key=lambda v: -v["z"]["gesamt"][0])
+
+    jetzt = dt.datetime.now(BERLIN)
+    return {
+        "ok": True, "stand": jetzt.isoformat(timespec="minutes"), "start": start.isoformat(), "bis": ende.isoformat(),
+        "abos": abos, "aufrufe": gesamt["aufrufe"], "videos_anzahl": len(videos),
+        "zeitraum": zeitraeume, "tage": tage,
+        "monate": [[m, w[0], round(w[1], 1), w[2]] for m, w in sorted(monate.items())],
+        "videos": videos,
+    }
 
 
 def main():
-    heute = dt.date.today()
-    with open(DATEI, encoding="utf-8") as f:
-        daten = json.load(f)
+    heute = dt.datetime.now(BERLIN).date()
     if not os.environ.get("GOOGLE_CLIENT_ID") or not os.environ.get("GOOGLE_CLIENT_SECRET"):
         print("GOOGLE_CLIENT_ID / GOOGLE_CLIENT_SECRET fehlen – nichts geändert.")
         return 0
-    fehler, erfolgreich = [], []
-    daten.setdefault("zeitraum", {})
-    for kanal, cfg in KANAELE.items():
-        if not os.environ.get(cfg["token_env"]):
-            print(f"{kanal}: {cfg['token_env']} fehlt – alte Zahlen bleiben.")
-            continue
+    try:
+        with open(DATEI, encoding="utf-8") as f:
+            kanaele = json.load(f).get("kanaele", {})
+    except (OSError, ValueError):
+        kanaele = {}
+    erfolgreich = 0
+    for kanal, token_env in KANAELE.items():
         try:
-            neu = kanal_holen(kanal, cfg, heute)
-        except Exception as ex:  # ein Kanal darf den anderen nicht blockieren
-            fehler.append(f"{kanal}: {ex}")
-            continue
-        for teil in ("taeglich", "ueberblick", "quellen", "videos"):
-            daten[teil] = [r for r in daten.get(teil, []) if r.get("kanal") != kanal] + neu[teil]
-        daten["zeitraum"][kanal] = neu["zeitraum"]
-        erfolgreich.append(kanal)
-        print(f"{kanal}: aktualisiert ({neu['ueberblick'][0]['aufrufe_28t']} Aufrufe in 28 Tagen)")
-    if erfolgreich:
-        from zoneinfo import ZoneInfo
-        jetzt = dt.datetime.now(ZoneInfo("Europe/Berlin"))
-        daten["stand"] = jetzt.strftime("%d.%m.%Y")
-        daten["aktualisiert"] = jetzt.strftime("%d.%m.%Y um %H:%M Uhr")
+            if not os.environ.get(token_env):
+                raise RuntimeError(f"{token_env} fehlt.")
+            kanaele[kanal] = kanal_holen(kanal, heute)
+            erfolgreich += 1
+            k = kanaele[kanal]
+            print(f"{kanal}: aktualisiert ({k['videos_anzahl']} Videos, {k['zeitraum']['28']['aufrufe']} Aufrufe in 28 Tagen)")
+        except Exception as ex:  # ein Kanal darf die anderen nicht blockieren
+            print(f"::warning title=Kanal {kanal}::{ex}")
+            if kanal in kanaele:
+                kanaele[kanal]["ok"] = False  # die Webseite zeigt dann einen Hinweis
+    jetzt = dt.datetime.now(BERLIN)
+    daten = {"aktualisiert": jetzt.isoformat(timespec="minutes"), "kanaele": kanaele}
+    if erfolgreich or kanaele:
         with open(DATEI, "w", encoding="utf-8") as f:
-            json.dump(daten, f, ensure_ascii=False, indent=1)
-    for f_ in fehler:
-        print("FEHLER", f_, file=sys.stderr)
-    return 1 if fehler and not erfolgreich else 0
+            json.dump(daten, f, ensure_ascii=False, separators=(",", ":"))
+    if erfolgreich == len(KANAELE) and os.path.isdir(BILDER):
+        gebraucht = {v["id"] + ".jpg" for k in kanaele.values() for v in k["videos"]}
+        for name in os.listdir(BILDER):
+            if name not in gebraucht:
+                os.remove(os.path.join(BILDER, name))
+    return 0 if erfolgreich else 1
 
 
 if __name__ == "__main__":
